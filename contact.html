@@ -54,7 +54,11 @@
         </div>
         <div class="contact-block">
           <div class="contact-icon">✉️</div>
-          <div><strong data-en="Email" data-es="Correo Electrónico">Email</strong><a href="mailto:anton7819@gmail.com">anton7819@gmail.com</a></div>
+          <div><strong data-en="Email" data-es="Correo Electrónico">Email</strong><a href="mailto:info@insightbio.ai">info@insightbio.ai</a></div>
+        </div>
+        <div class="contact-block">
+          <div class="contact-icon">📞</div>
+          <div><strong data-en="Phone" data-es="Teléfono">Phone</strong><a href="tel:+50768834137">+507 6883-4137</a></div>
         </div>
         <div class="contact-block">
           <div class="contact-icon">📍</div>
@@ -168,7 +172,7 @@ function handleSubmit(e) {
   const form = document.getElementById('contactForm');
   const data = new FormData(form);
   const body = `Name: ${data.get('firstname')} ${data.get('lastname')}\nCompany: ${data.get('company')}\nEmail: ${data.get('email')}\nService: ${data.get('service')}\n\n${data.get('message')}`;
-  window.location.href = `mailto:anton7819@gmail.com?subject=INSIGHTBIO Inquiry — ${data.get('company') || data.get('firstname')}&body=${encodeURIComponent(body)}`;
+  window.location.href = `mailto:info@insightbio.ai?subject=INSIGHTBIO Inquiry — ${data.get('company') || data.get('firstname')}&body=${encodeURIComponent(body)}`;
   form.style.display = 'none';
   document.getElementById('formSuccess').style.display = 'block';
 }
