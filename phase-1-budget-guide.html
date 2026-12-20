@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Build a Phase 1 Clinical Trial Budget | InsightBio</title>
+  <meta name="description" content="Build a realistic Phase 1 budget: fixed and variable costs, per-participant drivers, pass-throughs, assumptions to align and how to compare CRO quotes." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/phase-1-budget-guide.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="How to Build a Phase 1 Clinical Trial Budget | InsightBio" />
+  <meta property="og:description" content="Build a realistic Phase 1 budget: fixed and variable costs, per-participant drivers, pass-throughs, assumptions to align and how to compare CRO quotes." />
+  <meta property="og:url" content="https://insightbio.ai/phase-1-budget-guide.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="How to Build a Phase 1 Clinical Trial Budget | InsightBio" />
+  <meta name="twitter:description" content="Build a realistic Phase 1 budget: fixed and variable costs, per-participant drivers, pass-throughs, assumptions to align and how to compare CRO quotes." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "How to Build a Phase 1 Clinical Trial Budget", "item": "https://insightbio.ai/phase-1-budget-guide.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "How to Build a Phase 1 Clinical Trial Budget", "description": "Build a realistic Phase 1 budget: fixed and variable costs, per-participant drivers, pass-throughs, assumptions to align and how to compare CRO quotes.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-17", "mainEntityOfPage": "https://insightbio.ai/phase-1-budget-guide.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the biggest driver of a Phase 1 budget?", "acceptedAnswer": {"@type": "Answer", "text": "The number of participants and the time each one spends in the unit. Screening ratio, confinement nights and the number of PK samples analyzed usually explain most of the difference between quotes."}}, {"@type": "Question", "name": "Should contingency be in the CRO contract?", "acceptedAnswer": {"@type": "Answer", "text": "Many sponsors keep contingency in their internal budget and use change orders when the scope changes, so that unused contingency is not committed to the vendor."}}, {"@type": "Question", "name": "Why do quotes from different CROs differ so much?", "acceptedAnswer": {"@type": "Answer", "text": "Mostly because of different assumptions and exclusions. Aligning the assumptions and using one budget template usually narrows the gap."}}], "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>How to Build a Phase 1 Clinical Trial Budget</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>How to Build a Phase 1 Clinical Trial Budget</h1>
+  <p>Line items, assumptions and the questions that keep a budget honest.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">A Phase 1 budget is a model of the study. If the assumptions behind it are wrong, the total will be wrong, however carefully the line items are priced. This guide explains how budgets are structured, which assumptions drive them and how to compare proposals fairly.</p>
+    <h2>The structure of a Phase 1 budget</h2>
+    <p>Almost every Phase 1 budget can be split into four blocks:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Block</th><th>What it covers</th><th>How it scales</th></tr></thead><tbody><tr><td>Start-up</td><td>Protocol and consent writing, submissions, contracts, system set-up, site initiation</td><td>Mostly fixed per study</td></tr><tr><td>Clinical conduct</td><td>Recruitment, screening, confinement, dosing, safety assessments, PK sampling</td><td>Per participant and per day</td></tr><tr><td>Data and reporting</td><td>Data management, PK analysis, statistics, topline and clinical study report</td><td>Mostly fixed, with some per-participant work</td></tr><tr><td>Pass-through</td><td>Volunteer payments, laboratory fees, shipping, ethics fees, third-party vendors</td><td>Per participant, per shipment or per event</td></tr></tbody></table></div>
+    <p>Knowing which block a cost belongs to helps you see what changes when the design changes. Adding a cohort mainly increases clinical conduct and pass-through costs; adding a study part, such as a food-effect arm, also adds data and reporting work.</p>
+    <h2>The assumptions that drive the total</h2>
+    <p>Before any line is priced, the study must be described in numbers. These are the assumptions that move a Phase 1 budget most:</p>
+    <ol class="steps"><li><strong>Number of cohorts and participants per cohort</strong>, including placebo participants and any replacement participants.</li><li><strong>Screening ratio</strong>, meaning how many people must be screened to enroll one. This depends on the inclusion criteria; strict criteria raise screening costs.</li><li><strong>Confinement nights per participant</strong>, which depend on the half-life and the sampling schedule.</li><li><strong>Outpatient visits</strong> after discharge for late PK samples and safety follow-up.</li><li><strong>Number of PK samples per participant</strong> and whether bioanalysis is included.</li><li><strong>Safety assessments</strong>: number of ECGs, telemetry hours, safety laboratory panels and any special tests.</li><li><strong>Time between cohorts</strong> for safety review, which affects project management and site costs.</li><li><strong>Dropout and replacement rate</strong>.</li></ol>
+    <p>Write these assumptions on the first page of the budget. When a quote changes later, you can see which assumption changed.</p>
+    <h2>Fixed costs in more detail</h2>
+    <p>Fixed costs are easy to underestimate because they do not grow with the number of participants. Typical items include:</p>
+    <ul class="check-list"><li>Protocol, informed consent and other document writing or review</li><li>Ethics committee and regulatory submission preparation</li><li>Electronic data capture build, database set-up and user acceptance testing</li><li>Randomization and, where used, interactive response technology</li><li>Statistical analysis plan and PK analysis plan</li><li>Site initiation and staff training</li><li>Project management for the full duration</li><li>Clinical study report and quality control</li></ul>
+    <p>If the study runs longer than expected, project management costs rise even when the number of participants does not change. That is why timelines and budgets should be reviewed together.</p>
+    <h2>Variable costs per participant</h2>
+    <p>The per-participant cost is the sum of everything that happens to one participant from screening to the last follow-up visit. A practical way to check it is to walk through the schedule of assessments line by line and confirm each procedure is priced. Common gaps include repeated screening tests, unscheduled visits, additional ECGs around Tmax and extra laboratory tests required by stopping rules.</p>
+    <h2>Pass-through costs</h2>
+    <p>Pass-through costs are paid by the CRO or site on the sponsor's behalf and invoiced at cost or with a stated handling fee. They often include volunteer payments, central laboratory fees, courier charges, ethics fees and third-party services such as ECG reading. Ask for each pass-through to be estimated separately with its own assumption, for example the number of shipments. See <a href="pass-through-costs-clinical-trials.html">pass-through costs</a>.</p>
+    <h2>Contingency</h2>
+    <p>Phase 1 studies change. Doses are added, cohorts are repeated and sampling schedules are adjusted after the first PK results. A budget without contingency will almost certainly need change orders. Many sponsors hold a contingency internally rather than in the CRO contract, so that it is used only when needed. See <a href="managing-change-orders-clinical-trials.html">managing change orders</a>.</p>
+    <h2>Comparing proposals from different CROs</h2>
+    <p>Totals from different providers are rarely comparable as received. To compare fairly:</p>
+    <ol class="steps"><li>Send every bidder the same synopsis and the same written assumptions.</li><li>Ask each to use your budget template, with the same line items.</li><li>Separate service fees from pass-through estimates.</li><li>Check what is excluded, such as bioanalysis, insurance, IP storage or translations.</li><li>Ask how each bidder would price a typical change, such as an extra cohort.</li></ol>
+    <p>A lower total that excludes major items is not cheaper. See the <a href="phase-1-cro-rfp-template.html">Phase 1 RFP template</a> and the <a href="phase-1-cro-contract-checklist.html">CRO contract checklist</a>.</p>
+    <h2>Payment schedules</h2>
+    <p>Payment terms affect cash flow, which matters for venture-funded companies. Common structures link payments to milestones, such as contract signature, first participant dosed, last participant last visit, database lock and final report. Pass-through costs are often invoiced monthly as incurred. Agree the schedule at contract stage and check that milestones are defined objectively.</p>
+    <h2>Budget tracking during the study</h2>
+    <p>Track actual costs against the budget every month. Look at participants screened and enrolled, confinement nights used and pass-through spending. Large differences usually mean an assumption has changed, for example a higher screen failure rate, and should be discussed early rather than at study end. See <a href="phase-1-vendor-kpis.html">vendor KPIs</a>.</p>
+    <h2>How we prepare a budget</h2>
+    <p>We start from your synopsis, write down every assumption with you, and return a line-item budget with fixed, variable and pass-through costs shown separately. If the design is not final, we can price two or three scenarios so you can see how decisions change the total. For context on typical cost drivers, see <a href="phase-1-clinical-trial-cost.html">Phase 1 clinical trial cost</a>.</p>
+  </div>
+</section>
+<section class="bg-light">
+  <div class="section-inner narrow">
+    <div class="section-header">
+      <span class="section-label">FAQ</span>
+      <h2>FAQ</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item"><summary>What is the biggest driver of a Phase 1 budget?</summary><p>The number of participants and the time each one spends in the unit. Screening ratio, confinement nights and the number of PK samples analyzed usually explain most of the difference between quotes.</p></details>
+      <details class="faq-item"><summary>Should contingency be in the CRO contract?</summary><p>Many sponsors keep contingency in their internal budget and use change orders when the scope changes, so that unused contingency is not committed to the vendor.</p></details>
+      <details class="faq-item"><summary>Why do quotes from different CROs differ so much?</summary><p>Mostly because of different assumptions and exclusions. Aligning the assumptions and using one budget template usually narrows the gap.</p></details>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="phase-1-clinical-trial-cost.html"><strong>Phase 1 trial cost</strong><span>Budget drivers and how to cut them</span></a>
+      <a class="link-card" href="pass-through-costs-clinical-trials.html"><strong>Pass-through costs</strong><span>Budget line items</span></a>
+      <a class="link-card" href="managing-change-orders-clinical-trials.html"><strong>Change orders</strong><span>Budget changes</span></a>
+      <a class="link-card" href="phase-1-cro-rfp-template.html"><strong>Phase 1 RFP template</strong><span>What to send CROs</span></a>
+      <a class="link-card" href="phase-1-cro-contract-checklist.html"><strong>CRO contract checklist</strong><span>Terms to agree</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
