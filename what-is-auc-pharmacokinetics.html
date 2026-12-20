@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="css/style.css" />
   <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
   <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "What Is AUC in Pharmacokinetics?", "item": "https://insightbio.ai/what-is-auc-pharmacokinetics.html"}], "@context": "https://schema.org"}</script>
-  <script type="application/ld+json">{"@type": "Article", "headline": "What Is AUC in Pharmacokinetics?", "description": "AUC (area under the concentration-time curve) explained: what it measures, AUC0-t vs AUC0-inf, the trapezoidal method, and its role in Phase 1 and BE studies.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-17", "mainEntityOfPage": "https://insightbio.ai/what-is-auc-pharmacokinetics.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "What Is AUC in Pharmacokinetics?", "description": "AUC (area under the concentration-time curve) explained: what it measures, AUC0-t vs AUC0-inf, the trapezoidal method, and its role in Phase 1 and BE studies.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/what-is-auc-pharmacokinetics.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
   <script type="application/ld+json">{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a good AUC?", "acceptedAnswer": {"@type": "Answer", "text": "There is no universal value. AUC is interpreted relative to safe and effective exposure for each drug, and compared between treatments or populations."}}], "@context": "https://schema.org"}</script>
 </head>
 <body>
@@ -81,6 +81,24 @@
     <h2>Example</h2>
     <p>If AUC doubles when a drug is given with a strong CYP3A inhibitor, the drug is considered a moderately sensitive CYP3A substrate.</p>
     <p>See also <a href="cmax-and-tmax-explained.html">Cmax and Tmax</a> and the <a href="phase-1-glossary.html">glossary</a>.</p>
+  <h2>The trapezoidal method step by step</h2>
+    <p>AUC from observed concentrations is calculated by dividing the curve into trapezoids between sampling times:</p>
+    <ol class="steps"><li>For each pair of consecutive samples, area = (C1 + C2) / 2 × (t2 − t1)</li><li>Sum all areas from time zero to the last measurable concentration to get AUC0-t</li></ol>
+    <p>Many analysts use the "linear-up, log-down" method: linear trapezoids while concentrations rise, logarithmic trapezoids while they fall. The log method better reflects exponential decline.</p>
+    <h2>Extrapolating to infinity</h2>
+    <p>AUC0-inf = AUC0-t + Clast / λz</p>
+    <p>where Clast is the last measurable concentration and λz is the terminal elimination rate constant from the log-linear terminal phase. The extrapolated portion should be small; in BE studies, a large extrapolated fraction (often above about 20%) makes AUC0-inf less reliable.</p>
+    <h2>AUC and clearance</h2>
+    <p>For a drug given orally, apparent clearance CL/F = Dose / AUC0-inf. For intravenous dosing, CL = Dose / AUC0-inf. Clearance links AUC to dose and helps predict exposure at new doses.</p>
+    <h2>AUC at steady state</h2>
+    <p>With repeated dosing, AUC over one dosing interval at steady state (AUCτ,ss) equals AUC0-inf after a single dose when PK is linear and time-independent. Comparing these tells you whether PK changes over time. See <a href="steady-state-and-accumulation.html">steady state and accumulation</a>.</p>
+    <h2>Partial AUCs</h2>
+    <p>Partial AUCs (for example, AUC over the first few hours) measure early exposure. They are used for some modified-release products and for drugs where early exposure drives effect.</p>
+    <h2>AUC in decisions</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Decision</th><th>How AUC is used</th></tr></thead><tbody><tr><td>Starting dose and escalation</td><td>Compare predicted human AUC with AUC at the NOAEL</td></tr><tr><td>Dose proportionality</td><td>AUC across doses</td></tr><tr><td>Food effect and DDI</td><td>AUC ratios with and without food or inhibitor</td></tr><tr><td>Bioequivalence</td><td>90% CI of AUC ratio within 80% to 125%</td></tr><tr><td>Special populations</td><td>AUC in renal or hepatic impairment vs normal</td></tr></tbody></table></div>
+    <h2>Common mistakes</h2>
+    <ul class="check-list"><li>Too few samples in the elimination phase, making λz unreliable</li><li>Using λz estimated from too few points</li><li>Including concentrations below the limit of quantification incorrectly</li><li>Mixing actual and nominal sampling times</li></ul>
+    <p>See <a href="non-compartmental-analysis-nca.html">non-compartmental analysis</a> and <a href="lloq-and-blq-handling.html">LLOQ and BLQ handling</a>.</p>
   </div>
 </section>
 <section class="bg-light">
