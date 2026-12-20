@@ -76,6 +76,32 @@
     <ul class="check-list"><li>Non-compartmental analysis (NCA): AUC, Cmax, Tmax, half-life, accumulation ratios</li><li>Bioequivalence analysis with 90% confidence intervals</li><li>Dose proportionality and food-effect analysis</li><li>PK/PD and exposure-response modelling</li></ul>
     <h2>Why integrated data matters in Phase I</h2>
     <p>Dose escalation depends on fast, reliable data. Because our data team sits next to the clinic, safety and PK data for each cohort are available for the safety review committee without waiting for a separate vendor.</p>
+  <h2>What clinical data management covers</h2>
+    <p>Clinical data management (CDM) is the process of collecting, cleaning and preparing study data so that they are complete, accurate and ready for analysis. In a Phase 1 study, data management has an extra role: it feeds safety and PK data to the safety review committee between cohorts, often within days. Slow or messy data delay dose escalation.</p>
+    <p>The main CDM activities are:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Activity</th><th>Output</th></tr></thead><tbody><tr><td>CRF design</td><td>Case report forms aligned with the protocol</td></tr><tr><td>Database build</td><td>EDC study configured, tested and validated</td></tr><tr><td>Edit checks</td><td>Automated checks that flag missing or inconsistent data</td></tr><tr><td>Data management plan</td><td>How data are handled, cleaned and locked</td></tr><tr><td>Data entry and review</td><td>Contemporaneous entry from source</td></tr><tr><td>Query management</td><td>Questions to sites and their resolution</td></tr><tr><td>External data reconciliation</td><td>Laboratory, ECG and PK data matched to the EDC</td></tr><tr><td>Coding</td><td>Adverse events in MedDRA, medications in WHODrug</td></tr><tr><td>SAE reconciliation</td><td>Safety database matched with clinical database</td></tr><tr><td>Database lock</td><td>Final, frozen dataset for analysis</td></tr></tbody></table></div>
+    <p>See <a href="crf-design-phase-1.html">CRF design</a>, <a href="edc-system-selection.html">EDC systems</a>, <a href="query-management-clinical-data.html">query management</a> and <a href="medical-coding-meddra-whodrug.html">MedDRA coding</a>.</p>
+    <h2>Standards that matter</h2>
+    <h3>21 CFR Part 11 and data integrity</h3>
+    <p>Electronic systems used in clinical trials must keep secure audit trails, control user access and protect electronic signatures. In the United States, 21 CFR Part 11 sets these requirements. Data should meet ALCOA+ principles: attributable, legible, contemporaneous, original, accurate, complete, consistent, enduring and available. See <a href="21-cfr-part-11-electronic-records.html">21 CFR Part 11</a> and <a href="alcoa-data-integrity-clinical-trials.html">ALCOA+</a>.</p>
+    <h3>CDISC</h3>
+    <p>Regulators, including the FDA, expect submission datasets in CDISC formats. SDTM organizes collected data into standard domains; ADaM structures analysis datasets. Planning CRFs with CDASH and SDTM in mind from the start makes conversion easier and cheaper.</p>
+    <h3>ICH E6(R3)</h3>
+    <p>The latest GCP guideline emphasizes quality by design, risk-based approaches and fitness for purpose of data. Data management should focus effort on the data that matter most for participant safety and the reliability of results. See <a href="ich-e6-r3-gcp-phase-1.html">ICH E6(R3)</a>.</p>
+    <h2>Data flow in a Phase 1 cohort</h2>
+    <ol class="steps"><li>Participant data are recorded in source documents and entered into EDC, ideally the same day.</li><li>Edit checks run automatically; data managers review listings.</li><li>Safety laboratory, ECG and vital-sign data are reviewed and queried.</li><li>PK concentrations arrive from the bioanalytical lab and are reconciled with sample records.</li><li>A data cut is prepared for the SRC with agreed tables and listings.</li><li>The SRC decides on escalation; minutes are filed.</li></ol>
+    <p>The faster and cleaner each step, the shorter the time between cohorts.</p>
+    <h2>Biostatistics in Phase 1</h2>
+    <p>Phase 1 statistics are mainly descriptive, but they still need careful planning:</p>
+    <ul class="check-list"><li>A statistical analysis plan written before unblinding</li><li>Clear definitions of analysis populations</li><li>Descriptive summaries of safety, PK and PD</li><li>Dose proportionality assessment using a power model or similar</li><li>Food-effect and DDI comparisons with geometric mean ratios and confidence intervals</li><li>BE analysis using mixed-effects models</li></ul>
+    <p>See <a href="statistical-analysis-plan-phase-1.html">statistical analysis plan</a> and <a href="dose-proportionality-studies.html">dose proportionality</a>.</p>
+    <h2>Pharmacokinetic analysis</h2>
+    <p>Non-compartmental analysis (NCA) gives standard PK parameters: Cmax, Tmax, AUC, half-life, clearance and volume of distribution. Population PK and PK/PD modeling can help choose doses for later studies. See <a href="non-compartmental-analysis-nca.html">non-compartmental analysis</a> and <a href="population-pk-modeling.html">population PK</a>.</p>
+    <h2>Database lock and topline results</h2>
+    <p>Database lock follows a checklist: all data entered, all queries resolved, coding complete, external data reconciled, SAEs reconciled, and sign-off by the responsible people. Topline results, usually key safety and PK tables, can be produced soon after lock. See <a href="database-lock-process.html">database lock</a> and <a href="phase-1-topline-report.html">topline results</a>.</p>
+    <h2>Questions to ask a data management provider</h2>
+    <ol class="steps"><li>Which EDC system do you use, and is it Part 11 compliant?</li><li>How long does database build take?</li><li>How quickly is data entered after each visit?</li><li>How do you prepare data for SRC meetings?</li><li>Do you produce CDISC SDTM and ADaM datasets?</li><li>What is your typical time from last visit to database lock?</li></ol>
+    <p><a href="contact.html">Talk to us about data management for your study</a>.</p>
   </div>
 </section>
 
