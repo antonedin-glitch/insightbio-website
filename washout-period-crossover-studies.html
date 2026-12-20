@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="css/style.css" />
   <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
   <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Washout Periods in Crossover Studies", "item": "https://insightbio.ai/washout-period-crossover-studies.html"}], "@context": "https://schema.org"}</script>
-  <script type="application/ld+json">{"@type": "Article", "headline": "Washout Periods in Crossover Studies", "description": "What a washout period is in crossover studies, how long it should be, carryover risk, and special cases such as long half-life drugs and enzyme inducers.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-17", "mainEntityOfPage": "https://insightbio.ai/washout-period-crossover-studies.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Washout Periods in Crossover Studies", "description": "What a washout period is in crossover studies, how long it should be, carryover risk, and special cases such as long half-life drugs and enzyme inducers.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/washout-period-crossover-studies.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
   <script type="application/ld+json">{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a washout period?", "acceptedAnswer": {"@type": "Answer", "text": "The interval between treatment periods in a crossover study, long enough for the previous dose to be eliminated, usually at least five half-lives."}}], "@context": "https://schema.org"}</script>
 </head>
 <body>
@@ -79,6 +79,19 @@
     <h2>Practical impact</h2>
     <p>Washout length determines the study calendar, the number of visits and the confinement plan. We plan washout and confinement together to keep the schedule efficient.</p>
     <p>See <a href="bioequivalence-study-design.html">bioequivalence study design</a> and <a href="drug-half-life-explained.html">drug half-life</a>.</p>
+  <h2>Calculating a washout</h2>
+    <p>Washout length = number of half-lives × terminal half-life.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Half-lives elapsed</th><th>Drug remaining</th></tr></thead><tbody><tr><td>1</td><td>50%</td></tr><tr><td>2</td><td>25%</td></tr><tr><td>3</td><td>12.5%</td></tr><tr><td>4</td><td>6.25%</td></tr><tr><td>5</td><td>about 3%</td></tr></tbody></table></div>
+    <p>Five half-lives is a common minimum. Longer washouts may be used for drugs with active metabolites, long-lasting effects or when pre-dose concentrations must be below the limit of quantification.</p>
+    <h2>Checking for carryover</h2>
+    <p>Pre-dose samples in later periods should show no measurable drug, or very low levels. In BE studies, regulators specify how to handle participants with pre-dose concentrations above a small percentage of Cmax.</p>
+    <h2>When washout is impractical</h2>
+    <p>For drugs with very long half-lives, parallel designs avoid long washouts. For biologics with half-lives of weeks, crossover designs are rare.</p>
+    <h2>Frequently asked questions</h2>
+    <h3>Should washout be based on mean or longest half-life?</h3>
+    <p>Use a conservative estimate that covers most participants, not just the mean.</p>
+    <h3>Do metabolites affect washout?</h3>
+    <p>Yes, if metabolites are measured or active, their half-lives matter too.</p>
   </div>
 </section>
 <section class="bg-light">

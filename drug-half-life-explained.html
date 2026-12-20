@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="css/style.css" />
   <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
   <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Drug Half-Life Explained", "item": "https://insightbio.ai/drug-half-life-explained.html"}], "@context": "https://schema.org"}</script>
-  <script type="application/ld+json">{"@type": "Article", "headline": "Drug Half-Life Explained", "description": "Drug half-life explained: terminal half-life, steady state, accumulation, washout periods and how half-life shapes Phase 1 sampling and dosing schedules.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-17", "mainEntityOfPage": "https://insightbio.ai/drug-half-life-explained.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Drug Half-Life Explained", "description": "Drug half-life explained: terminal half-life, steady state, accumulation, washout periods and how half-life shapes Phase 1 sampling and dosing schedules.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/drug-half-life-explained.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
   <script type="application/ld+json">{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How many half-lives until a drug is gone?", "acceptedAnswer": {"@type": "Answer", "text": "About 4 to 5 half-lives eliminate roughly 94–97% of a drug, which is why washouts are usually set at five half-lives or more."}}], "@context": "https://schema.org"}</script>
 </head>
 <body>
@@ -78,6 +78,25 @@
     <ul class="check-list"><li><strong>Sampling duration</strong>: long enough to define the terminal phase</li><li><strong>Washout</strong> between crossover periods: at least five half-lives (see <a href="washout-period-crossover-studies.html">washout periods</a>)</li><li><strong>MAD duration</strong>: long enough to reach steady state</li><li><strong>Follow-up</strong>: long half-life drugs need longer safety follow-up</li></ul>
     <h2>Example</h2>
     <p>A drug with a 12-hour half-life given once daily reaches steady state in about 2 to 3 days and accumulates moderately. A drug with a 2-week half-life, like many antibodies, needs months of follow-up.</p>
+  <h2>Calculating half-life</h2>
+    <p>The terminal half-life is calculated from the terminal elimination rate constant λz:</p>
+    <p>t½ = 0.693 / λz</p>
+    <p>λz is the slope of the log-linear terminal phase, estimated by regression on the last several measurable concentrations. Reliable estimates need enough points spanning a sufficient time, ideally covering at least two to three half-lives.</p>
+    <h2>Half-life and accumulation</h2>
+    <p>With repeated dosing at interval τ, the accumulation ratio for a drug with linear PK is approximately:</p>
+    <p>R = 1 / (1 − e^(−λz × τ))</p>
+    <p>If the dosing interval equals the half-life, accumulation is about 2-fold. If the interval is much longer than the half-life, accumulation is small.</p>
+    <h2>Time to steady state</h2>
+    <p>Steady state is reached after about 4 to 5 half-lives, regardless of dose. This determines how long MAD studies need to dose before steady-state PK is measured.</p>
+    <h2>Half-life and washout</h2>
+    <p>Crossover studies typically use washouts of at least 5 half-lives so that less than about 3% of the drug remains. See <a href="washout-period-crossover-studies.html">washout periods</a>.</p>
+    <h2>Half-life and dosing frequency</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Half-life</th><th>Typical dosing</th></tr></thead><tbody><tr><td>Very short (hours)</td><td>Multiple daily doses or modified release</td></tr><tr><td>Intermediate</td><td>Once or twice daily</td></tr><tr><td>Long (days)</td><td>Weekly or less frequent</td></tr><tr><td>Very long (weeks)</td><td>Monthly or less frequent, common for antibodies</td></tr></tbody></table></div>
+    <h2>Frequently asked questions</h2>
+    <h3>Why do different studies report different half-lives?</h3>
+    <p>Sampling duration and assay sensitivity affect which phase is captured. Longer sampling may reveal a longer terminal phase.</p>
+    <h3>Is half-life the same as duration of effect?</h3>
+    <p>Not necessarily. Effects may last longer or shorter than plasma half-life, depending on mechanism.</p>
   </div>
 </section>
 <section class="bg-light">
