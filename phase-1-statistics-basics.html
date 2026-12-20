@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Statistics Basics for Phase 1 Studies | InsightBio</title>
+  <meta name="description" content="The statistics behind Phase 1: descriptive summaries, geometric means, CV%, confidence intervals, power models, small samples and why hypothesis tests are limited." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/phase-1-statistics-basics.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Statistics Basics for Phase 1 Studies | InsightBio" />
+  <meta property="og:description" content="The statistics behind Phase 1: descriptive summaries, geometric means, CV%, confidence intervals, power models, small samples and why hypothesis tests are limited." />
+  <meta property="og:url" content="https://insightbio.ai/phase-1-statistics-basics.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Statistics Basics for Phase 1 Studies | InsightBio" />
+  <meta name="twitter:description" content="The statistics behind Phase 1: descriptive summaries, geometric means, CV%, confidence intervals, power models, small samples and why hypothesis tests are limited." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Statistics Basics for Phase 1 Studies", "item": "https://insightbio.ai/phase-1-statistics-basics.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Statistics Basics for Phase 1 Studies", "description": "The statistics behind Phase 1: descriptive summaries, geometric means, CV%, confidence intervals, power models, small samples and why hypothesis tests are limited.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-17", "mainEntityOfPage": "https://insightbio.ai/phase-1-statistics-basics.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why are PK data log-transformed?", "acceptedAnswer": {"@type": "Answer", "text": "Because they are usually right-skewed. Log-transformation makes them closer to normal and allows ratio-based comparisons."}}, {"@type": "Question", "name": "Are p-values used in Phase 1?", "acceptedAnswer": {"@type": "Answer", "text": "Rarely for safety. Confidence intervals and descriptive summaries are more informative in small studies."}}], "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Statistics Basics for Phase 1 Studies</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Statistics Basics for Phase 1 Studies</h1>
+  <p>What the numbers in a Phase 1 report mean.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Phase 1 studies are small, and most of their analyses are descriptive. Knowing how the common statistics work helps sponsors read reports and avoid over-interpreting results from a handful of participants.</p>
+    <h2>Descriptive statistics</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Statistic</th><th>Used for</th><th>Note</th></tr></thead><tbody><tr><td>Arithmetic mean and SD</td><td>Safety laboratory values, vital signs</td><td>Sensitive to outliers</td></tr><tr><td>Geometric mean and CV%</td><td>AUC, Cmax</td><td>PK parameters are usually log-normally distributed</td></tr><tr><td>Median and range</td><td>Tmax, skewed data</td><td>Tmax is discrete and not normally distributed</td></tr><tr><td>Counts and percentages</td><td>Adverse events</td><td>Report by dose and treatment</td></tr></tbody></table></div>
+    <h2>Why geometric means</h2>
+    <p>PK parameters tend to be skewed to the right: a few people have much higher exposure. Taking logarithms makes the distribution more symmetric. The geometric mean is the back-transformed mean of the logs, and the geometric CV% describes variability. See <a href="pk-variability-intra-inter-subject.html">PK variability</a>.</p>
+    <h2>Confidence intervals</h2>
+    <p>A 90% confidence interval for a ratio of geometric means is central to bioequivalence, food-effect and DDI studies. If the interval falls within predefined limits (such as 80.00% to 125.00%), the effect is considered absent or not clinically relevant. See <a href="geometric-mean-ratio-90-confidence-interval.html">GMR and 90% CI</a>.</p>
+    <h2>Dose proportionality</h2>
+    <p>The power model (log AUC = a + b × log dose) estimates the slope b. A slope near 1, with a confidence interval within predefined limits, supports dose proportionality. See <a href="dose-proportionality-studies.html">dose proportionality</a>.</p>
+    <h2>Small samples</h2>
+    <p>With six or eight participants per cohort, estimates are uncertain. One unusual value can change the mean noticeably. Present individual data alongside summaries, and avoid formal hypothesis testing for safety comparisons between small groups.</p>
+    <h2>Pooled placebo</h2>
+    <p>In dose-escalation studies, placebo participants from all cohorts are often pooled into one group for comparison, increasing its size.</p>
+    <h2>Pre-specification</h2>
+    <p>Analyses should be described in the statistical analysis plan before database lock. Post-hoc analyses are labeled as such. See <a href="statistical-analysis-plan-phase-1.html">statistical analysis plan</a> and <a href="sample-size-phase-1.html">sample size</a>.</p>
+    <h2>Our approach</h2>
+    <p>Our biostatistics team writes the SAP with the sponsor, presents individual and summary data clearly and explains uncertainty in plain language in the CSR.</p>
+  </div>
+</section>
+<section class="bg-light">
+  <div class="section-inner narrow">
+    <div class="section-header">
+      <span class="section-label">FAQ</span>
+      <h2>FAQ</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item"><summary>Why are PK data log-transformed?</summary><p>Because they are usually right-skewed. Log-transformation makes them closer to normal and allows ratio-based comparisons.</p></details>
+      <details class="faq-item"><summary>Are p-values used in Phase 1?</summary><p>Rarely for safety. Confidence intervals and descriptive summaries are more informative in small studies.</p></details>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="geometric-mean-ratio-90-confidence-interval.html"><strong>GMR and 90% CI</strong><span>How BE is judged</span></a>
+      <a class="link-card" href="dose-proportionality-studies.html"><strong>Dose proportionality</strong><span>Power model and design</span></a>
+      <a class="link-card" href="pk-variability-intra-inter-subject.html"><strong>PK variability</strong><span>Within and between subjects</span></a>
+      <a class="link-card" href="statistical-analysis-plan-phase-1.html"><strong>Statistical analysis plan</strong><span>SAP for Phase 1</span></a>
+      <a class="link-card" href="sample-size-phase-1.html"><strong>Sample size in Phase 1</strong><span>How many subjects</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
