@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="css/style.css" />
   <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
   <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Query Management in Clinical Data", "item": "https://insightbio.ai/query-management-clinical-data.html"}], "@context": "https://schema.org"}</script>
-  <script type="application/ld+json">{"@type": "Article", "headline": "Query Management in Clinical Data", "description": "How data queries work in clinical trials: automatic and manual queries, timelines, metrics and ways to reduce queries in fast Phase 1 studies.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-17", "mainEntityOfPage": "https://insightbio.ai/query-management-clinical-data.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Query Management in Clinical Data", "description": "How data queries work in clinical trials: automatic and manual queries, timelines, metrics and ways to reduce queries in fast Phase 1 studies.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/query-management-clinical-data.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
 </head>
 <body>
 
@@ -79,6 +79,19 @@
     <ul class="check-list"><li>Good <a href="crf-design-phase-1.html">CRF design</a> and edit checks</li><li>Site training before first subject</li><li>Fast data entry after each visit</li><li>Clear completion guidelines</li></ul>
     <h2>Phase 1 timing</h2>
     <p>Escalation decisions need clean cohort data. Resolve queries cohort by cohort, not only before <a href="database-lock-process.html">database lock</a>.</p>
+  <h2>Query lifecycle</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Stage</th><th>Description</th></tr></thead><tbody><tr><td>Raised</td><td>Automatically by edit checks or manually by data managers or monitors</td></tr><tr><td>Open</td><td>Awaiting site response</td></tr><tr><td>Answered</td><td>Site responds, corrects data or explains</td></tr><tr><td>Closed</td><td>Data manager accepts the response</td></tr><tr><td>Re-queried</td><td>If the response is insufficient</td></tr></tbody></table></div>
+    <h2>Writing good queries</h2>
+    <ul class="check-list"><li>Be specific: identify the field, value and issue</li><li>Be neutral: do not lead the site to a particular answer</li><li>Be concise: one issue per query</li><li>Use standard wording where possible</li></ul>
+    <h2>Reducing query volume</h2>
+    <ul class="check-list"><li>Well-designed CRFs with clear instructions</li><li>Training before first participant</li><li>Smart edit checks that avoid false alarms</li><li>Real-time feedback to sites on common errors</li></ul>
+    <h2>Metrics</h2>
+    <p>Track open queries, age of queries, queries per participant and queries by form. High query rates on specific forms point to design or training problems.</p>
+    <h2>Frequently asked questions</h2>
+    <h3>Who can close a query?</h3>
+    <p>Typically data managers or monitors, depending on the query type.</p>
+    <h3>Do queries delay database lock?</h3>
+    <p>Yes. All queries must be resolved before lock, so timely resolution is essential.</p>
   </div>
 </section>
 
