@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="css/style.css" />
   <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
   <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Designing a PK Sampling Schedule", "item": "https://insightbio.ai/pk-sampling-schedule-design.html"}], "@context": "https://schema.org"}</script>
-  <script type="application/ld+json">{"@type": "Article", "headline": "Designing a PK Sampling Schedule", "description": "How to design PK sampling schedules for Phase 1 and BE studies: capturing Cmax, the terminal phase, AUC extrapolation, half-life assumptions and practical limits.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-17", "mainEntityOfPage": "https://insightbio.ai/pk-sampling-schedule-design.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Designing a PK Sampling Schedule", "description": "How to design PK sampling schedules for Phase 1 and BE studies: capturing Cmax, the terminal phase, AUC extrapolation, half-life assumptions and practical limits.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/pk-sampling-schedule-design.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
 </head>
 <body>
 
@@ -78,6 +78,22 @@
     <h2>Practical execution</h2>
     <ul class="check-list"><li>Synchronized electronic timekeeping and recorded actual sampling times</li><li>Allowable time windows defined in the protocol</li><li>Immediate processing, labeling and freezing</li><li>Deviations documented and reflected in the analysis</li></ul>
     <p>Our unit uses synchronized timekeeping for every sample. See <a href="bioequivalence-study-design.html">bioequivalence study design</a>.</p>
+  <h2>Example SAD sampling schedule for an oral drug</h2>
+    <p>Illustrative only; the right schedule depends on expected Tmax and half-life.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Phase of the curve</th><th>Example time points</th></tr></thead><tbody><tr><td>Pre-dose</td><td>0 h</td></tr><tr><td>Absorption</td><td>0.25, 0.5, 1, 1.5, 2 h</td></tr><tr><td>Around peak</td><td>3, 4, 6 h</td></tr><tr><td>Distribution and elimination</td><td>8, 12, 24 h</td></tr><tr><td>Terminal phase</td><td>36, 48, 72 h and later for long half-lives</td></tr></tbody></table></div>
+    <h2>How to set the schedule</h2>
+    <ol class="steps"><li>Use predicted human PK from nonclinical data or modeling</li><li>Place several samples before and around the expected Tmax</li><li>Cover at least three to five half-lives to estimate λz and AUC0-inf</li><li>Adjust after early cohorts if the observed profile differs</li><li>Check total blood volume against limits</li></ol>
+    <h2>Sampling for MAD</h2>
+    <p>MAD schedules usually include full profiles on day 1 and at steady state, with trough samples on intervening days to confirm when steady state is reached.</p>
+    <h2>Sampling windows</h2>
+    <p>Protocols define allowed windows around nominal times, tighter early (for example, a minute or two) and wider later. Actual times are always recorded and used in analysis.</p>
+    <h2>PK and PD alignment</h2>
+    <p>When PD markers or ECGs are collected, align them with PK samples to allow exposure-response analysis. Plan the order of procedures at each time point to avoid conflicts.</p>
+    <h2>Frequently asked questions</h2>
+    <h3>How many samples are typical?</h3>
+    <p>Often 15 to 20 per profile in SAD, depending on the drug. Fewer may be enough in later studies with known PK.</p>
+    <h3>Can sparse sampling be used?</h3>
+    <p>In patient studies and population PK analyses, yes. Dense sampling is standard in healthy-volunteer Phase 1.</p>
   </div>
 </section>
 
