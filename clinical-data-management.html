@@ -102,6 +102,25 @@
     <h2>Questions to ask a data management provider</h2>
     <ol class="steps"><li>Which EDC system do you use, and is it Part 11 compliant?</li><li>How long does database build take?</li><li>How quickly is data entered after each visit?</li><li>How do you prepare data for SRC meetings?</li><li>Do you produce CDISC SDTM and ADaM datasets?</li><li>What is your typical time from last visit to database lock?</li></ol>
     <p><a href="contact.html">Talk to us about data management for your study</a>.</p>
+    <h2>Data management plan: what it should contain</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Section</th><th>Content</th></tr></thead><tbody><tr><td>Roles and responsibilities</td><td>Data manager, programmers, statisticians, sponsor contacts</td></tr><tr><td>Systems</td><td>EDC, coding dictionaries and versions, external data systems</td></tr><tr><td>CRF and database design</td><td>Specifications, review and approval</td></tr><tr><td>Edit checks</td><td>Specification, testing, change control</td></tr><tr><td>Data entry timelines</td><td>Expected time from visit to entry</td></tr><tr><td>Query process</td><td>Who raises, who answers, timelines</td></tr><tr><td>External data</td><td>Laboratory, ECG, PK transfer specifications and reconciliation</td></tr><tr><td>Coding</td><td>MedDRA and WHODrug versions, review process</td></tr><tr><td>SAE reconciliation</td><td>Frequency and method</td></tr><tr><td>Interim data cuts</td><td>For SRC meetings, content and timing</td></tr><tr><td>Database lock</td><td>Checklist, sign-offs, unlock procedure</td></tr><tr><td>Archiving</td><td>Format and retention</td></tr></tbody></table></div>
+    <h2>User acceptance testing</h2>
+    <p>Before go-live, the EDC build is tested against the protocol and CRF specifications. Test scripts cover visits, forms, edit checks, derivations and user roles. Findings are fixed and retested. A signed UAT report is filed in the trial master file.</p>
+    <h2>External data transfers</h2>
+    <p>Laboratory, ECG and bioanalytical data usually arrive as files from vendors. A data transfer agreement defines file format, variables, frequency and checks. Reconciliation ensures that every sample and result matches a participant and visit in the EDC.</p>
+    <h2>Preparing SRC data packages</h2>
+    <p>For each SRC meeting, the data team prepares agreed outputs, for example:</p>
+    <ul class="check-list"><li>Participant disposition</li><li>Adverse events by dose and severity</li><li>Vital signs, ECG and laboratory listings with flags</li><li>Available PK concentrations and preliminary parameters</li></ul>
+    <p>The package is reviewed for completeness before release. A clear cut-off time for data entry helps the team deliver on schedule.</p>
+    <h2>Key metrics to track</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Metric</th><th>Why it matters</th></tr></thead><tbody><tr><td>Time from visit to data entry</td><td>Drives SRC readiness</td></tr><tr><td>Open queries and their age</td><td>Indicates data cleaning progress</td></tr><tr><td>Query rate per page</td><td>Signals CRF or site training issues</td></tr><tr><td>Time from last visit to lock</td><td>Drives topline timing</td></tr><tr><td>Number of database unlocks</td><td>Indicates lock quality</td></tr></tbody></table></div>
+    <h2>Data standards and future submissions</h2>
+    <p>Collecting data with CDISC CDASH-aligned CRFs and planning SDTM mapping early reduces cost at submission. Even for a single Phase 1 study, SDTM datasets may be needed for an IND or a later NDA. Agree with your CRO whether SDTM and ADaM are in scope.</p>
+    <h2>Frequently asked questions</h2>
+    <h3>Can we use our own EDC with your site?</h3>
+    <p>Yes, sites can enter data into a sponsor's EDC. Training and access need to be arranged before the SIV.</p>
+    <h3>How quickly can topline results be ready?</h3>
+    <p>Topline tables can be ready soon after database lock if outputs are programmed and validated in advance on test data.</p>
   </div>
 </section>
 
