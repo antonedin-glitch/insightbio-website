@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="css/style.css" />
   <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
   <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Case Report Form Design for Phase 1", "item": "https://insightbio.ai/crf-design-phase-1.html"}], "@context": "https://schema.org"}</script>
-  <script type="application/ld+json">{"@type": "Article", "headline": "Case Report Form Design for Phase 1", "description": "How to design case report forms for Phase 1: CDASH standards, capturing actual times, avoiding duplicate data, edit checks and site input.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-17", "mainEntityOfPage": "https://insightbio.ai/crf-design-phase-1.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Case Report Form Design for Phase 1", "description": "How to design case report forms for Phase 1: CDASH standards, capturing actual times, avoiding duplicate data, edit checks and site input.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/crf-design-phase-1.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
 </head>
 <body>
 
@@ -78,6 +78,17 @@
     <h2>Site input</h2>
     <p>Ask the site to review draft CRFs. They know which formats match their source documents and workflow.</p>
     <p>See <a href="edc-system-selection.html">choosing an EDC</a> and <a href="clinical-data-management.html">clinical data management</a>.</p>
+  <h2>Good CRF design practices</h2>
+    <ul class="check-list"><li>Collect only data needed for the protocol objectives and safety</li><li>Use standard formats aligned with CDISC CDASH</li><li>Avoid free text where coded fields work</li><li>Make fields unambiguous with clear units</li><li>Group fields in the order site staff collect data</li><li>Avoid duplicating data already transferred from labs or devices</li></ul>
+    <h2>Phase 1 forms</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Form</th><th>Content</th></tr></thead><tbody><tr><td>Dosing</td><td>Time, dose, batch, fasting status</td></tr><tr><td>PK sampling</td><td>Nominal and actual times, deviations</td></tr><tr><td>Vital signs</td><td>Time-matched sets</td></tr><tr><td>ECG</td><td>Intervals, interpretation</td></tr><tr><td>Adverse events</td><td>Term, onset, severity, causality, outcome</td></tr><tr><td>Concomitant medications</td><td>Name, dose, dates</td></tr><tr><td>Confinement</td><td>Check-in and discharge times</td></tr></tbody></table></div>
+    <h2>Testing the CRF</h2>
+    <p>Before go-live, site staff and data managers test the CRF with sample scenarios. Feedback on layout and wording reduces errors.</p>
+    <h2>Frequently asked questions</h2>
+    <h3>Paper or electronic CRF?</h3>
+    <p>Electronic CRFs in EDC are standard, with faster data availability and built-in checks.</p>
+    <h3>Can CRFs change mid-study?</h3>
+    <p>Yes, through controlled change processes, but changes add work and risk.</p>
   </div>
 </section>
 
