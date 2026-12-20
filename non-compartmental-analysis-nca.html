@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="css/style.css" />
   <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
   <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Non-Compartmental Analysis (NCA)", "item": "https://insightbio.ai/non-compartmental-analysis-nca.html"}], "@context": "https://schema.org"}</script>
-  <script type="application/ld+json">{"@type": "Article", "headline": "Non-Compartmental Analysis (NCA)", "description": "Non-compartmental analysis (NCA) explained: the PK parameters it produces, how lambda-z is chosen, common pitfalls, and when to use modeling instead.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-17", "mainEntityOfPage": "https://insightbio.ai/non-compartmental-analysis-nca.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Non-Compartmental Analysis (NCA)", "description": "Non-compartmental analysis (NCA) explained: the PK parameters it produces, how lambda-z is chosen, common pitfalls, and when to use modeling instead.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/non-compartmental-analysis-nca.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
   <script type="application/ld+json">{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which software is used for NCA?", "acceptedAnswer": {"@type": "Answer", "text": "Validated tools such as Phoenix WinNonlin or R-based packages are common. The key is pre-specified rules and a documented, validated process."}}], "@context": "https://schema.org"}</script>
 </head>
 <body>
@@ -80,6 +80,17 @@
     <h2>NCA vs modeling</h2>
     <p>NCA is simple and robust for summary parameters. <strong>Population PK</strong> modeling is better for sparse data, covariate effects and simulations for dose selection. Many programs use both.</p>
     <p>Our team performs NCA with pre-specified rules in the statistical analysis plan, using actual sampling times.</p>
+  <h2>NCA workflow</h2>
+    <ol class="steps"><li>Receive concentration data and actual sampling times</li><li>Handle BLQ values per the analysis plan</li><li>Calculate Cmax, Tmax directly from data</li><li>Estimate λz from terminal log-linear phase</li><li>Calculate AUC0-t, AUC0-inf, % extrapolated</li><li>Derive CL/F, Vz/F, t½</li><li>Compute summary statistics by dose or treatment</li><li>Quality control of calculations</li></ol>
+    <h2>λz selection rules</h2>
+    <p>Commonly at least three points in the terminal phase, excluding Cmax, with acceptable fit (for example adjusted R²). Rules should be pre-specified and applied consistently.</p>
+    <h2>Software</h2>
+    <p>Validated software such as Phoenix WinNonlin or validated R packages are commonly used. Validation and version control are needed for regulatory work.</p>
+    <h2>Frequently asked questions</h2>
+    <h3>NCA or modeling?</h3>
+    <p>NCA is standard for Phase 1 reports; modeling complements it for predictions.</p>
+    <h3>Should actual or nominal times be used?</h3>
+    <p>Actual times are preferred for parameter calculation.</p>
   </div>
 </section>
 <section class="bg-light">
