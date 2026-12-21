@@ -103,6 +103,17 @@
     <h2>Software and validation</h2>
     <p>Common software includes SAS, R and Phoenix WinNonlin. Analyses should be validated, for example by independent programming.</p>
     <p>BE statistical methods follow FDA and EMA guidance. Confirm current documents.</p>
+    <h2>From model output to the 90% confidence interval</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Step</th><th>What happens</th></tr></thead><tbody><tr><td>Log-transform AUC and Cmax</td><td>Makes the data closer to normal and ratios additive</td></tr><tr><td>Fit the model</td><td>Terms for sequence, subject within sequence, period and treatment</td></tr><tr><td>Estimate the treatment difference</td><td>Difference in log means between test and reference</td></tr><tr><td>Build the 90% confidence interval</td><td>Using the residual error from the model</td></tr><tr><td>Back-transform</td><td>Exponentiate to get the geometric mean ratio and its interval</td></tr><tr><td>Compare with limits</td><td>Usually 80.00% to 125.00%</td></tr></tbody></table></div>
+    <h2>Estimating within-subject CV</h2>
+    <p>The residual mean square error from the model gives the within-subject variability. A common formula is CV = square root of (exp(MSE) − 1). This estimate helps plan future studies and decide whether a product is highly variable.</p>
+    <h2>Fixed versus mixed effects</h2>
+    <p>Some regulators expect subject to be treated as a fixed effect in a standard crossover analysis, while mixed models are used for replicate designs or when data are incomplete. The analysis plan should state the model and software used.</p>
+    <h2>Rounding rules</h2>
+    <p>Confidence intervals are usually reported with two decimal places, and limits are applied to rounded values. The analysis plan should define rounding to avoid disputes.</p>
+    <h2>Sensitivity analyses</h2>
+    <p>Sensitivity analyses, such as excluding outliers or using different handling of missing data, show whether conclusions are robust. These are reported alongside the main analysis but do not replace it.</p>
+    <p>These points are general. Confirm current guidance for statistical approaches in bioequivalence.</p>
   </div>
 </section>
 <section class="bg-light">
