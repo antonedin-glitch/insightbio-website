@@ -99,6 +99,18 @@
     <h2>Common mistakes</h2>
     <ul class="check-list"><li>Too few samples in the elimination phase, making λz unreliable</li><li>Using λz estimated from too few points</li><li>Including concentrations below the limit of quantification incorrectly</li><li>Mixing actual and nominal sampling times</li></ul>
     <p>See <a href="non-compartmental-analysis-nca.html">non-compartmental analysis</a> and <a href="lloq-and-blq-handling.html">LLOQ and BLQ handling</a>.</p>
+    <h2>Linear and log-linear trapezoidal methods</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Method</th><th>How it calculates each segment</th><th>Best use</th></tr></thead><tbody><tr><td>Linear trapezoidal</td><td>Average of two concentrations times the time interval</td><td>Rising concentrations</td></tr><tr><td>Log-linear trapezoidal</td><td>Uses the logarithmic decline between two points</td><td>Falling concentrations</td></tr><tr><td>Linear-up log-down</td><td>Linear when rising, log when falling</td><td>Common default in modern software</td></tr></tbody></table></div>
+    <p>The log-linear method gives a more accurate area during the elimination phase because concentrations often fall exponentially. Using linear trapezoids for falling concentrations slightly overestimates AUC, especially when samples are far apart. The analysis plan should state which method is used.</p>
+    <h2>Sampling schedule and AUC accuracy</h2>
+    <p>AUC accuracy depends on sampling. Too few samples around the peak can miss Cmax and distort AUC. Too short a sampling period leaves a large extrapolated portion. A common target is that the extrapolated part of AUC0-inf is less than 20% of the total. Planning sampling with predicted PK from earlier studies helps meet this.</p>
+    <h2>AUC in dose-normalized comparisons</h2>
+    <p>Dividing AUC by dose allows comparisons across dose levels. If dose-normalized AUC stays constant across doses, PK is likely linear. If it rises with dose, clearance may be saturating. This simple check is often the first step in dose proportionality assessment.</p>
+    <h2>Unbound AUC</h2>
+    <p>For safety margins and some interaction assessments, unbound AUC (total AUC times the unbound fraction) is more relevant than total AUC, because only free drug acts. Comparisons between species or between healthy volunteers and patients with different protein binding should consider unbound exposure.</p>
+    <h2>AUC and efficacy</h2>
+    <p>For many drugs, AUC is linked to efficacy and safety. Exposure-response analyses use AUC to choose doses and assess the impact of factors that change exposure, such as food, interactions or organ impairment.</p>
+    <p>These points are general. Confirm methods in the study's analysis plan.</p>
   </div>
 </section>
 <section class="bg-light">
