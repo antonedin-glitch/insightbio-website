@@ -76,6 +76,23 @@
     <p>See <a href="phase-1-vendor-qualification.html">vendor qualification</a>.</p>
   <h2>Example KPI set</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>KPI</th><th>Example target</th></tr></thead><tbody><tr><td>Start-up on time</td><td>Milestones met as planned</td></tr><tr><td>Enrollment versus plan</td><td>On or ahead</td></tr><tr><td>Data entry timeliness</td><td>Within agreed days</td></tr><tr><td>Query resolution</td><td>Within agreed days</td></tr><tr><td>SRC packages on time</td><td>All delivered by cut-off</td></tr><tr><td>Database lock</td><td>Within agreed weeks of last visit</td></tr></tbody></table></div>
+    <h2>How to define a KPI so it works</h2>
+    <p>A KPI only helps if everyone calculates it the same way. Write each one as a short specification.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Field</th><th>Example for "data entry timeliness"</th></tr></thead><tbody><tr><td>Definition</td><td>Days from participant visit to data entered in EDC</td></tr><tr><td>Data source</td><td>EDC audit trail</td></tr><tr><td>Calculation</td><td>Median and 90th percentile per cohort</td></tr><tr><td>Target</td><td>Median of 3 working days or less</td></tr><tr><td>Review frequency</td><td>Weekly during dosing, monthly otherwise</td></tr><tr><td>Owner</td><td>CRO data manager</td></tr><tr><td>Action threshold</td><td>90th percentile above 7 days for two weeks running</td></tr></tbody></table></div>
+    <p>Without a written definition, a vendor may report "average" days while the sponsor expects "median", and both sides argue about numbers instead of fixing problems.</p>
+    <h2>Leading vs lagging indicators</h2>
+    <p>Lagging indicators tell you what already went wrong, such as missed database lock dates. Leading indicators warn earlier.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Leading indicator</th><th>What it predicts</th></tr></thead><tbody><tr><td>Screening rate in the first two weeks</td><td>Whether the cohort will fill on time</td></tr><tr><td>Open queries older than 14 days</td><td>Delay to database lock</td></tr><tr><td>PK sample shipments delayed</td><td>Late PK results for dose escalation</td></tr><tr><td>Staff turnover at the CRO</td><td>Quality problems and lost knowledge</td></tr><tr><td>Overdue monitoring reports</td><td>Gaps in oversight</td></tr></tbody></table></div>
+    <p>Phase 1 studies move fast, so leading indicators matter more than in long Phase 3 trials. A two-week delay in PK results can hold a whole escalation step.</p>
+    <h2>Worked example (illustrative)</h2>
+    <p>A sponsor tracks "days from last PK sample to PK results for the safety review committee". The contract target is 10 working days. In cohort 2 the result arrives in 14 days. Instead of waiting for the final report, the sponsor asks why. The bioanalytical lab had batched samples to save cost. The team agrees to run each cohort as its own batch, and cohort 3 results arrive in 8 days. The KPI did its job: it showed the delay early and pointed to a fixable cause.</p>
+    <h2>Building a simple dashboard</h2>
+    <p>Most small sponsors do not need special software. A shared spreadsheet or the CRO's reporting portal is enough if it shows:</p>
+    <ol class="steps"><li>The KPI value for the latest period.</li><li>The target and the action threshold.</li><li>A trend over the last several periods.</li><li>A short comment from the owner when the KPI is off target.</li></ol>
+    <p>See <a href="study-status-reporting-dashboards.html">study status reporting</a> for layout ideas.</p>
+    <h2>Avoiding KPI pitfalls</h2>
+    <ul class="check-list"><li><strong>Too many KPIs.</strong> Ten good indicators are better than forty that nobody reads.</li><li><strong>Targets that drive the wrong behavior.</strong> A target for "queries closed" can lead to queries being closed without real answers. Pair speed measures with quality checks.</li><li><strong>No consequence.</strong> Agree in the contract what happens when targets are missed repeatedly, such as a corrective action plan.</li><li><strong>Ignoring the sponsor's own KPIs.</strong> Late sponsor review of documents is a common cause of delay. Track it too.</li></ul>
+    <p>See also <a href="quality-agreements-cro.html">quality agreements</a> and <a href="cro-governance-steering-committee.html">CRO governance</a>.</p>
   </div>
 </section>
 
