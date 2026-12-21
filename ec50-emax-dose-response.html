@@ -98,6 +98,20 @@
     <p>Once EC50 and PK are known, simulations can predict the dose needed to keep concentrations above, for example, EC80 for most of the dosing interval. These predictions guide Phase 2 dose selection and support dose optimization discussions with regulators.</p>
     <h2>Common pitfalls</h2>
     <ul class="check-list"><li>Fitting Emax with data only on the rising part of the curve gives unreliable Emax estimates.</li><li>Using total instead of free concentration can mislead for highly bound drugs.</li><li>Ignoring tolerance or time-dependent effects can bias estimates.</li></ul>
+    <h2>Emax versus linear and log-linear models</h2>
+    <p>Simpler models are sometimes used when data are limited. Each has a place, but each can mislead if applied outside the observed range:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Model</th><th>Shape</th><th>When it fits</th><th>Risk</th></tr></thead><tbody><tr><td>Linear</td><td>Effect rises in proportion to concentration</td><td>Concentrations far below EC50</td><td>Overpredicts effect at high doses</td></tr><tr><td>Log-linear</td><td>Effect rises with log concentration</td><td>Middle of the curve (about 20 to 80% of Emax)</td><td>Cannot describe baseline or plateau</td></tr><tr><td>Emax</td><td>Hyperbolic rise to a plateau</td><td>Data spanning low to near-maximal effect</td><td>Needs enough data near and above EC50</td></tr><tr><td>Sigmoid Emax</td><td>Steeper or shallower S-shape</td><td>Clear threshold or very steep response</td><td>Hill coefficient poorly estimated with sparse data</td></tr></tbody></table></div>
+    <p>If Phase 1 data only cover the lower part of the curve, report the linear slope honestly and avoid extrapolating to an Emax that was never observed.</p>
+    <h2>Worked dose selection (illustrative)</h2>
+    <p>Assume a simple Emax model with Emax of 100% inhibition and EC50 of 50 ng/mL. The fraction of maximal effect at a given concentration is C / (EC50 + C):</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Concentration (ng/mL)</th><th>Fraction of Emax</th></tr></thead><tbody><tr><td>50</td><td>50%</td></tr><tr><td>150</td><td>75%</td></tr><tr><td>200</td><td>80%</td></tr><tr><td>450</td><td>90%</td></tr></tbody></table></div>
+    <p>To reach 80% of Emax you need 4 times the EC50, or 200 ng/mL. Going from 80% to 90% needs more than double the concentration again (450 ng/mL). This is why pushing doses toward the plateau often buys little extra effect and more toxicity.</p>
+    <p>If the Hill coefficient is 2 instead of 1, 80% of Emax is reached at EC50 x 4^(1/2), or 2 x EC50 = 100 ng/mL. A steeper curve means a narrower window between little effect and near-maximal effect.</p>
+    <p>Now convert the target into a dose. With apparent clearance (CL/F) of 10 L/h and once-daily dosing, the average steady-state concentration is Dose / (CL/F x 24 h). A target Cavg of 200 ng/mL (0.2 mg/L) gives 0.2 x 10 x 24 = 48 mg per day. Trough concentrations will be lower than the average, so check whether the effect must be maintained at trough before choosing the dose.</p>
+    <h2>Time delays and hysteresis</h2>
+    <p>Effects often lag behind plasma concentrations because the drug must reach its site of action or because the response itself takes time to develop. Plotting effect against concentration for each timepoint can then produce a loop rather than a single curve. An effect-compartment model, or an indirect-response model for effects driven by turnover of a biomarker, usually resolves this. Ignoring the delay biases the EC50 estimate.</p>
+    <h2>Reporting checklist</h2>
+    <ul class="check-list"><li>Model chosen and why simpler or more complex models were rejected</li><li>Parameter estimates with confidence intervals or standard errors</li><li>Range of observed concentrations relative to the estimated EC50</li><li>Handling of placebo and baseline effects</li><li>Plots of observed versus predicted effect over time</li><li>Statement of how the results inform the next dose range</li></ul>
   </div>
 </section>
 <section class="bg-light">
