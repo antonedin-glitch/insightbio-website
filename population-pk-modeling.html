@@ -88,6 +88,18 @@
     <h2>Frequently asked questions</h2>
     <h3>Can Phase 1 data alone support a popPK model?</h3>
     <p>They start the model; later-phase sparse data refine it.</p>
+    <h2>Typical model building sequence</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Step</th><th>Purpose</th><th>Example output</th></tr></thead><tbody><tr><td>Data assembly</td><td>Combine dosing, sampling and covariate data</td><td>NONMEM-ready dataset</td></tr><tr><td>Structural model</td><td>Choose 1-, 2- or 3-compartment, absorption model</td><td>Two-compartment with first-order absorption</td></tr><tr><td>Statistical model</td><td>Between-subject and residual variability</td><td>IIV on CL and V, proportional error</td></tr><tr><td>Covariate model</td><td>Explain variability with subject factors</td><td>CL related to body weight and eGFR</td></tr><tr><td>Evaluation</td><td>Check fit and predictive performance</td><td>Goodness-of-fit plots, VPC</td></tr><tr><td>Simulation</td><td>Answer development questions</td><td>Predicted exposure at candidate doses</td></tr></tbody></table></div>
+    <h2>Worked covariate illustration</h2>
+    <p>Illustrative values. A final model has clearance CL = 10 L/h × (WT/70)^0.75 × (eGFR/90)^0.4. For a 50 kg subject with eGFR 60 mL/min/1.73m²:</p>
+    <ul class="check-list"><li>Weight factor: (50/70)^0.75 ≈ 0.78</li><li>Renal factor: (60/90)^0.4 ≈ 0.85</li><li>Predicted CL ≈ 10 × 0.78 × 0.85 ≈ 6.6 L/h</li></ul>
+    <p>Exposure (AUC = Dose/CL) would be about 50% higher than for a typical 70 kg subject with normal renal function. Simulations like this help decide whether dose adjustments are needed.</p>
+    <h2>Data quality points that matter</h2>
+    <ol class="steps"><li>Accurate dose and sample times, including actual times, not nominal.</li><li>Clear handling of BLQ values (for example M3 method or exclusion with justification).</li><li>Covariates recorded consistently across studies.</li><li>Documentation of protocol deviations affecting PK.</li></ol>
+    <h2>How Phase 1 data are used</h2>
+    <p>Rich Phase 1 sampling defines the structural model well. Later sparse data from patients are added to estimate covariate effects across a wider population. A model started in Phase 1 and updated through development is often more reliable than one built only at the end.</p>
+    <h2>Regulatory reporting</h2>
+    <p>FDA guidance on population pharmacokinetics describes expectations for analysis plans, datasets and reports. Confirm current guidance.</p>
   </div>
 </section>
 <section class="bg-light">
