@@ -98,6 +98,15 @@
     <h2>Checklist for sponsors</h2>
     <ol class="steps"><li>Confirm the CRO builds SDTM from the start, not after the study.</li><li>Agree controlled terminology versions, such as MedDRA.</li><li>Ask for a sample dataset and Define-XML early.</li><li>Plan validation with an FDA-accepted conformance tool.</li></ol>
     <p>See also <a href="clinical-data-management.html">clinical data management</a>, <a href="database-lock-process.html">database lock</a> and <a href="tables-listings-figures-tlf.html">tables, listings and figures</a>.</p>
+    <h2>Common SDTM mapping challenges in Phase 1</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Challenge</th><th>Example</th><th>Practical approach</th></tr></thead><tbody><tr><td>Nominal vs actual times</td><td>PK sample planned at 2 h, drawn at 2 h 3 min</td><td>Store both, with clear variables</td></tr><tr><td>Multiple ECG replicates</td><td>Triplicate ECGs at each time point</td><td>Record each replicate, derive averages in ADaM</td></tr><tr><td>Telemetry data</td><td>Continuous recordings</td><td>Map extracted values, not raw streams</td></tr><tr><td>Dose escalation cohorts</td><td>Different doses by cohort</td><td>Clear treatment variables and arm codes</td></tr><tr><td>Unscheduled assessments</td><td>Repeat labs after abnormal values</td><td>Use visit numbering conventions</td></tr><tr><td>Sponsor-specific PD tests</td><td>Novel biomarker</td><td>Custom domain or findings domain with clear documentation</td></tr></tbody></table></div>
+    <h2>ADaM datasets for PK and safety</h2>
+    <p>Phase 1 analyses rely on a few key ADaM datasets: a subject-level dataset (ADSL), adverse events (ADAE), laboratory data (ADLB), vital signs (ADVS), ECG (ADEG) and PK concentrations and parameters (ADPC and ADPP). Derivation rules, such as how baseline is defined and how below-limit values are handled, should be written in the statistical analysis plan and reflected in the ADaM specifications.</p>
+    <h2>Timing of standardization work</h2>
+    <p>Building SDTM and ADaM at the end of a study often means rework, because data collection may not match standard needs. Designing CRFs with CDASH standards, defining controlled terminology early and building SDTM programs during the study allows faster topline results. For dose escalation, interim datasets may be needed after each cohort, so programs that run repeatedly save time.</p>
+    <h2>Validation and submission readiness</h2>
+    <p>Datasets are checked against standard conformance rules using validation tools. Reports list issues that should be fixed or explained in the reviewer's guide. A define.xml file describes datasets and variables, and reviewer's guides explain decisions. Starting these documents during the study, rather than at submission, avoids delays.</p>
+    <p>Confirm current FDA data standards requirements and the study data technical conformance guide.</p>
   </div>
 </section>
 <section class="bg-light">
