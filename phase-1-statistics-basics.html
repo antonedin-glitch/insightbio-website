@@ -97,6 +97,17 @@
     <p>Write the SAP before database lock. It defines populations, handling of missing data, outliers and the exact models. See <a href="statistical-analysis-plan-phase-1.html">statistical analysis plan</a> and <a href="sample-size-phase-1.html">sample size</a>.</p>
     <h2>Common pitfalls</h2>
     <ul class="check-list"><li>Using arithmetic means for PK ratios.</li><li>Excluding outliers after seeing the data without a pre-set rule.</li><li>Running many unplanned tests in small studies and treating chance findings as real.</li></ul>
+    <h2>Common summary measures for PK</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Measure</th><th>Use</th></tr></thead><tbody><tr><td>Geometric mean</td><td>Summary of AUC and Cmax, which are often skewed</td></tr><tr><td>Geometric coefficient of variation</td><td>Variability for log-normal data</td></tr><tr><td>Median and range</td><td>Tmax and other non-normal parameters</td></tr><tr><td>Arithmetic mean and standard deviation</td><td>Some safety measures</td></tr><tr><td>90% confidence interval of a ratio</td><td>Comparisons such as food effect or BE</td></tr></tbody></table></div>
+    <h2>Comparing treatments</h2>
+    <p>Phase 1 comparisons, such as fed versus fasted or test versus reference, usually use log-transformed data and mixed models. Results are expressed as ratios of geometric means with confidence intervals. Interpretation depends on prespecified limits or clinical judgment.</p>
+    <h2>Small sample sizes</h2>
+    <p>With few participants per cohort, statistical tests have limited power. Phase 1 analyses focus on estimation and description rather than formal hypothesis testing. Confidence intervals show the precision of estimates.</p>
+    <h2>Safety data</h2>
+    <p>Safety data are usually summarized descriptively: number and percentage of participants with adverse events, laboratory changes and vital sign changes by dose. Graphs of individual data help identify patterns.</p>
+    <h2>Pre-specifying methods</h2>
+    <p>The statistical analysis plan defines populations, methods and handling of missing data before unblinding. This prevents bias and supports credibility.</p>
+    <p>These points are general. Work with a statistician for each study.</p>
   </div>
 </section>
 <section class="bg-light">
