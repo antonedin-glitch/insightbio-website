@@ -85,6 +85,21 @@
     <p>Free and total target levels, receptor occupancy and downstream PD markers help connect PK with target binding.</p>
     <h2>Checklist</h2>
     <ul class="check-list"><li>Sample over a wide dose range in SAD</li><li>Measure free and total drug if relevant</li><li>Measure target levels where feasible</li><li>Use modeling to choose MAD and Phase 2 doses</li></ul>
+    <h2>How TMDD shows up in SAD data (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Dose</th><th>Apparent clearance</th><th>Terminal half-life</th><th>Pattern</th></tr></thead><tbody><tr><td>1 mg/kg</td><td>High</td><td>Short</td><td>Target binding removes much of the dose</td></tr><tr><td>3 mg/kg</td><td>Lower</td><td>Longer</td><td>Target partly saturated</td></tr><tr><td>10 mg/kg</td><td>Low, near linear</td><td>Long</td><td>Target saturated; non-specific clearance dominates</td></tr><tr><td>30 mg/kg</td><td>Similar to 10 mg/kg</td><td>Similar</td><td>Linear range</td></tr></tbody></table></div>
+    <p>In this pattern, AUC rises more than proportionally with dose at low doses, then becomes proportional once target-mediated clearance is saturated. Concentration-time curves at low doses often show a rapid drop at the end, as concentrations fall into the range where target binding dominates.</p>
+    <h2>Why the lowest doses matter</h2>
+    <p>Low SAD doses help define the target-mediated part of the model. If escalation starts too high, the nonlinear range may be missed, and later predictions at low concentrations, such as trough levels at the end of a dosing interval, may be wrong.</p>
+    <h2>Target turnover and baseline levels</h2>
+    <p>TMDD depends on how much target is present and how fast it is made and removed. Disease can change target levels. For example, a tumor or inflamed tissue may express much more target than healthy tissue. This means PK in healthy volunteers may differ from PK in patients. Measuring soluble target or target occupancy helps bridge the two.</p>
+    <h2>Sampling plan tips</h2>
+    <ol class="steps"><li>Include dense late samples at low doses to capture the rapid terminal drop.</li><li>Measure free and total drug if assays allow.</li><li>Measure free and total target where possible.</li><li>Keep the bioanalytical LLOQ low enough to see the nonlinear phase.</li></ol>
+    <h2>Modeling approaches</h2>
+    <p>Full TMDD models describe binding, internalization and turnover. Simplified forms, such as quasi-steady-state or Michaelis-Menten approximations, are often used when data are limited. The choice depends on which parameters the data can support.</p>
+    <h2>Dose selection consequences</h2>
+    <p>For many antibodies with TMDD, doses are chosen so that trough concentrations stay above the level needed to saturate the target throughout the dosing interval. This links PK, receptor occupancy and dosing frequency in one decision.</p>
+    <h2>Questions for the team</h2>
+    <ul class="check-list"><li>What is the expected target expression in healthy people vs patients?</li><li>Is there a soluble form of the target that may bind drug in blood?</li><li>Are assays available for free drug, total drug and target?</li></ul>
   </div>
 </section>
 <section class="bg-light">
