@@ -95,6 +95,19 @@
     <ol class="steps"><li>Variability estimates from prior studies or literature.</li><li>Expected ratio between test and reference.</li><li>Required power and significance level.</li><li>Expected dropout rate.</li><li>Regulatory requirements (minimum numbers, replicate design needs).</li></ol>
     <h2>Justifying size in the protocol</h2>
     <p>Even descriptive studies should state why the chosen size is enough. Regulators and ethics committees look for a reason, such as precedent, precision of estimates, or safety considerations.</p>
+    <h2>Precision-based sizing for PK</h2>
+    <p>Many Phase 1 studies are sized for precision rather than power: how well will the study estimate a PK parameter? For a geometric mean with a between-subject coefficient of variation of 30%, the 90% confidence interval narrows as follows (illustrative calculation on the log scale):</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Participants per group</th><th>Approximate 90% CI around the geometric mean</th></tr></thead><tbody><tr><td>6</td><td>0.79 to 1.27 times the estimate</td></tr><tr><td>12</td><td>0.86 to 1.16 times the estimate</td></tr></tbody></table></div>
+    <p>Doubling from 6 to 12 participants narrows the interval meaningfully but not dramatically. Whether this matters depends on how the estimate will be used. For a first look at dose proportionality, 6 may be enough. For a pivotal food-effect or interaction conclusion, more precision is usually needed.</p>
+    <h2>Placebo allocation and its effect on size</h2>
+    <p>Dose escalation cohorts are typically 6 active and 2 placebo, or 8 active and 2 placebo. Pooling placebo participants across cohorts gives a larger comparison group for safety. The ratio also affects blinding: with too few placebo participants per cohort, the blind is easier to guess from adverse events. Sponsors should state in the protocol how placebo data will be pooled and why the chosen ratio is adequate.</p>
+    <h2>Adding reserves and replacements</h2>
+    <p>Final enrollment is usually higher than the analyzable sample size:</p>
+    <ul class="check-list"><li><strong>Reserves:</strong> extra participants admitted on Day -1 in case someone becomes ineligible before dosing; not dosed if all primary participants proceed</li><li><strong>Replacements:</strong> participants added to replace dropouts in studies that need a minimum number of evaluable profiles, such as bioequivalence</li><li><strong>Overage for dropouts:</strong> in longer studies, planned enrollment above the target to allow for expected withdrawals</li></ul>
+    <p>The protocol should say which of these apply and how replacements are randomized.</p>
+    <h2>Example justification text (illustrative)</h2>
+    <p>"No formal sample size calculation was performed. A cohort size of 8 (6 active, 2 placebo) is consistent with standard practice for first-in-human dose escalation and is considered adequate to characterize safety, tolerability and pharmacokinetics at each dose level. If no events of a given type occur among 6 participants at a dose, the one-sided 95% upper bound for the event rate is roughly 40%, so the study is not designed to detect uncommon adverse events."</p>
+    <p>Being explicit about what the study cannot show is better than implying more certainty than the data allow.</p>
   </div>
 </section>
 
