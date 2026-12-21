@@ -107,6 +107,23 @@
     <h2>Validation and submission readiness</h2>
     <p>Datasets are checked against standard conformance rules using validation tools. Reports list issues that should be fixed or explained in the reviewer's guide. A define.xml file describes datasets and variables, and reviewer's guides explain decisions. Starting these documents during the study, rather than at submission, avoids delays.</p>
     <p>Confirm current FDA data standards requirements and the study data technical conformance guide.</p>
+    <h2>Phase 1 domains and what goes in them</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Domain</th><th>Content</th><th>Phase 1 note</th></tr></thead><tbody><tr><td>DM</td><td>Demographics</td><td>One record per subject</td></tr><tr><td>EX</td><td>Exposure</td><td>Dose, route, time of each administration</td></tr><tr><td>PC</td><td>Pharmacokinetic concentrations</td><td>One record per sample and analyte</td></tr><tr><td>PP</td><td>PK parameters</td><td>AUC, Cmax, t½ and others per subject and period</td></tr><tr><td>LB</td><td>Laboratory results</td><td>Many records per subject in intensive studies</td></tr><tr><td>VS and EG</td><td>Vital signs and ECG</td><td>Frequent time points around dosing</td></tr><tr><td>AE</td><td>Adverse events</td><td>Coded with MedDRA</td></tr></tbody></table></div>
+    <h2>Second worked example: record counts (illustrative)</h2>
+    <p>A SAD study has 48 subjects with 16 plasma samples each, giving 768 PC records. Urine is collected over 6 intervals, adding 288 records, for 1,056 PC records in total. If 8 PK parameters are derived per subject, PP holds 384 records. Knowing these volumes early helps size programming and QC effort. Numbers are illustrative.</p>
+    <h2>Relative time variables</h2>
+    <p>Phase 1 analysis depends on accurate nominal and actual times relative to dosing. Defining reference time points in the data management plan avoids rework when PK and safety data are merged.</p>
+    <h2>Handling below-limit results</h2>
+    <p>Concentrations below the lower limit of quantification need a consistent representation in PC and clear rules in ADaM for how they are treated in NCA. The rules should match the statistical analysis plan.</p>
+    <h2>Controlled terminology versions</h2>
+    <p>Each submission package states which controlled terminology version was used. Locking the version at study start and documenting any change prevents mismatches at submission.</p>
+    <h2>Reviewer guides</h2>
+    <p>A study data reviewer's guide and an analysis data reviewer's guide explain decisions that are not obvious from the data alone. Regulators find these documents useful when a dataset departs from a standard pattern.</p>
+    <h2>Working with an external PK group</h2>
+    <p>When a separate team performs NCA, agree file formats and transfer timing in advance. Round trips between data management and PK teams are a common source of delay.</p>
+    <h2>Legacy data conversion</h2>
+    <p>If earlier studies were not collected in a standard format, they may need to be converted before submission. Planning conversion early avoids a backlog when the program reaches later phases.</p>
+    <p>These points are general. Confirm data standards requirements with current regulatory guidance.</p>
   </div>
 </section>
 <section class="bg-light">
