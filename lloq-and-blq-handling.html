@@ -96,6 +96,17 @@
     <p>In population PK, BLQ values can be handled with likelihood-based methods (often called M3) that use the information that the concentration is below LLOQ. Excluding them can bias estimates when many values are BLQ.</p>
     <h2>Reporting LLOQ</h2>
     <p>The bioanalytical report states the LLOQ and the clinical study report should note how many samples were BLQ by timepoint and dose. Large numbers of BLQ values at important times can limit conclusions.</p>
+    <h2>Effect of BLQ handling on key parameters</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Parameter</th><th>Effect of setting predose BLQ to zero</th><th>Effect of excluding terminal BLQ</th></tr></thead><tbody><tr><td>Cmax</td><td>Usually none</td><td>None</td></tr><tr><td>Tmax</td><td>Usually none</td><td>None</td></tr><tr><td>AUC0-t</td><td>Small effect from early values</td><td>Defines the last measurable time point</td></tr><tr><td>Terminal half-life</td><td>None</td><td>Fewer points may reduce reliability</td></tr><tr><td>AUC0-inf</td><td>Indirect via AUC0-t</td><td>Extrapolation from last measurable concentration</td></tr></tbody></table></div>
+    <h2>BLQ values between measurable values</h2>
+    <p>Sometimes a BLQ value appears between measurable concentrations, for example because of variable absorption or analytical noise. Common rules set such values to missing or treat them as BLQ depending on position. The statistical analysis plan should define these rules before analysis to avoid bias.</p>
+    <h2>Lag time and absorption</h2>
+    <p>For drugs with delayed absorption, early samples after dosing may be BLQ. Setting these to zero is standard and helps estimate lag time. Rules should define when the first measurable concentration marks the start of absorption.</p>
+    <h2>Reporting tables</h2>
+    <p>Concentration tables usually show BLQ values clearly, often as "BLQ" or "<LLOQ", rather than zeros. Summary statistics need a rule for BLQ values. Many reports calculate means only when a minimum proportion of values are measurable at that time point.</p>
+    <h2>Communication with the bioanalytical lab</h2>
+    <p>The bioanalytical lab reports values with flags for BLQ, above upper limit and samples needing reanalysis. Clear data transfer specifications avoid errors when data move into PK analysis.</p>
+    <p>These rules are general. Confirm current guidance and the study's statistical analysis plan.</p>
   </div>
 </section>
 <section class="bg-light">
