@@ -95,6 +95,19 @@
     <p>Often not; SAD and MAD data across doses usually suffice.</p>
     <h3>How many doses are needed?</h3>
     <p>At least three doses spanning the clinical range are typical.</p>
+    <h2>Acceptance range for the power model slope</h2>
+    <p>A common approach, described in the literature (often called the Smith method), sets limits for the slope β based on the dose range studied. For a ratio r of highest to lowest dose and standard limits of 0.80 to 1.25:</p>
+    <ul class="check-list"><li>Lower limit: 1 + ln(0.80) / ln(r)</li><li>Upper limit: 1 + ln(1.25) / ln(r)</li></ul>
+    <p>Example for r = 10:</p>
+    <ul class="check-list"><li>Lower: 1 + (−0.223 / 2.303) ≈ 0.903</li><li>Upper: 1 + (0.223 / 2.303) ≈ 1.097</li></ul>
+    <p>If the 90% confidence interval for β lies within 0.903 to 1.097, exposure may be considered dose proportional over that range. Wider dose ranges give narrower limits. Confirm the method in your analysis plan.</p>
+    <h2>Worked example (illustrative)</h2>
+    <p>A SAD study tests 10, 30, 100 and 300 mg (r = 30). Limits are 1 ± 0.223/3.401, or 0.934 to 1.066. The estimated β is 1.12 with 90% CI 1.05 to 1.19. The upper part of the interval is above the limit, so exposure rises more than proportionally. The team checks whether this matters for safety at the top dose. Numbers are invented.</p>
+    <h2>Study design points</h2>
+    <ol class="steps"><li>Test at least three dose levels across the intended range.</li><li>Use the same formulation for all doses where possible.</li><li>Measure PK precisely across all doses.</li><li>Plan the analysis before the data arrive.</li></ol>
+    <h2>Using results</h2>
+    <p>Dose proportionality results help predict exposure at untested doses, plan later studies and write labeling. Nonproportionality is not a problem by itself, but it must be understood and accounted for.</p>
+    <p>Statistical approaches vary. Confirm methods with your statistician and current guidance.</p>
   </div>
 </section>
 
