@@ -99,6 +99,17 @@
     <ol class="steps"><li>Dose changes may produce much larger or smaller exposure changes than expected.</li><li>Variability can increase in nonlinear ranges.</li><li>DDI predictions become more complex.</li><li>Generic BE studies may need specific dose strengths.</li></ol>
     <h2>More on practical advice</h2>
     <p>Cover a wide dose range in SAD, collect data at steady state in MAD, and plan PK modeling that can include nonlinear elements. If nonlinearity is due to solubility, formulation work may help.</p>
+    <h2>Statistical assessment of dose proportionality</h2>
+    <p>The power model is the most common method to assess dose proportionality. It relates log exposure to log dose, and the slope estimates how exposure changes with dose. A slope of 1 means exposure rises in direct proportion to dose. The analysis gives a confidence interval for the slope, which is compared with a prespecified range based on the dose span studied.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Slope estimate</th><th>Interpretation</th><th>Possible explanation</th></tr></thead><tbody><tr><td>Close to 1</td><td>Approximately dose proportional</td><td>Linear PK in the studied range</td></tr><tr><td>Clearly above 1</td><td>More than proportional</td><td>Saturated clearance or first-pass metabolism</td></tr><tr><td>Clearly below 1</td><td>Less than proportional</td><td>Limited solubility or saturable absorption</td></tr></tbody></table></div>
+    <p>Small Phase 1 cohorts give wide confidence intervals, so conclusions about proportionality are often limited. Pooling data across studies and using population PK models gives more precise estimates.</p>
+    <h2>Consequences for dose escalation</h2>
+    <p>If exposure rises more than proportionally, a modest dose increase can cause a large exposure increase. Dose escalation plans should use observed exposure from earlier cohorts rather than assumed linear scaling. Smaller dose increments near expected exposure limits reduce risk. Conversely, when exposure plateaus at higher doses, escalation may add little exposure and only more drug load, which can guide the choice of maximum dose to test.</p>
+    <h2>Nonlinearity in biologics</h2>
+    <p>Monoclonal antibodies and other biologics often show target-mediated drug disposition. At low doses, binding to the target speeds clearance; at higher doses, the target is saturated and clearance falls to a lower, linear level. This leads to more than proportional increases in exposure at low doses and linear behavior at higher doses. Understanding this pattern helps choose doses that keep the target saturated.</p>
+    <h2>Modeling nonlinear PK</h2>
+    <p>Population PK models can include saturable processes, such as Michaelis-Menten elimination, or target-mediated models for biologics. These models help predict exposure for doses not studied and support dose selection.</p>
+    <p>Confirm current guidance on dose proportionality assessment.</p>
   </div>
 </section>
 <section class="bg-light">
