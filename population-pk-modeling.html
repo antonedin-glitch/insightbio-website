@@ -121,6 +121,21 @@
     <h2>Planning sparse sampling in later studies</h2>
     <p>Phase 1 rich data help design sparse sampling schemes for Phase 2 and 3. Simulations can show which sampling times give the most information with the fewest samples per patient.</p>
     <p>These points are general. Confirm current guidance on population PK with qualified pharmacometricians.</p>
+    <h2>Allometric scaling of clearance (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Body weight</th><th>Scaling factor, (weight ÷ 70)^0.75</th><th>Clearance if typical is 10 L/h</th></tr></thead><tbody><tr><td>50 kg</td><td>about 0.78</td><td>about 7.8 L/h</td></tr><tr><td>70 kg</td><td>1.00</td><td>10 L/h</td></tr><tr><td>100 kg</td><td>about 1.31</td><td>about 13.1 L/h</td></tr></tbody></table></div>
+    <h2>Worked example: what the weight covariate means (illustrative)</h2>
+    <p>With a typical clearance of 10 L/h at 70 kg and an allometric exponent of 0.75, a 50 kg person would have about 7.8 L/h and a 100 kg person about 13.1 L/h. Exposure for a fixed dose would therefore be about 28% higher in the lighter person than at 70 kg and about 24% lower in the heavier person. Such results inform whether weight-based dosing is needed. The values are invented.</p>
+    <h2>Fixed versus estimated exponents</h2>
+    <p>Some models fix the exponent at 0.75; others estimate it. State which approach was used.</p>
+    <h2>Covariate selection</h2>
+    <p>Test covariates with clear biological reasons. Avoid testing too many without justification.</p>
+    <h2>Model validation</h2>
+    <p>Use visual predictive checks and other diagnostics to confirm the model fits.</p>
+    <h2>Handling outliers</h2>
+    <p>Document how outlying data points were handled.</p>
+    <h2>Sharing models</h2>
+    <p>Provide model code and datasets to regulators as requested.</p>
+    <p>These points are general. Confirm modeling approaches with a qualified pharmacometrician.</p>
   </div>
 </section>
 <section class="bg-light">
