@@ -97,6 +97,16 @@
     <ol class="steps"><li>IV PK data, if available, to separate clearance from absorption.</li><li>Dose-proportional PK across a wide range.</li><li>Clinical DDI with an index inhibitor or inducer.</li><li>Food-effect data for absorption modeling.</li><li>Urine recovery to quantify renal clearance.</li></ol>
     <h2>Reporting</h2>
     <p>FDA guidance on the format and content of PBPK analyses describes what a report should contain, including model verification and sensitivity analyses. Confirm current guidance.</p>
+    <h2>Limitations and uncertainty</h2>
+    <p>PBPK models depend on many inputs, some measured and some assumed. Key sources of uncertainty:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Source</th><th>Example</th></tr></thead><tbody><tr><td>In vitro to in vivo extrapolation</td><td>Clearance predicted from microsomes</td></tr><tr><td>Population physiology</td><td>Organ sizes and blood flows in special populations</td></tr><tr><td>Enzyme abundance</td><td>Variability across people</td></tr><tr><td>Transporter data</td><td>Limited quantitative information</td></tr></tbody></table></div>
+    <p>Sensitivity analyses show which assumptions drive predictions. Results should be presented with their uncertainty.</p>
+    <h2>PBPK for special populations</h2>
+    <p>PBPK can predict exposure in groups that are hard to study, such as children, pregnant women and people with organ impairment, by changing physiological parameters. Regulators may accept such predictions to support labeling in some cases, especially when the model is verified against clinical data.</p>
+    <h2>Software platforms</h2>
+    <p>PBPK models are built in dedicated software that includes physiological databases and population libraries. Whatever platform is used, documentation should include model structure, inputs, verification and version information.</p>
+    <h2>Checklist</h2>
+    <ol class="steps"><li>Collect high-quality in vitro data early</li><li>Build an initial model before first-in-human</li><li>Refine the model with Phase 1 PK data</li><li>Verify predictions against clinical studies</li><li>Use the model to plan or replace selected studies where justified</li></ol>
   </div>
 </section>
 <section class="bg-light">
