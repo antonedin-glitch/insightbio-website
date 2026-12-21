@@ -98,6 +98,18 @@
     <p>No. Many antagonist antibodies with well-understood targets use NOAEL-based approaches with pharmacology checks. MABEL is for higher-risk agents.</p>
     <h3>Should high-risk biologics go into healthy volunteers?</h3>
     <p>Sometimes patients are more appropriate, especially when risk is high and benefit is possible only for patients.</p>
+    <h2>Worked MABEL example (illustrative)</h2>
+    <p>The numbers below show the logic of a receptor-occupancy based calculation for a monoclonal antibody. They are not a recommendation for any product.</p>
+    <ol class="steps"><li><strong>Binding affinity:</strong> KD = 1 nM, from in vitro binding to the human target.</li><li><strong>Target occupancy at the start:</strong> choose 10%, a level expected to produce minimal effect.</li><li><strong>Concentration for 10% occupancy:</strong> occupancy = C / (C + KD), so C = KD x 0.1 / 0.9 = 0.111 nM.</li><li><strong>Convert to mass:</strong> with a molecular weight of 150 kDa, 0.111 nM is about 16.7 ng/mL.</li><li><strong>Volume of distribution:</strong> for an IV antibody, the initial volume is close to plasma volume, about 3 L in an adult.</li><li><strong>Dose:</strong> 16.7 ng/mL x 3,000 mL is about 50,000 ng, or 50 micrograms.</li></ol>
+    <p>This would then be compared with doses derived from in vitro functional assays (for example the EC10 or EC20 in a human cell assay) and from animal PD data. The lowest credible estimate usually becomes the starting dose, sometimes with an additional safety factor.</p>
+    <h2>Comparing starting-dose approaches</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Approach</th><th>Basis</th><th>Typical use</th></tr></thead><tbody><tr><td>NOAEL-based MRSD</td><td>Highest dose without adverse effects in animals, scaled to humans, divided by a safety factor</td><td>Most small molecules and lower-risk biologics</td></tr><tr><td>MABEL</td><td>Lowest dose expected to cause a minimal biological effect</td><td>Agonists, immune activators, high-risk biologics</td></tr><tr><td>Pharmacologically active dose (PAD)</td><td>Dose producing an intended effect in animals</td><td>Supporting estimate alongside NOAEL</td></tr><tr><td>Fraction of efficacious dose</td><td>Projected human efficacious dose divided by a factor</td><td>Some oncology biologics in patients</td></tr></tbody></table></div>
+    <p>For high-risk agents, regulators often expect the MABEL to be calculated and justified even if another method is chosen.</p>
+    <h2>Documentation regulators expect</h2>
+    <ul class="check-list"><li>All in vitro and in vivo data used, with assay descriptions</li><li>Each starting-dose estimate shown side by side, with the rationale for the final choice</li><li>Expected exposure and occupancy at each planned dose level</li><li>Escalation increments and how they narrow as predicted occupancy rises</li><li>Stopping rules and the data needed before each escalation</li></ul>
+    <p>Confirm current EMA and FDA expectations for first-in-human studies of the specific modality.</p>
+    <h2>Sentinel and cohort timing</h2>
+    <p>For a high-risk biologic, the first participant in each cohort is usually dosed alone, with the next participants following only after an observation period long enough to see infusion reactions and early cytokine release, often 24 to 48 hours. Dosing of the rest of the cohort is also staggered rather than simultaneous, so that an unexpected reaction affects as few people as possible.</p>
   </div>
 </section>
 
