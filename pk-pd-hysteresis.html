@@ -91,6 +91,19 @@
     <h2>Practical implications</h2>
     <ul class="check-list"><li>Time PD measurements to capture the delayed peak.</li><li>Do not rely on Cmax alone for safety decisions.</li><li>Consider whether repeated dosing leads to tolerance.</li><li>Use sampling that covers both rising and falling phases.</li></ul>
     <p>See also <a href="ec50-emax-dose-response.html">EC50 and Emax</a>, <a href="exposure-response-analysis.html">exposure-response</a> and <a href="pharmacokinetics-vs-pharmacodynamics.html">PK vs PD</a>.</p>
+    <h2>Causes of a counterclockwise loop</h2>
+    <p>A counterclockwise loop means the effect lags behind plasma concentration: at the same concentration, the effect is larger later in the profile. Common causes include:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Cause</th><th>Example mechanism</th></tr></thead><tbody><tr><td>Distribution delay</td><td>Drug must reach the site of action, such as the brain</td></tr><tr><td>Indirect response</td><td>Drug changes the production or loss of a mediator</td></tr><tr><td>Active metabolite</td><td>A metabolite forms slowly and adds to the effect</td></tr><tr><td>Slow receptor binding</td><td>Binding and unbinding are slower than plasma changes</td></tr><tr><td>Sensitization</td><td>Repeated exposure increases response</td></tr></tbody></table></div>
+    <h2>Causes of a clockwise loop</h2>
+    <p>A clockwise loop means the effect is larger early, at the same concentration, than later. Typical reasons are:</p>
+    <ul class="check-list"><li><strong>Tolerance</strong>, where the body adapts and response weakens over time.</li><li><strong>Rate of rise effects</strong>, where a fast rise in concentration gives a stronger response than a slow one.</li><li><strong>Antagonist metabolite</strong> that forms over time and counteracts the parent.</li><li><strong>Depletion</strong> of a mediator that the drug releases.</li></ul>
+    <h2>Collecting data that can show hysteresis</h2>
+    <p>Hysteresis cannot be seen without matched PK and PD samples. Practical points for Phase 1 protocols:</p>
+    <ol class="steps"><li><strong>Time PD measurements with PK samples</strong>, ideally at the same time points or within a few minutes.</li><li><strong>Sample densely during the rise and early fall</strong> of the concentration curve, where loops open widest.</li><li><strong>Measure PD long enough</strong> to see whether the effect returns to baseline after the drug is gone.</li><li><strong>Record baseline variability</strong>, such as daily rhythms in heart rate or cortisol, so a loop is not confused with a time-of-day pattern.</li><li><strong>Use placebo data</strong> to separate drug effect from time effects.</li></ol>
+    <h2>Effect of hysteresis on dosing decisions</h2>
+    <p>When the effect lags behind concentration, peak effect occurs after Cmax. Safety monitoring must cover the time of peak effect, not only Tmax. For a drug that prolongs QT with a delay, for example, ECGs timed only at Tmax may miss the largest change. When tolerance causes a clockwise loop, repeated dosing may produce smaller effects than single-dose data predict, which affects dose selection for later studies.</p>
+    <h2>Interpreting loops carefully</h2>
+    <p>Loops can also appear from measurement artifacts, such as samples taken at mismatched times, assay drift or diurnal variation. Before building a model, check the raw data subject by subject and confirm that the loop is consistent across subjects and dose levels. Modeling choices should be described in the analysis plan and reviewed by a pharmacometrician.</p>
   </div>
 </section>
 <section class="bg-light">
