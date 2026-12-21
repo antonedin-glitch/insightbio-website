@@ -86,6 +86,17 @@
     <p>Yes. It ensures consistent analyses and avoids post hoc choices.</p>
     <h3>Who writes the SAP?</h3>
     <p>The study statistician, with input from clinical pharmacology and clinical teams.</p>
+    <h2>Example SAP outline for a SAD/MAD study</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Section</th><th>Typical content</th></tr></thead><tbody><tr><td>Objectives and endpoints</td><td>Copied from protocol, with exact parameter definitions</td></tr><tr><td>Analysis populations</td><td>Safety, PK, PD populations and how each is defined</td></tr><tr><td>Handling of missing data</td><td>Rules for BLQ values, missed samples, dropouts</td></tr><tr><td>Safety analyses</td><td>AE tables by cohort and dose, labs, vital signs, ECG shifts</td></tr><tr><td>PK analyses</td><td>NCA parameters, software, λz rules, dose proportionality method</td></tr><tr><td>PD analyses</td><td>Change from baseline, exposure-response if planned</td></tr><tr><td>Interim analyses</td><td>Data reviews for dose escalation</td></tr><tr><td>Tables, listings, figures shells</td><td>Layout of outputs</td></tr></tbody></table></div>
+    <h2>Dose proportionality example</h2>
+    <p>A common method is the power model: ln(PK parameter) = α + β × ln(dose). If β is close to 1, exposure increases in proportion to dose. The SAP should state the acceptance criteria, which may be based on confidence intervals for β over the dose range tested. Small Phase 1 cohorts often give wide intervals, so results are usually descriptive.</p>
+    <h2>BLQ handling rules (examples)</h2>
+    <ol class="steps"><li>BLQ values before the first quantifiable concentration set to zero.</li><li>BLQ values between quantifiable values treated as missing.</li><li>BLQ values after the last quantifiable concentration treated as missing.</li><li>Rules for subjects with all samples BLQ.</li></ol>
+    <p>These rules should match the NCA software settings and the bioanalytical lab's reporting format.</p>
+    <h2>Placebo pooling</h2>
+    <p>In SAD and MAD studies, placebo subjects from all cohorts are often pooled into one group for safety tables. This gives a more stable comparison. The SAP should say whether placebo is pooled across SAD and MAD parts or kept separate.</p>
+    <h2>Version control</h2>
+    <p>Finalize the SAP before database lock and before unblinding. Later changes should be documented with reasons. Regulators may ask whether analyses were planned in advance.</p>
   </div>
 </section>
 
