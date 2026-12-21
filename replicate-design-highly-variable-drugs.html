@@ -83,6 +83,18 @@
     <p>For highly variable drugs (within-subject CV of the reference of 30% or more), limits are scaled to reference variability. FDA requires a point estimate within 80% to 125% in addition to the scaled criterion; EMA allows widening of Cmax limits up to a maximum, under conditions.</p>
     <h2>Designs</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Design</th><th>Periods</th><th>Sequences</th></tr></thead><tbody><tr><td>Partial replicate</td><td>3</td><td>TRR, RTR, RRT</td></tr><tr><td>Full replicate</td><td>4</td><td>TRTR, RTRT</td></tr></tbody></table></div>
+    <h2>Common replicate sequences</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Design</th><th>Sequences</th><th>Periods</th><th>What it allows</th></tr></thead><tbody><tr><td>Partial replicate (3-way)</td><td>TRR, RTR, RRT</td><td>3</td><td>Estimate within-subject variability of reference (sWR)</td></tr><tr><td>Full replicate (4-way)</td><td>TRTR, RTRT</td><td>4</td><td>Estimate sWR and sWT; compare test and reference variability</td></tr><tr><td>Full replicate (3-way)</td><td>TRT, RTR</td><td>3</td><td>sWR and sWT with fewer periods, but fewer replicates each</td></tr></tbody></table></div>
+    <p>Which design to use depends on the agency, the drug, and practical limits like blood volume and dropout risk. FDA product-specific guidances often name a preferred design. Confirm current guidance for your product.</p>
+    <h2>A simplified worked illustration</h2>
+    <p>Illustrative numbers only. A reference drug has a within-subject CV for Cmax of about 45%. With a standard 2x2 crossover and the fixed 80-125% limits, a sample size estimate might exceed 100 subjects. Using a full replicate design with reference-scaled average bioequivalence (RSABE under FDA, or ABEL under EMA, where accepted), the same power might be reached with roughly 30-50 subjects. Actual numbers depend on the assumed ratio, the variability, the method, and the software. Ask a biostatistician to run formal simulations.</p>
+    <h2>FDA RSABE vs EMA ABEL in brief</h2>
+    <ul class="check-list"><li><strong>FDA RSABE:</strong> applies when sWR is at least 0.294 (CV about 30%). Uses a scaled criterion plus a point estimate constraint of 0.80-1.25. Can apply to both AUC and Cmax for many drugs.</li><li><strong>EMA ABEL:</strong> widens limits only for Cmax, typically up to 69.84-143.19% at CV 50% and above, with the widening justified clinically. AUC limits usually stay at 80-125%.</li></ul>
+    <p>These rules evolve; check the latest guidance and any product-specific documents.</p>
+    <h2>Operational issues</h2>
+    <ol class="steps"><li><strong>Dropouts:</strong> more periods mean more chances to lose subjects. Plan over-recruitment.</li><li><strong>Blood volume:</strong> four periods of dense sampling add up; check total volume limits.</li><li><strong>Washout:</strong> four washouts can make the study long for drugs with longer half-lives.</li><li><strong>Data handling:</strong> subjects who complete only some periods may still contribute to sWR; define rules in the SAP.</li></ol>
+    <h2>Checklist before choosing a replicate design</h2>
+    <ul class="check-list"><li>Is there evidence the reference is highly variable (literature, pilot, prior BE)?</li><li>Which agencies will review the data, and what do they accept?</li><li>Is a pilot study useful to estimate CV first?</li><li>Can the site handle four confinement periods per subject?</li></ul>
   </div>
 </section>
 

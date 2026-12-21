@@ -81,6 +81,18 @@
     <div class="table-wrap"><table class="compare"><thead><tr><th>Aspect</th><th>Fixed (flat) dosing</th><th>Weight-based dosing</th></tr></thead><tbody><tr><td>Simplicity</td><td>High</td><td>Requires calculation</td></tr><tr><td>Dosing errors</td><td>Fewer</td><td>More potential errors</td></tr><tr><td>Exposure variability</td><td>Depends on weight effect on PK</td><td>Can reduce variability if PK scales with weight</td></tr><tr><td>Waste</td><td>Less</td><td>More for vial-based products</td></tr></tbody></table></div>
     <h2>How to decide</h2>
     <p>Population PK analysis shows how much body weight explains variability. For many monoclonal antibodies, fixed dosing gives similar exposure variability to weight-based dosing.</p>
+    <h2>Worked illustration of exposure spread</h2>
+    <p>Illustrative only. Suppose clearance scales with body weight to the power 0.75. Compare a 50 kg and a 100 kg subject:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Dosing method</th><th>50 kg subject dose</th><th>100 kg subject dose</th><th>Relative exposure (100 kg vs 50 kg)</th></tr></thead><tbody><tr><td>Fixed 100 mg</td><td>100 mg</td><td>100 mg</td><td>About 0.59x</td></tr><tr><td>2 mg/kg</td><td>100 mg</td><td>200 mg</td><td>About 1.19x</td></tr></tbody></table></div>
+    <p>In this example, fixed dosing gives the heavier subject about 41% lower exposure, while weight-based dosing gives about 19% higher exposure. Neither is perfect. Which one gives less spread depends on how strongly clearance depends on weight, which population PK can estimate.</p>
+    <h2>Practical effects in a Phase 1 unit</h2>
+    <ul class="check-list"><li><strong>Fixed dosing</strong> is simpler to prepare and check; fewer dose calculation errors.</li><li><strong>Weight-based dosing</strong> needs accurate, recent body weight and a dose calculation that is checked by a second person.</li><li><strong>Dose banding</strong> (for example three weight bands) is a middle path that limits calculation steps.</li><li><strong>Vial waste</strong> is often larger with weight-based dosing of biologics.</li></ul>
+    <h2>When regulators accept a switch</h2>
+    <p>Many monoclonal antibodies first studied with weight-based dosing later moved to fixed dosing after population PK showed similar exposure spread. A switch usually needs modeling and simulation showing that exposures stay within the studied range, and sometimes safety data at the extremes of weight. Confirm current agency expectations.</p>
+    <h2>Questions to settle before the protocol</h2>
+    <ol class="steps"><li>How much does body weight explain clearance and volume in animals or early data?</li><li>What weight range will be enrolled (BMI limits)?</li><li>Is there a narrow therapeutic window?</li><li>Is the product a fixed-strength tablet or a vial that can be dosed by volume?</li><li>Will pediatric development need weight-based dosing later?</li></ol>
+    <h2>Record keeping</h2>
+    <p>For weight-based dosing, record the weight used for calculation, the date it was measured, the calculation, and who checked it. A clear dosing worksheet prevents most errors and makes monitoring easier.</p>
   </div>
 </section>
 
