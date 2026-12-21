@@ -83,6 +83,17 @@
     <h2>Uses in development</h2>
     <ul class="check-list"><li>Dose selection for Phase 2 and 3</li><li>Justifying dose adjustments in subgroups</li><li>Supporting labeling</li><li>Dose optimization in oncology</li></ul>
     <p>FDA guidance on exposure-response relationships describes study design and analysis approaches.</p>
+    <h2>Exposure metrics to choose from</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Metric</th><th>Best for</th><th>Example use</th></tr></thead><tbody><tr><td>AUC</td><td>Effects driven by total exposure</td><td>Efficacy over a dosing interval</td></tr><tr><td>Cmax</td><td>Peak-related effects</td><td>Acute adverse events, QTc</td></tr><tr><td>Cmin / Ctrough</td><td>Effects needing sustained coverage</td><td>Antimicrobials, receptor occupancy</td></tr><tr><td>Time above threshold</td><td>Time-dependent effects</td><td>Beta-lactam antibiotics</td></tr><tr><td>Cumulative exposure</td><td>Long-term toxicity</td><td>Organ toxicity over weeks</td></tr></tbody></table></div>
+    <p>Choosing the right metric matters. A wrong metric can hide a real relationship.</p>
+    <h2>A simple worked illustration</h2>
+    <p>Illustrative only. In a MAD study, mild headache occurred in 0 of 6 subjects at the lowest dose, 1 of 6 at the middle dose, and 4 of 6 at the highest dose. Plotting each subject's Cmax against whether they had a headache shows that headaches occurred only above a Cmax of about 800 ng/mL, regardless of dose group. That suggests Cmax may drive the effect, which could support a modified-release formulation or a split dose. Small numbers mean this is a hypothesis, not proof.</p>
+    <h2>Models commonly used</h2>
+    <ul class="check-list"><li><strong>Logistic regression:</strong> probability of a yes/no event vs exposure.</li><li><strong>Emax model:</strong> effect rises then plateaus.</li><li><strong>Linear or log-linear models:</strong> for continuous effects in a limited range.</li><li><strong>Time-to-event models:</strong> when timing of events matters.</li><li><strong>Concentration-QTc models:</strong> for cardiac safety under ICH E14.</li></ul>
+    <h2>Phase 1 data that make later E-R stronger</h2>
+    <ol class="steps"><li>Wide exposure range across cohorts.</li><li>Rich PK sampling with matched PD or safety measures.</li><li>Consistent timing of assessments relative to dosing.</li><li>Placebo data to separate drug effects from background.</li></ol>
+    <h2>Pitfalls</h2>
+    <p>Confounding is common: subjects with higher exposure may differ in other ways, such as body weight or organ function. Exposure-response from a single dose level can mislead. Regulators look for analyses planned in advance and checked for sensitivity. Confirm current FDA guidance on exposure-response relationships.</p>
   </div>
 </section>
 <section class="bg-light">
