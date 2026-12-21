@@ -106,6 +106,21 @@
     <h2>Checklist for PK reports</h2>
     <ul class="check-list"><li>Report MRT with method.</li><li>Note extrapolation of AUMC.</li><li>Compare with half-life.</li><li>Use MAT when IV data exist.</li></ul>
     <p>These points are general. Confirm current guidance and PK methods.</p>
+    <h2>MRT and related parameters at a glance (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Parameter</th><th>Formula (non-compartmental)</th><th>What it tells you</th></tr></thead><tbody><tr><td>MRT (IV bolus)</td><td>AUMC / AUC</td><td>Average time a molecule stays in the body</td></tr><tr><td>MRT (oral)</td><td>AUMC / AUC, includes absorption</td><td>Residence plus absorption time</td></tr><tr><td>MAT</td><td>MRT oral minus MRT IV</td><td>Average absorption time</td></tr><tr><td>Vss</td><td>CL x MRT (IV)</td><td>Volume of distribution at steady state</td></tr><tr><td>Half-life for one-compartment drug</td><td>About 0.693 x MRT</td><td>Link between MRT and half-life</td></tr></tbody></table></div>
+    <h2>Second worked example: estimating Vss (illustrative)</h2>
+    <p>After an IV dose of 100 mg, AUC is 20 mg·h/L and AUMC is 160 mg·h²/L. Clearance is dose / AUC = 100 / 20 = 5 L/h. MRT is 160 / 20 = 8 hours. Vss is CL x MRT = 5 x 8 = 40 L. If the same drug is given orally and its MRT is 10 hours, the mean absorption time is 10 - 8 = 2 hours, about a first-order absorption rate constant of 1 / 2 = 0.5 per hour. All numbers are illustrative.</p>
+    <h2>Why Vss matters</h2>
+    <p>Vss describes distribution at steady state, independent of the elimination phase. It is often more useful for dosing than the terminal volume, which can be inflated by slow redistribution.</p>
+    <h2>MRT with extrapolation</h2>
+    <p>AUMC depends heavily on extrapolation beyond the last sample. If more than about 20% of AUMC is extrapolated, MRT should be interpreted with caution or flagged.</p>
+    <h2>MRT in formulation comparisons</h2>
+    <p>Comparing MRT between immediate- and modified-release products shows how much the formulation prolongs residence. It complements Cmax and Tmax.</p>
+    <h2>MRT in model-based analysis</h2>
+    <p>Compartmental models provide MRT estimates directly, which may be more robust when sampling is sparse.</p>
+    <h2>Reporting tips</h2>
+    <p>Reports should state whether MRT was calculated to the last sample or extrapolated to infinity, and include the percentage of AUMC extrapolated.</p>
+    <p>These points are general. Confirm PK parameter methods with your clinical pharmacology team.</p>
   </div>
 </section>
 <section class="bg-light">
