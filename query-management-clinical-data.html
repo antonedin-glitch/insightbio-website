@@ -104,6 +104,18 @@
     <p>Because dose escalation depends on clean safety data, queries on key safety data for each cohort should be resolved before the safety review. Data managers often prioritize those forms in the days after dosing.</p>
     <h2>Closing queries before lock</h2>
     <p>All queries must be resolved or formally closed before database lock. A final query sweep and listing review help find remaining issues.</p>
+    <h2>Query management with eSource</h2>
+    <p>When data are captured directly in electronic systems, many errors are prevented at entry by edit checks. This shifts query management:</p>
+    <ul class="check-list"><li>Fewer transcription queries, because there is no paper-to-EDC step</li><li>More queries about clinical plausibility and protocol compliance</li><li>Need to design edit checks carefully, so they warn without blocking real values</li><li>Audit trails that show who changed what, simplifying query resolution</li></ul>
+    <h2>Roles and service levels</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Role</th><th>Responsibility</th><th>Typical target</th></tr></thead><tbody><tr><td>Data manager</td><td>Raises queries, reviews responses</td><td>Review responses within a few working days</td></tr><tr><td>Site staff</td><td>Answers queries, corrects data</td><td>Respond within an agreed number of days</td></tr><tr><td>Monitor</td><td>Supports resolution during visits</td><td>Discuss open queries at each visit</td></tr><tr><td>Medical monitor</td><td>Reviews clinically complex queries</td><td>As needed</td></tr></tbody></table></div>
+    <p>Agreeing targets in the data management plan and tracking them helps keep data clean between cohorts.</p>
+    <h2>Query aging and escalation</h2>
+    <p>Old open queries slow down safety reviews and database lock. A simple escalation scheme:</p>
+    <ol class="steps"><li>Reminder when a query is open beyond the target</li><li>Discussion with site lead after a further period</li><li>Escalation to project management for persistent delays</li></ol>
+    <p>Weekly reports of open queries by site and age make problems visible early.</p>
+    <h2>Checklist</h2>
+    <ol class="steps"><li>Define edit checks before go-live and test them</li><li>Write clear query wording standards</li><li>Set response targets and track them</li><li>Review open queries before each safety review</li><li>Close all queries before database lock</li></ol>
   </div>
 </section>
 
