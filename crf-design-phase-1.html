@@ -100,6 +100,16 @@
     <p>Before go-live, test the CRF with realistic dummy data covering normal cases, edge cases and expected errors. Site staff who will enter data should take part, since they find usability issues that designers miss.</p>
     <h2>Amendments</h2>
     <p>Protocol amendments often require CRF changes. Plan time for CRF updates, testing and retraining before the amended procedures start.</p>
+    <h2>Mapping CRFs to data standards</h2>
+    <p>CRFs designed with standards in mind make later data conversion easier. Many sponsors align CRF fields with CDASH and plan how they map to SDTM datasets for submission. Benefits include:</p>
+    <ul class="check-list"><li>Fewer custom transformations</li><li>Consistent variable names across studies</li><li>Faster preparation of analysis datasets</li></ul>
+    <p>Agreeing standards before building the CRF saves time at database lock.</p>
+    <h2>Common CRF design errors</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Error</th><th>Consequence</th></tr></thead><tbody><tr><td>Free text where coded fields would work</td><td>Hard to analyze, more queries</td></tr><tr><td>Missing units or unit choices</td><td>Inconsistent data</td></tr><tr><td>Duplicate data collection</td><td>Discrepancies between forms</td></tr><tr><td>Fields that do not match protocol procedures</td><td>Unused or missing data</td></tr><tr><td>Unclear completion instructions</td><td>Variable entry practices</td></tr></tbody></table></div>
+    <h2>Forms for PK sampling</h2>
+    <p>PK sample forms are central in Phase 1. They usually capture scheduled time, actual time, sample identifier and any deviation. Some studies capture these in eSource or laboratory systems instead, with transfer to the clinical database. Whatever the approach, actual sampling times must be reliable, because PK parameters depend on them.</p>
+    <h2>Review cycle</h2>
+    <ol class="steps"><li>Draft CRF from protocol</li><li>Review by clinical, data management, statistics and medical</li><li>Site input on practicality</li><li>Build in EDC</li><li>User acceptance testing with test data</li><li>Final approval before first participant</li></ol>
   </div>
 </section>
 
