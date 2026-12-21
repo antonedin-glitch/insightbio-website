@@ -112,6 +112,21 @@
     <p>Effects often lag behind plasma concentrations because the drug must reach its site of action or because the response itself takes time to develop. Plotting effect against concentration for each timepoint can then produce a loop rather than a single curve. An effect-compartment model, or an indirect-response model for effects driven by turnover of a biomarker, usually resolves this. Ignoring the delay biases the EC50 estimate.</p>
     <h2>Reporting checklist</h2>
     <ul class="check-list"><li>Model chosen and why simpler or more complex models were rejected</li><li>Parameter estimates with confidence intervals or standard errors</li><li>Range of observed concentrations relative to the estimated EC50</li><li>Handling of placebo and baseline effects</li><li>Plots of observed versus predicted effect over time</li><li>Statement of how the results inform the next dose range</li></ul>
+    <h2>Concentration and effect at a glance (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Concentration (multiple of EC50)</th><th>Effect as % of Emax</th></tr></thead><tbody><tr><td>1x</td><td>50%</td></tr><tr><td>4x</td><td>80%</td></tr><tr><td>9x</td><td>90%</td></tr><tr><td>19x</td><td>95%</td></tr></tbody></table></div>
+    <h2>Worked example: how much exposure buys how much effect (illustrative)</h2>
+    <p>Assume a simple Emax model with Emax of 100% inhibition and an EC50 of 20 ng/mL. At 20 ng/mL the predicted effect is 50%. At 80 ng/mL it is 80%, and at 180 ng/mL it is 90%. Going from 80% to 90% effect needs more than twice the concentration, which often means more than twice the dose and more exposure for safety findings to appear. These numbers are illustrative only.</p>
+    <h2>Diminishing returns near the plateau</h2>
+    <p>Near Emax, each extra step in dose adds little effect but may add adverse events. Plotting both curves on one chart helps teams see where the benefit stops growing.</p>
+    <h2>Linking target engagement to clinical effect</h2>
+    <p>An EC50 for target binding is not always the EC50 for a clinical response. When the two differ, state clearly which endpoint the model describes.</p>
+    <h2>When the data cannot define Emax</h2>
+    <p>If the highest dose tested is still on the rising part of the curve, Emax is poorly estimated. Report the uncertainty rather than a single fixed number.</p>
+    <h2>Covariates worth checking</h2>
+    <p>Body weight, baseline disease activity and concomitant drugs can shift EC50. Phase 1 data are usually too sparse to confirm this, but early signals guide later study design.</p>
+    <h2>Sharing the model with the clinical team</h2>
+    <p>Short summaries with plots and plain-language statements work better than parameter tables alone. Decisions on doses for Phase 2 depend on people outside pharmacometrics understanding the model.</p>
+    <p>These points are general. Confirm modeling choices with your pharmacometrics team and current regulatory guidance.</p>
   </div>
 </section>
 <section class="bg-light">
