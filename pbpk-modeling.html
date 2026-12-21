@@ -87,6 +87,16 @@
     <p>In some cases, especially CYP3A with verified models.</p>
     <h3>When should PBPK start?</h3>
     <p>Before FIH for predictions, refined as clinical data arrive.</p>
+    <h2>Typical model inputs</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Category</th><th>Examples</th></tr></thead><tbody><tr><td>Drug properties</td><td>Molecular weight, logP, pKa, solubility, permeability</td></tr><tr><td>Binding</td><td>Fraction unbound in plasma, blood-to-plasma ratio</td></tr><tr><td>Metabolism</td><td>Enzyme contributions (fm), intrinsic clearance from in vitro systems</td></tr><tr><td>Transport</td><td>Transporter kinetics, if relevant</td></tr><tr><td>Formulation</td><td>Dissolution profile, particle size</td></tr><tr><td>System data</td><td>Organ volumes, blood flows, enzyme abundance (from software libraries)</td></tr></tbody></table></div>
+    <h2>The "middle-out" approach</h2>
+    <p>Pure bottom-up predictions from in vitro data can be imprecise. A common approach is middle-out: build the model from in vitro data, then refine key parameters using Phase 1 clinical PK, such as SAD/MAD and a clinical DDI study with a strong inhibitor. The refined model is then used to predict untested scenarios, such as interactions with moderate inhibitors.</p>
+    <h2>Example application (illustrative)</h2>
+    <p>A drug is mainly cleared by CYP3A4. A clinical study with a strong CYP3A4 inhibitor shows a 4-fold increase in AUC. After verifying the model against this result, PBPK predicts about a 2-fold increase with a moderate inhibitor. Regulators may accept this prediction to support labeling for moderate inhibitors without a separate clinical study. Acceptance depends on model quality and the regulatory question.</p>
+    <h2>Phase 1 data that strengthen PBPK</h2>
+    <ol class="steps"><li>IV PK data, if available, to separate clearance from absorption.</li><li>Dose-proportional PK across a wide range.</li><li>Clinical DDI with an index inhibitor or inducer.</li><li>Food-effect data for absorption modeling.</li><li>Urine recovery to quantify renal clearance.</li></ol>
+    <h2>Reporting</h2>
+    <p>FDA guidance on the format and content of PBPK analyses describes what a report should contain, including model verification and sensitivity analyses. Confirm current guidance.</p>
   </div>
 </section>
 <section class="bg-light">
