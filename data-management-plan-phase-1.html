@@ -90,6 +90,19 @@
     <ul class="check-list"><li>Data entry within a set time after each visit.</li><li>Query response time.</li><li>Turnaround for external data transfers.</li><li>Time from last participant visit to database lock.</li></ul>
     <h2>Common pitfalls</h2>
     <ol class="steps"><li>Edit checks built too late, after data entry starts.</li><li>Unclear handling of unscheduled assessments.</li><li>PK sample times recorded inconsistently across systems.</li><li>Coding dictionary versions not documented.</li><li>No plan for protocol amendments that change CRFs.</li></ol>
+    <h2>Roles and responsibilities in the DMP</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Role</th><th>Typical responsibilities</th></tr></thead><tbody><tr><td>Lead data manager</td><td>Owns the DMP, timelines and data review</td></tr><tr><td>Database programmer</td><td>Builds the EDC, edit checks and exports</td></tr><tr><td>Clinical team</td><td>Reviews CRFs and data review listings</td></tr><tr><td>Medical monitor</td><td>Reviews safety data and medical coding</td></tr><tr><td>Biostatistician</td><td>Defines analysis datasets and data cuts</td></tr><tr><td>Site staff</td><td>Enter data, answer queries</td></tr><tr><td>Vendors</td><td>Provide lab, ECG and PK data transfers</td></tr></tbody></table></div>
+    <p>Write names or roles in the DMP so everyone knows who to contact when a data issue arises.</p>
+    <h2>External data transfers</h2>
+    <p>Phase 1 studies often have more external data than internal CRF data. Each vendor needs a data transfer agreement covering:</p>
+    <ul class="check-list"><li><strong>Format and variables</strong>, including units and date formats.</li><li><strong>Frequency</strong>, such as after each cohort or weekly.</li><li><strong>Reconciliation keys</strong>, such as subject number, visit and time point.</li><li><strong>Test transfers</strong> before live data.</li><li><strong>Who fixes errors</strong> and how corrected files are sent.</li></ul>
+    <p>Reconcile external data with the EDC, for example sample collection times in the CRF against the times in the bioanalytical lab file.</p>
+    <h2>Edit check design</h2>
+    <p>Good edit checks catch real errors without flooding the site with queries. Practical tips:</p>
+    <ol class="steps"><li>Focus on data that affect safety, eligibility and primary endpoints.</li><li>Avoid checks that fire on valid but unusual values.</li><li>Use clear query text that tells the site what to check.</li><li>Test every check with sample data before go-live.</li><li>Review check performance after the first cohort and adjust.</li></ol>
+    <h2>Planning for database lock</h2>
+    <p>Lock needs all data entered, all queries closed, coding complete, external data reconciled and SAEs reconciled with the safety database. A lock checklist in the DMP avoids last-minute surprises. In a Phase 1 program, there may be interim locks or data cuts after each part, such as SAD, before the final lock.</p>
+    <p>Data management practices follow ICH E6, 21 CFR Part 11 and sponsor SOPs. Confirm current versions and any sponsor-specific requirements.</p>
   </div>
 </section>
 <section class="bg-light">
