@@ -107,6 +107,17 @@
     <h2>Communication with the bioanalytical lab</h2>
     <p>The bioanalytical lab reports values with flags for BLQ, above upper limit and samples needing reanalysis. Clear data transfer specifications avoid errors when data move into PK analysis.</p>
     <p>These rules are general. Confirm current guidance and the study's statistical analysis plan.</p>
+    <h2>BLQ scenarios and typical handling (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Scenario</th><th>Common handling in NCA</th><th>Note</th></tr></thead><tbody><tr><td>Pre-dose sample BLQ</td><td>Set to zero</td><td>Expected for first dose</td></tr><tr><td>BLQ before first measurable value</td><td>Set to zero</td><td>Defines lag time</td></tr><tr><td>Isolated BLQ between measurable values</td><td>Set to missing</td><td>Avoids false dips</td></tr><tr><td>BLQ after last measurable value</td><td>Excluded</td><td>Terminal phase ends at last measurable</td></tr><tr><td>Many BLQ values in a profile</td><td>Profile flagged</td><td>May limit parameter estimation</td></tr></tbody></table></div>
+    <h2>When the LLOQ is too high</h2>
+    <p>If many samples fall below the LLOQ, terminal half-life and AUC extrapolation become unreliable. Options include improving assay sensitivity, increasing the dose in later cohorts, or using population PK methods that handle censored data. Discussing these options with the lab early can save a repeat study.</p>
+    <h2>Summary statistics with BLQ values</h2>
+    <p>Descriptive statistics for concentrations at each time point need rules for BLQ values, such as setting them to zero or reporting the number of BLQ values separately. Means can be misleading when many values are BLQ, so medians or counts are often shown too.</p>
+    <h2>Consistency across studies</h2>
+    <p>Using the same BLQ rules across a program makes it easier to pool data and compare studies. Sponsors often write program-level conventions and reference them in each SAP.</p>
+    <h2>Documenting deviations from rules</h2>
+    <p>If a participant's data need special handling, the reason and approach are documented in the report.</p>
+    <p>These points are general. Confirm rules in your SAP and with ICH M10.</p>
   </div>
 </section>
 <section class="bg-light">
