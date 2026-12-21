@@ -97,6 +97,21 @@
     <ul class="check-list"><li>Goodness-of-fit plots.</li><li>Visual predictive checks.</li><li>Parameter precision.</li><li>Plausibility of parameter values.</li></ul>
     <h2>How InsightBio can help</h2>
     <p>We deliver PK data with accurate actual times and dosing records, ready for compartmental and population modeling by sponsor or partner pharmacometricians.</p>
+    <h2>Reading a semi-log plot</h2>
+    <p>Plotting concentration on a logarithmic scale against time is the quickest way to see how many compartments a drug seems to need:</p>
+    <ul class="check-list"><li>A single straight line after the peak suggests one-compartment behavior</li><li>A steep early decline followed by a shallower straight line suggests two compartments</li><li>Three distinct slopes suggest a third compartment, often seen with drugs that distribute into deep tissue</li></ul>
+    <p>Sparse sampling can hide a distribution phase, so a drug may look one-compartment simply because few samples were taken early.</p>
+    <h2>Worked two-compartment parameters (illustrative)</h2>
+    <p>After an intravenous bolus, a two-compartment drug follows C(t) = A x e^(-alpha x t) + B x e^(-beta x t). Suppose:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Parameter</th><th>Value</th></tr></thead><tbody><tr><td>A</td><td>80 ng/mL</td></tr><tr><td>alpha</td><td>1.0 per hour</td></tr><tr><td>B</td><td>20 ng/mL</td></tr><tr><td>beta</td><td>0.1 per hour</td></tr></tbody></table></div>
+    <p>From these:</p>
+    <ul class="check-list"><li>Distribution half-life = 0.693 / 1.0 = 0.69 hours</li><li>Terminal half-life = 0.693 / 0.1 = 6.9 hours</li><li>AUC from zero to infinity = A / alpha + B / beta = 80 + 200 = 280 ng·h/mL</li><li>Share of AUC in the terminal phase = 200 / 280, about 71%</li></ul>
+    <p>Although the early phase dominates concentrations in the first hours, most of the exposure comes from the slower terminal phase. Sampling that stops early would underestimate AUC substantially.</p>
+    <h2>Choosing the number of compartments</h2>
+    <p>Adding compartments always improves the fit a little, so model selection relies on more than the fit itself:</p>
+    <ul class="check-list"><li>Objective function or information criteria (for example AIC) that penalize extra parameters</li><li>Precision of parameter estimates; poorly estimated parameters suggest overfitting</li><li>Residual plots without systematic patterns</li><li>Physiological plausibility of the volumes and clearances</li></ul>
+    <h2>Software and reporting</h2>
+    <p>Compartmental analysis is done with dedicated PK software or general statistical tools. Reports should state the model structure, the estimation method, initial estimates, final parameters with precision, goodness-of-fit plots and how the model was used. Keeping the dataset and code archived allows the analysis to be repeated or extended later.</p>
   </div>
 </section>
 <section class="bg-light">

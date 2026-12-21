@@ -98,6 +98,19 @@
     <p>See <a href="pk-sampling-schedule-design.html">PK sampling schedule design</a>.</p>
     <h2>How InsightBio can help</h2>
     <p>We design and follow sampling schedules long enough for reliable terminal phase estimation, with follow-up visits for late samples.</p>
+    <h2>Second worked example: when extrapolation is too large</h2>
+    <p>Suppose a drug with a long half-life is sampled only to 48 hours:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Quantity</th><th>Value</th></tr></thead><tbody><tr><td>AUC from 0 to 48 h (AUClast)</td><td>950 ng·h/mL</td></tr><tr><td>Last measured concentration (Clast)</td><td>10 ng/mL</td></tr><tr><td>Terminal rate constant (lambda z)</td><td>0.02 per hour (half-life about 35 h)</td></tr><tr><td>Extrapolated area (Clast / lambda z)</td><td>500 ng·h/mL</td></tr><tr><td>AUCinf</td><td>1,450 ng·h/mL</td></tr><tr><td>Percent extrapolated</td><td>34%</td></tr></tbody></table></div>
+    <p>With more than a third of AUCinf coming from extrapolation, most statistical analysis plans would flag AUCinf as unreliable for this participant. The fix is in the design: sample until at least three half-lives, here about 105 hours, or use AUClast or a truncated AUC as the primary measure.</p>
+    <h2>When AUClast is used instead</h2>
+    <ul class="check-list"><li>In bioequivalence studies of long half-life drugs, where AUC truncated at 72 hours is often accepted</li><li>When many participants have unreliable terminal phases</li><li>When the purpose is to compare exposures within a fixed window, for example dose proportionality over the same sampling period</li></ul>
+    <p>The choice should be pre-specified rather than made after seeing the data.</p>
+    <h2>Lambda-z selection rules in software</h2>
+    <p>PK software can select terminal points automatically, but analysts should check the choice. Typical rules include:</p>
+    <ul class="check-list"><li>At least three points after Cmax</li><li>Adjusted R-squared above a set threshold, often 0.8 or higher</li><li>Points that span a reasonable fraction of a half-life, ideally more than one</li><li>Exclusion of Cmax itself from the terminal phase</li></ul>
+    <p>Manual adjustments must be documented with reasons so that results can be reproduced.</p>
+    <h2>Reporting checklist</h2>
+    <ol class="steps"><li>Number of participants with reliable and unreliable lambda z</li><li>Time interval used for each terminal estimate</li><li>Percent extrapolated for every AUCinf</li><li>Rules applied to exclude AUCinf from summaries</li><li>Sensitivity analyses where many profiles are affected</li></ol>
   </div>
 </section>
 <section class="bg-light">
