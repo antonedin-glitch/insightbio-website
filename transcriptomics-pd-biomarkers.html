@@ -122,6 +122,21 @@
     <h2>Sharing results</h2>
     <p>Exploratory results are usually reported separately from primary safety and PK data, with clear statements about their limits.</p>
     <p>These points are general. Confirm assay and analysis plans with your genomics lab.</p>
+    <h2>Multiple testing in a gene panel (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Item</th><th>Example value</th></tr></thead><tbody><tr><td>Genes tested</td><td>20,000</td></tr><tr><td>Unadjusted p-value cut-off</td><td>0.05</td></tr><tr><td>Expected false positives if no true effects</td><td>about 1,000</td></tr><tr><td>Bonferroni-adjusted cut-off (0.05 ÷ 20,000)</td><td>2.5 × 10⁻⁶</td></tr><tr><td>A log2 fold change of 1.5 equals</td><td>about 2.8-fold</td></tr></tbody></table></div>
+    <h2>Worked example: why adjustment matters (illustrative)</h2>
+    <p>Testing 20,000 genes at p < 0.05 would flag about 1,000 genes by chance alone, even with no real drug effect. Bonferroni correction lowers the cut-off to 2.5 × 10⁻⁶, while false discovery rate methods offer a less strict balance. Pre-specifying a small signature of target-related genes avoids much of this problem in Phase 1. The numbers are general examples.</p>
+    <h2>Pre-specified signatures</h2>
+    <p>Define the genes of interest before unblinding to reduce bias.</p>
+    <h2>Baseline samples</h2>
+    <p>Take more than one baseline sample if possible to understand natural variation.</p>
+    <h2>Placebo comparisons</h2>
+    <p>Compare changes in active and placebo subjects, not just within active subjects.</p>
+    <h2>RNA quality checks</h2>
+    <p>Report RNA quality scores and exclude poor samples by pre-set rules.</p>
+    <h2>Batch planning</h2>
+    <p>Randomize samples across processing batches to avoid confounding.</p>
+    <p>These points are general. Confirm analysis plans with a bioinformatician.</p>
   </div>
 </section>
 <section class="bg-light">
