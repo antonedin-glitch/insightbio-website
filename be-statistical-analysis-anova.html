@@ -114,6 +114,27 @@
     <h2>Sensitivity analyses</h2>
     <p>Sensitivity analyses, such as excluding outliers or using different handling of missing data, show whether conclusions are robust. These are reported alongside the main analysis but do not replace it.</p>
     <p>These points are general. Confirm current guidance for statistical approaches in bioequivalence.</p>
+    <h2>ANOVA output to decision (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Step</th><th>Example value</th></tr></thead><tbody><tr><td>Difference in log means (test minus reference)</td><td>-0.0305</td></tr><tr><td>Standard error</td><td>0.0450</td></tr><tr><td>t value for 90% CI</td><td>about 1.70</td></tr><tr><td>Lower log bound</td><td>-0.0305 - 1.70 x 0.0450 = -0.107</td></tr><tr><td>Upper log bound</td><td>-0.0305 + 1.70 x 0.0450 = 0.046</td></tr><tr><td>Back-transformed GMR</td><td>exp(-0.0305) = 0.970</td></tr><tr><td>90% CI</td><td>0.899 to 1.047</td></tr></tbody></table></div>
+    <h2>Worked check (illustrative)</h2>
+    <p>The 90% CI of 0.899 to 1.047 lies within 0.80 to 1.25, so BE is concluded for this parameter. If the standard error were 0.09, the interval would widen to about 0.83 to 1.13, still passing but with less margin. Numbers are illustrative.</p>
+    <h2>Period and sequence effects</h2>
+    <p>Period effects reflect changes over time, such as season or lab drift. Sequence effects may indicate carryover. Washout length reduces carryover risk.</p>
+    <h2>Log transformation</h2>
+    <p>AUC and Cmax are log-transformed because they tend to follow log-normal distributions.</p>
+    <h2>Unequal sample sizes</h2>
+    <p>Dropouts lead to unbalanced data. Mixed models handle this.</p>
+    <h2>More on replicate designs</h2>
+    <p>Replicate designs estimate within-subject variability for reference products, supporting scaled limits for highly variable drugs.</p>
+    <h2>Documentation</h2>
+    <p>The SAP should specify model terms, software and handling of missing data.</p>
+    <h2>Tmax analysis</h2>
+    <p>Tmax is a discrete variable from the sampling schedule and is usually compared with nonparametric methods, such as the Wilcoxon signed-rank test or Hodges-Lehmann estimates, rather than ANOVA. It is often supportive rather than a primary BE endpoint.</p>
+    <h2>Partial AUCs</h2>
+    <p>For some products, FDA product-specific guidance asks for partial AUCs to compare early exposure. These are analyzed with the same model as AUC and Cmax, and the SAP should state the time windows.</p>
+    <h2>Reproducing results</h2>
+    <p>Regulators may rerun analyses with submitted datasets. Clean, well-documented ADaM datasets and program files make this straightforward and avoid questions.</p>
+    <p>These points are general. Confirm BE analysis methods with current FDA guidance.</p>
   </div>
 </section>
 <section class="bg-light">
