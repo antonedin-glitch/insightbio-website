@@ -92,6 +92,20 @@
     <h2>Frequently asked questions</h2>
     <h3>Can the GMR be outside 0.80 to 1.25 but the study pass?</h3>
     <p>No; the entire 90% CI must lie within the limits, so the point estimate must be inside too.</p>
+    <h2>Worked calculation from log differences (illustrative)</h2>
+    <p>In a 2x2 crossover, the analysis is done on log-transformed AUC. Suppose:</p>
+    <ul class="check-list"><li>Mean difference in ln(AUC) between test and reference = −0.05.</li><li>Standard error of that difference = 0.04.</li><li>t value for 90% two-sided interval with about 22 degrees of freedom ≈ 1.717.</li></ul>
+    <p>Then:</p>
+    <ul class="check-list"><li>Lower limit (log) = −0.05 − 1.717 × 0.04 = −0.119.</li><li>Upper limit (log) = −0.05 + 1.717 × 0.04 = 0.019.</li><li>Back-transform: GMR = e^−0.05 ≈ 95.1%; interval ≈ e^−0.119 to e^0.019 = 88.8% to 101.9%.</li></ul>
+    <p>The interval lies within 80.00-125.00%, so the BE criterion for this parameter would be met. The numbers are invented for illustration.</p>
+    <h2>Effect of variability and sample size on the interval</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Within-subject CV</th><th>Approximate subjects for 80% power, GMR 0.95 (illustrative)</th></tr></thead><tbody><tr><td>15%</td><td>about 12</td></tr><tr><td>20%</td><td>about 20</td></tr><tr><td>25%</td><td>about 28</td></tr><tr><td>30%</td><td>about 40</td></tr></tbody></table></div>
+    <p>These values are rough and depend on assumptions. Use proper sample size software and your statistician's input. They show why variability drives study size so strongly.</p>
+    <h2>Common misreadings</h2>
+    <ol class="steps"><li><strong>Point estimate inside the limits is not enough.</strong> The whole interval must be inside.</li><li><strong>A p-value is not the test.</strong> BE uses two one-sided tests, shown by the 90% interval.</li><li><strong>Arithmetic means are not used.</strong> Results are on the geometric scale.</li><li><strong>Rounding matters.</strong> Limits are usually applied to two decimals, for example 80.00% and 125.00%.</li></ol>
+    <h2>Reporting the result</h2>
+    <p>A clear BE table shows, for each parameter, the geometric least-squares mean for test and reference, the ratio, the 90% confidence interval and the within-subject CV. Add the number of subjects in the analysis and note any exclusions with reasons.</p>
+    <p>Statistical methods for BE are set out in FDA and EMA guidance. Confirm the current documents and product-specific guidance before finalizing the analysis plan.</p>
   </div>
 </section>
 <section class="bg-light">
