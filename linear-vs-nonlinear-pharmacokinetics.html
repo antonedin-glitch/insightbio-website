@@ -88,6 +88,17 @@
     <h2>Frequently asked questions</h2>
     <h3>Is nonlinear PK a problem for approval?</h3>
     <p>Not necessarily, but it must be understood and reflected in dosing recommendations.</p>
+    <h2>Patterns and likely causes</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Observation across doses</th><th>Possible cause</th></tr></thead><tbody><tr><td>AUC rises more than dose</td><td>Saturation of metabolism or efflux transport; TMDD at low doses</td></tr><tr><td>AUC rises less than dose</td><td>Solubility-limited absorption; saturation of uptake transport; increased protein binding saturation effects on total levels</td></tr><tr><td>Half-life increases with dose</td><td>Saturable elimination</td></tr><tr><td>Tmax shifts later with dose</td><td>Slower dissolution or absorption at higher doses</td></tr><tr><td>Change over time with repeated dosing</td><td>Auto-induction or auto-inhibition</td></tr></tbody></table></div>
+    <h2>Worked dose proportionality example (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Dose (mg)</th><th>Mean AUC (ng·h/mL)</th><th>AUC/dose</th></tr></thead><tbody><tr><td>10</td><td>500</td><td>50</td></tr><tr><td>30</td><td>1,600</td><td>53</td></tr><tr><td>100</td><td>7,000</td><td>70</td></tr><tr><td>300</td><td>30,000</td><td>100</td></tr></tbody></table></div>
+    <p>AUC per mg doubles between 10 and 300 mg, which suggests more-than-proportional increase. A power model (ln AUC = a + b × ln dose) would give a slope above 1. With small cohorts, confidence intervals are wide, so conclusions are tentative.</p>
+    <h2>Time-dependent nonlinearity</h2>
+    <p>If AUC at steady state is lower than predicted from single-dose data, the drug may induce its own metabolism. If higher, it may inhibit its own elimination. Comparing AUCτ at steady state with AUC0-inf after the first dose (the linearity index) helps detect this.</p>
+    <h2>More on why it matters</h2>
+    <ol class="steps"><li>Dose changes may produce much larger or smaller exposure changes than expected.</li><li>Variability can increase in nonlinear ranges.</li><li>DDI predictions become more complex.</li><li>Generic BE studies may need specific dose strengths.</li></ol>
+    <h2>More on practical advice</h2>
+    <p>Cover a wide dose range in SAD, collect data at steady state in MAD, and plan PK modeling that can include nonlinear elements. If nonlinearity is due to solubility, formulation work may help.</p>
   </div>
 </section>
 <section class="bg-light">
