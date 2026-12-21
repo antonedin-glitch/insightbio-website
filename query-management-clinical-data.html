@@ -92,6 +92,18 @@
     <p>Typically data managers or monitors, depending on the query type.</p>
     <h3>Do queries delay database lock?</h3>
     <p>Yes. All queries must be resolved before lock, so timely resolution is essential.</p>
+    <h2>Common query sources in Phase 1</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Source</th><th>Example</th><th>Prevention</th></tr></thead><tbody><tr><td>Missing data</td><td>Vital signs not entered for a timepoint</td><td>Real-time data entry, completion checks</td></tr><tr><td>Out-of-range values</td><td>Heart rate of 300 bpm (typo)</td><td>Edit checks at entry</td></tr><tr><td>Date/time inconsistencies</td><td>PK sample time before dose time</td><td>Logical checks, training</td></tr><tr><td>Protocol window deviations</td><td>Sample drawn outside allowed window</td><td>Clear schedules, alerts</td></tr><tr><td>AE and conmed mismatches</td><td>Conmed given without matching AE</td><td>Cross-form checks</td></tr></tbody></table></div>
+    <h2>Good vs poor query wording</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Poor query</th><th>Better query</th></tr></thead><tbody><tr><td>"Please check."</td><td>"Systolic BP at 2 h post-dose is 210 mmHg. Please confirm value or correct if entry error."</td></tr><tr><td>"AE missing?"</td><td>"Paracetamol was given on Day 2 for headache. No AE of headache is recorded. Please review."</td></tr></tbody></table></div>
+    <p>Clear queries reduce back-and-forth and speed resolution.</p>
+    <h2>Metrics to track</h2>
+    <ol class="steps"><li>Number of open queries by site and form.</li><li>Average time to resolution.</li><li>Queries per subject or per data point.</li><li>Percentage of auto-generated vs manual queries.</li><li>Re-opened queries.</li></ol>
+    <p>Rising query rates can signal training needs or a problematic form.</p>
+    <h2>Timing in Phase 1</h2>
+    <p>Because dose escalation depends on clean safety data, queries on key safety data for each cohort should be resolved before the safety review. Data managers often prioritize those forms in the days after dosing.</p>
+    <h2>Closing queries before lock</h2>
+    <p>All queries must be resolved or formally closed before database lock. A final query sweep and listing review help find remaining issues.</p>
   </div>
 </section>
 
