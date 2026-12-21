@@ -100,6 +100,18 @@
     <p>Rich Phase 1 sampling defines the structural model well. Later sparse data from patients are added to estimate covariate effects across a wider population. A model started in Phase 1 and updated through development is often more reliable than one built only at the end.</p>
     <h2>Regulatory reporting</h2>
     <p>FDA guidance on population pharmacokinetics describes expectations for analysis plans, datasets and reports. Confirm current guidance.</p>
+    <h2>Model diagnostics</h2>
+    <p>A population PK model must be checked before use. Common diagnostics include:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Diagnostic</th><th>Purpose</th></tr></thead><tbody><tr><td>Observed versus predicted plots</td><td>Overall fit</td></tr><tr><td>Residual plots over time and concentration</td><td>Systematic errors</td></tr><tr><td>Visual predictive checks</td><td>Whether simulations reproduce observed data</td></tr><tr><td>Parameter precision</td><td>Reliability of estimates</td></tr><tr><td>Shrinkage</td><td>Whether individual estimates are informative</td></tr></tbody></table></div>
+    <p>Poor diagnostics suggest the model needs refinement before it guides decisions.</p>
+    <h2>Simulation uses</h2>
+    <p>Once validated, a population PK model can simulate scenarios not directly tested:</p>
+    <ul class="check-list"><li>Exposure at new doses or regimens</li><li>Effect of covariates such as weight, age or organ function</li><li>Probability of reaching target exposures</li><li>Impact of missed doses</li><li>Exposure in special populations</li></ul>
+    <p>Simulations support dose selection and labeling but depend on the model's assumptions.</p>
+    <h2>Software and tools</h2>
+    <p>Population PK analyses use specialized software designed for nonlinear mixed-effects modeling. Whatever tool is used, analyses should be documented with code, datasets, outputs and version information so that results can be reproduced.</p>
+    <h2>Common pitfalls</h2>
+    <ul class="check-list"><li>Too many covariates tested without clinical rationale</li><li>Ignoring data quality problems such as sampling time errors</li><li>Overreliance on a model outside the range of observed data</li><li>Poor documentation that prevents review</li></ul>
   </div>
 </section>
 <section class="bg-light">
