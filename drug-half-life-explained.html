@@ -97,6 +97,16 @@
     <p>Sampling duration and assay sensitivity affect which phase is captured. Longer sampling may reveal a longer terminal phase.</p>
     <h3>Is half-life the same as duration of effect?</h3>
     <p>Not necessarily. Effects may last longer or shorter than plasma half-life, depending on mechanism.</p>
+    <h2>Fraction of drug remaining after each half-life</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Half-lives elapsed</th><th>Fraction remaining</th><th>Fraction eliminated</th></tr></thead><tbody><tr><td>1</td><td>50%</td><td>50%</td></tr><tr><td>2</td><td>25%</td><td>75%</td></tr><tr><td>3</td><td>12.5%</td><td>87.5%</td></tr><tr><td>4</td><td>6.25%</td><td>93.75%</td></tr><tr><td>5</td><td>3.125%</td><td>about 97%</td></tr></tbody></table></div>
+    <p>This assumes first-order elimination, which is common for many drugs at clinical doses.</p>
+    <h2>Accumulation with repeated dosing (illustrative)</h2>
+    <p>For a drug with linear PK, the accumulation ratio for repeated dosing can be estimated as 1 / (1 − e^(−k·τ)), where k is the elimination rate constant and τ is the dosing interval.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Half-life</th><th>Dosing interval</th><th>Approximate accumulation ratio</th></tr></thead><tbody><tr><td>12 h</td><td>24 h</td><td>1.33</td></tr><tr><td>12 h</td><td>12 h</td><td>2.0</td></tr><tr><td>12 h</td><td>6 h</td><td>3.4</td></tr></tbody></table></div>
+    <p>Shorter dosing intervals relative to half-life lead to more accumulation. These numbers are calculated from the formula, not from a specific drug.</p>
+    <h2>When half-life misleads</h2>
+    <ul class="check-list"><li><strong>Nonlinear PK.</strong> Half-life may change with dose.</li><li><strong>Multi-phase profiles.</strong> A long terminal phase may contribute little to exposure.</li><li><strong>Active metabolites.</strong> The metabolite's half-life may matter more.</li><li><strong>Flip-flop kinetics.</strong> Slow absorption can make the apparent half-life longer.</li></ul>
+    <p>Half-life interpretation should be done by a pharmacokineticist with all available data.</p>
   </div>
 </section>
 <section class="bg-light">
