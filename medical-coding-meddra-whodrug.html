@@ -91,6 +91,18 @@
     <p>Trained medical coders, with review by a medically qualified person.</p>
     <h3>Why does coding matter for Phase 1?</h3>
     <p>AE tables for SRC decisions and CSRs rely on consistent coding.</p>
+    <h2>MedDRA levels with an example</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Level</th><th>Abbreviation</th><th>Example</th></tr></thead><tbody><tr><td>System Organ Class</td><td>SOC</td><td>Nervous system disorders</td></tr><tr><td>High Level Group Term</td><td>HLGT</td><td>Headaches</td></tr><tr><td>High Level Term</td><td>HLT</td><td>Headaches NEC</td></tr><tr><td>Preferred Term</td><td>PT</td><td>Headache</td></tr><tr><td>Lowest Level Term</td><td>LLT</td><td>Head pain</td></tr></tbody></table></div>
+    <p>The investigator's verbatim term, such as "pain in head", is coded to an LLT, which links to one PT and its primary SOC. Safety tables usually summarize by SOC and PT.</p>
+    <h2>Coding rules that matter in Phase 1</h2>
+    <ol class="steps"><li>Code each distinct event separately; "headache and nausea" becomes two terms.</li><li>Do not add information the investigator did not write; query for clarification instead.</li><li>Code diagnoses when given, rather than individual symptoms, if the investigator records a diagnosis.</li><li>Keep the same MedDRA version through the study, or document version changes.</li></ol>
+    <p>The MedDRA Term Selection: Points to Consider document gives detailed guidance.</p>
+    <h2>Version management</h2>
+    <p>MedDRA releases updates twice a year. Studies often lock a version at database set-up and may upversion before final analysis. Recoding must be checked for changes that affect tables. The CSR should state the version used.</p>
+    <h2>WHODrug for conmeds</h2>
+    <p>WHODrug assigns each medication a drug code and ATC classification. Good source data, including trade name, active ingredient and route, make coding accurate. Combination products and local brands are common sources of coding queries, especially in multinational studies.</p>
+    <h2>Quality checks</h2>
+    <ul class="check-list"><li>Second-person review of coding.</li><li>Consistency checks across subjects for the same verbatim terms.</li><li>Review of uncoded terms before database lock.</li></ul>
   </div>
 </section>
 
