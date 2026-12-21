@@ -90,6 +90,16 @@
     <ul class="check-list"><li>Design realistic windows. See <a href="pk-sampling-windows-deviations.html">PK sampling windows</a>.</li><li>Use cannulas for dense early sampling.</li><li>Schedule staff so that two participants do not need samples at the same minute.</li><li>Check labels and tubes before each timepoint.</li><li>Track sample status in real time.</li></ul>
     <h2>How InsightBio can help</h2>
     <p>We plan sampling schedules with realistic windows, stagger dosing to protect critical timepoints, and record actual times for every sample.</p>
+    <h2>Missing sample scenarios and typical handling</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Scenario</th><th>Typical handling (per SAP)</th></tr></thead><tbody><tr><td>Single missing mid-profile sample</td><td>Skip the point; trapezoid spans the gap</td></tr><tr><td>Missing sample near expected Tmax</td><td>Cmax may be underestimated; flag the profile</td></tr><tr><td>Missing last samples</td><td>AUC0-t shorter; extrapolation may be larger</td></tr><tr><td>Missing predose sample</td><td>Assume zero in single-dose studies if justified</td></tr><tr><td>Sample taken far outside window</td><td>Use actual time, or exclude if beyond SAP limit</td></tr></tbody></table></div>
+    <p>The SAP should state each rule before data are unblinded.</p>
+    <h2>Effect on parameters</h2>
+    <ul class="check-list"><li>AUC0-t falls when late samples are missing.</li><li>AUC0-inf depends on the terminal phase fit; missing late samples can make it unreliable.</li><li>Cmax and Tmax depend on samples around the peak.</li><li>Half-life needs enough terminal points.</li></ul>
+    <h2>Reporting missing data</h2>
+    <ol class="steps"><li>List missing samples by subject and time point.</li><li>State the reason when known.</li><li>Flag profiles where parameters may be unreliable.</li><li>Show sensitivity analyses if many samples are missing.</li></ol>
+    <h2>Prevention at the site</h2>
+    <ul class="check-list"><li>Clear sampling schedules with staff assignments.</li><li>Spare cannulas and supplies.</li><li>Backup plans for difficult veins.</li><li>Real-time checks of completed samples.</li></ul>
+    <p>PK data handling follows the SAP and regulatory guidance. Confirm current requirements.</p>
   </div>
 </section>
 <section class="bg-light">
