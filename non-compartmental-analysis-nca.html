@@ -91,6 +91,18 @@
     <p>NCA is standard for Phase 1 reports; modeling complements it for predictions.</p>
     <h3>Should actual or nominal times be used?</h3>
     <p>Actual times are preferred for parameter calculation.</p>
+    <h2>Core NCA formulas at a glance</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Parameter</th><th>Calculation</th></tr></thead><tbody><tr><td>AUC0-t</td><td>Trapezoidal rule from time zero to the last measurable concentration</td></tr><tr><td>λz</td><td>Negative slope of the log-linear terminal phase</td></tr><tr><td>t½</td><td>ln(2) / λz</td></tr><tr><td>AUC0-inf</td><td>AUC0-t + Clast / λz</td></tr><tr><td>% extrapolated</td><td>(Clast / λz) / AUC0-inf × 100</td></tr><tr><td>CL/F</td><td>Dose / AUC0-inf (oral)</td></tr><tr><td>Vz/F</td><td>Dose / (λz × AUC0-inf)</td></tr></tbody></table></div>
+    <p>The linear-up log-down trapezoidal method is common because it handles the rising part linearly and the falling part logarithmically. State in the analysis plan which method is used.</p>
+    <h2>Worked example (illustrative)</h2>
+    <p>A subject receives 100 mg orally. Suppose the software gives AUC0-t = 900 ng·h/mL, the last measurable concentration Clast = 5 ng/mL, and λz = 0.10 per hour.</p>
+    <ul class="check-list"><li>t½ = 0.693 / 0.10 = 6.9 hours.</li><li>Extrapolated area = 5 / 0.10 = 50 ng·h/mL.</li><li>AUC0-inf = 900 + 50 = 950 ng·h/mL.</li><li>% extrapolated = 50 / 950 ≈ 5.3%, well under the common 20% threshold.</li><li>CL/F = 100,000,000 ng / 950 ng·h/mL ≈ 105,000 mL/h, or about 105 L/h.</li></ul>
+    <p>Small unit errors are the most common mistake in hand checks. Write units next to every number.</p>
+    <h2>Quality checks before NCA results go out</h2>
+    <ul class="check-list"><li><strong>Actual versus nominal times.</strong> Use actual sampling times. A sample drawn 12 minutes late changes the area.</li><li><strong>Predose concentrations.</strong> Non-zero predose values in a single-dose study need explanation, such as carry-over or contamination.</li><li><strong>BLQ handling.</strong> Apply the rule in the analysis plan consistently, especially for values between two measurable points.</li><li><strong>Terminal phase fit.</strong> Check the adjusted R² and the number of points. A slope from two points late in the curve is fragile.</li><li><strong>Outliers.</strong> Do not exclude a profile because it looks odd. Exclusion criteria must be predefined.</li><li><strong>Reproducibility.</strong> A second analyst should be able to rerun the same results from the locked data and the analysis settings.</li></ul>
+    <h2>Presenting NCA results to decision makers</h2>
+    <p>Most sponsors want three things from a Phase 1 NCA: whether exposure rises with dose, whether variability is acceptable, and how long the drug stays in the body. A short table of geometric means with CV%, a dose-normalized plot, and a sentence on half-life usually answers all three. Detailed listings belong in the appendix of the report.</p>
+    <p>Software choice, rounding rules and validation expectations vary between organizations. Follow the analysis plan and current regulatory guidance for the study type.</p>
   </div>
 </section>
 <section class="bg-light">
