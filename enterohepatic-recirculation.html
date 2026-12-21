@@ -80,6 +80,17 @@
     <ul class="check-list"><li>Secondary peaks after meals</li><li>Prolonged apparent half-life</li><li>High variability in AUC</li><li>Glucuronide metabolites excreted in bile and hydrolyzed by gut bacteria</li></ul>
     <h2>Implications</h2>
     <p>EHR complicates NCA and modeling, may increase exposure duration and can be affected by antibiotics or bile-acid sequestrants. Sampling schedules should extend long enough and capture post-meal periods.</p>
+    <h2>Signs of EHR in a concentration-time curve</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Feature</th><th>What you see</th><th>Possible alternative cause</th></tr></thead><tbody><tr><td>Secondary peak</td><td>A second rise 4-12 h after dosing, often after a meal</td><td>Delayed or double absorption from the formulation</td></tr><tr><td>Flat or bumpy terminal phase</td><td>λz hard to fit; R² low</td><td>Sampling noise near LLOQ</td></tr><tr><td>Longer apparent half-life</td><td>Terminal phase longer than expected from clearance</td><td>Slow distribution, deep compartment</td></tr><tr><td>Meal-linked rises</td><td>Peaks track meal times when gallbladder empties</td><td>Food effect on absorption</td></tr><tr><td>Glucuronide metabolite present</td><td>Large conjugate in bile</td><td>Metabolite cycling via gut bacteria</td></tr></tbody></table></div>
+    <p>A secondary peak alone does not prove EHR. Formulation effects and site-specific absorption can look the same. Evidence usually comes from a combination of features plus nonclinical data such as bile-duct cannulated animal studies.</p>
+    <h2>Worked illustration</h2>
+    <p>Illustrative numbers only. A compound shows Cmax of 400 ng/mL at 1.5 hours, falls to 150 ng/mL at 4 hours, and rises again to 210 ng/mL at 6 hours, one hour after lunch. In 10 of 12 subjects the second peak follows the meal. The terminal half-life fitted from 12-48 hours is 18 hours, while clearance and volume from IV data in animals suggested about 8 hours. These points together support EHR as a working explanation, which the pharmacokineticist can then test with a model.</p>
+    <h2>Effects on analysis choices</h2>
+    <ul class="check-list"><li><strong>λz selection:</strong> choose points after the last recirculation peak, and document the rule in the SAP.</li><li><strong>AUC extrapolation:</strong> if the terminal phase is uncertain, extrapolated AUC may be unreliable; consider reporting AUC0-t as the main parameter.</li><li><strong>Bioequivalence:</strong> second peaks can make Cmax variable; replicate designs may help if within-subject variability is high.</li><li><strong>Modeling:</strong> population PK models can include a gallbladder compartment that empties at meal times.</li></ul>
+    <h2>Meal timing in protocols</h2>
+    <p>Because bile release is triggered by meals, fixed meal times reduce variability. Protocols often state standardized meals at set times after dosing, such as 4, 10 and 14 hours. Keep these times identical across periods in crossover studies.</p>
+    <h2>Drug interactions to consider</h2>
+    <p>Drugs that bind bile acids (such as cholestyramine) or change gut flora (such as broad-spectrum antibiotics) can interrupt recirculation and lower exposure. Note these in prohibited medication lists when EHR is expected.</p>
   </div>
 </section>
 <section class="bg-light">
