@@ -108,6 +108,23 @@
     <h2>Common errors</h2>
     <ul class="check-list"><li>Sample IDs in the lab file do not match the IDs on the requisition or in EDC because of formatting (leading zeros, hyphens)</li><li>Nominal and actual times mixed in one column</li><li>Units changed between transfers without notice</li><li>Below-limit results sent as zero instead of a BLQ flag</li><li>Time zones not stated, so actual times shift by hours when merged</li><li>Files renamed by hand, breaking automated loading</li></ul>
     <p>A test transfer with deliberately awkward dummy records (BLQ values, reassays, missing samples) catches most of these before real data are at stake.</p>
+    <h2>Planning reconciliation effort (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>Subjects</td><td>48</td></tr><tr><td>Samples per subject</td><td>18</td></tr><tr><td>Rows in transfer</td><td>864</td></tr><tr><td>Expected mismatch rate</td><td>2%</td></tr><tr><td>Expected queries</td><td>about 17</td></tr></tbody></table></div>
+    <h2>Second worked example: reconciliation queries (illustrative)</h2>
+    <p>With 864 sample rows and a 2% mismatch rate between the lab file and the clinical database, about 17 rows need investigation. Common causes are wrong sample times, missing samples and label errors. Resolving them before database lock avoids delays in the PK analysis. Numbers are illustrative.</p>
+    <h2>File naming</h2>
+    <p>Clear file names with study number, data type, date and version help teams find the right file.</p>
+    <h2>Encryption and secure transfer</h2>
+    <p>Data should move through secure channels. The DTS can name the transfer method.</p>
+    <h2>Blinding in transfers</h2>
+    <p>If lab files could unblind treatment, the DTS should state who receives them and when.</p>
+    <h2>Missing value codes</h2>
+    <p>Defining codes for not done, not available and below the limit prevents confusion.</p>
+    <h2>Units and precision</h2>
+    <p>Specifying units and decimal places avoids rounding problems in later analysis.</p>
+    <h2>Final transfer and archiving</h2>
+    <p>The DTS can state how the final file is confirmed and archived for the TMF.</p>
+    <p>These points are general. Confirm data transfer requirements with your data management team.</p>
   </div>
 </section>
 
