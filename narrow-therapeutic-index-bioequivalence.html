@@ -92,6 +92,18 @@
     <h2>Operational points</h2>
     <ul class="check-list"><li>Large studies with four periods increase dropout risk. Plan retention.</li><li>Strict dosing and sampling precision reduce variability.</li><li>Safety monitoring matters, because some NTI drugs (such as anticoagulants or anticonvulsants) have known risks even in healthy volunteers.</li></ul>
     <p>See also <a href="geometric-mean-ratio-90-confidence-interval.html">GMR and 90% CI</a> and <a href="anda-bioequivalence-basics.html">ANDA bioequivalence</a>.</p>
+    <h2>How reference scaling tightens the limits</h2>
+    <p>For NTI drugs, FDA product-specific guidances often use a reference-scaled approach. In simple terms:</p>
+    <ol class="steps"><li>The study uses a four-period fully replicated design, so each subject takes test and reference twice.</li><li>The within-subject variability of the reference (σWR) is estimated.</li><li>The bioequivalence limits are scaled to that variability, so they become tighter when the reference is less variable.</li><li>The unscaled average BE test with standard 80.00-125.00% limits must also pass.</li><li>The within-subject variability of test and reference is compared, to check that the test is not more variable.</li></ol>
+    <p>Details, constants and the exact tests are in the relevant FDA product-specific guidances. Confirm them for each drug.</p>
+    <h2>FDA and EMA compared at a glance</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Point</th><th>FDA (many NTI PSGs)</th><th>EMA</th></tr></thead><tbody><tr><td>Design</td><td>Four-period, fully replicated</td><td>Often standard two-period crossover</td></tr><tr><td>Limits for AUC</td><td>Reference-scaled, plus 80.00-125.00%</td><td>90.00-111.11%</td></tr><tr><td>Limits for Cmax</td><td>Reference-scaled for many products</td><td>90.00-111.11% where Cmax matters for safety, efficacy or monitoring</td></tr><tr><td>Variability comparison</td><td>Test vs reference variability checked</td><td>Not usually required</td></tr></tbody></table></div>
+    <p>This table is simplified. Requirements vary by product and are updated over time.</p>
+    <h2>Sample size and study size</h2>
+    <p>Because limits are tighter, NTI studies need precise estimates. The four-period design helps by giving each subject more data, but it also means longer confinement and more dropout risk. Plan for dropouts when setting the number of subjects to enroll, and make sure the analysis rules for subjects who miss periods are written in advance.</p>
+    <h2>Site considerations</h2>
+    <ul class="check-list"><li><strong>Four periods</strong> mean more washouts and return visits, so subject retention matters.</li><li><strong>Dosing accuracy</strong> is critical. Small errors have a large effect when limits are tight.</li><li><strong>Sample timing</strong> must be precise to reduce noise around Cmax.</li><li><strong>Bioanalytical precision</strong> should be high, with tight ISR performance.</li><li><strong>Safety monitoring</strong> may need drug-specific labs or ECGs, depending on the drug.</li></ul>
+    <p>Product-specific guidance is the main reference for NTI bioequivalence. Always check the current FDA PSG and EMA product-specific advice for your drug.</p>
   </div>
 </section>
 
