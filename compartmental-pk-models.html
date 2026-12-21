@@ -112,6 +112,19 @@
     <ul class="check-list"><li>Objective function or information criteria (for example AIC) that penalize extra parameters</li><li>Precision of parameter estimates; poorly estimated parameters suggest overfitting</li><li>Residual plots without systematic patterns</li><li>Physiological plausibility of the volumes and clearances</li></ul>
     <h2>Software and reporting</h2>
     <p>Compartmental analysis is done with dedicated PK software or general statistical tools. Reports should state the model structure, the estimation method, initial estimates, final parameters with precision, goodness-of-fit plots and how the model was used. Keeping the dataset and code archived allows the analysis to be repeated or extended later.</p>
+    <h2>Model parameters and what they tell you (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Parameter</th><th>Meaning</th><th>Practical use</th></tr></thead><tbody><tr><td>CL</td><td>Volume of plasma cleared of drug per unit time</td><td>Sets maintenance dose and AUC</td></tr><tr><td>V1 (Vc)</td><td>Central volume of distribution</td><td>Drives peak concentration after a bolus</td></tr><tr><td>Q</td><td>Intercompartmental clearance</td><td>Speed of exchange with tissues</td></tr><tr><td>V2 (Vp)</td><td>Peripheral volume</td><td>How much drug moves into tissues</td></tr><tr><td>ka</td><td>Absorption rate constant</td><td>Shape of the rising phase after oral dosing</td></tr><tr><td>Tlag</td><td>Absorption lag time</td><td>Delay before drug appears in plasma</td></tr><tr><td>F</td><td>Bioavailability (relative or absolute)</td><td>Links oral and IV doses</td></tr></tbody></table></div>
+    <h2>From micro-constants to hybrid constants</h2>
+    <p>Two-compartment models can be written with micro-constants (k10, k12, k21) or with clearances and volumes. The observed curve shows hybrid constants, usually called alpha (fast phase) and beta (slow phase). Reporting clearances and volumes is now more common because they have physical meaning and scale more naturally with body size.</p>
+    <h2>Absorption models for oral drugs</h2>
+    <p>First-order absorption is the simplest choice, but many drugs show delayed or irregular absorption. Options include a lag time, zero-order input, sequential zero- and first-order input, or transit compartments. The right choice is usually guided by individual plots: a sharp rise after a delay suggests a lag, a flat plateau may suggest zero-order release.</p>
+    <h2>Simulating doses before the next cohort</h2>
+    <p>Once a model fits single-dose data, it can predict exposure at higher doses or after repeated dosing, including accumulation and time to steady state. In dose escalation, these simulations help a safety review committee check whether the next planned dose is expected to stay below exposure limits set from nonclinical data.</p>
+    <h2>Limits of a model fitted to few participants</h2>
+    <p>Phase 1 cohorts are small, so model parameters can be uncertain, especially peripheral volume and intercompartmental clearance. Reporting standard errors and showing visual predictive checks helps readers judge how much to trust predictions. Models should be updated as new cohorts add data.</p>
+    <h2>Data requirements for good model fitting</h2>
+    <p>Dense sampling in the early hours, accurate actual sampling times and dose records, and clear handling of values below the quantification limit all improve model quality. Clinical sites support this by recording real clock times rather than nominal times and by reporting deviations promptly.</p>
+    <p>These points are general. Confirm modeling approaches with your pharmacometrics team and current regulatory guidance.</p>
   </div>
 </section>
 <section class="bg-light">
