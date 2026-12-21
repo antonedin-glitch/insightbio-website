@@ -116,6 +116,20 @@
     <h2>Delivering outputs</h2>
     <p>Final TLFs are delivered for the clinical study report. Formats are agreed in advance, such as RTF or PDF. Version control and clear naming help track changes.</p>
     <p>These points are general. Confirm requirements in the statistical analysis plan.</p>
+    <h2>TLF numbering scheme example (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Section</th><th>Content</th><th>Example numbers</th></tr></thead><tbody><tr><td>14.1</td><td>Disposition, demographics, baseline</td><td>14.1.1 to 14.1.5</td></tr><tr><td>14.2</td><td>Pharmacokinetic summaries</td><td>14.2.1 to 14.2.10</td></tr><tr><td>14.3</td><td>Safety: AEs, labs, vitals, ECG</td><td>14.3.1 to 14.3.20</td></tr><tr><td>16.2</td><td>Individual participant listings</td><td>16.2.1 to 16.2.12</td></tr><tr><td>Figures</td><td>Mean and individual PK, safety plots</td><td>14.2.F1 onward</td></tr></tbody></table></div>
+    <p>Numbering usually follows the ICH E3 report structure so that tables map directly to report sections.</p>
+    <h2>CDISC standards behind the outputs</h2>
+    <p>TLFs are often produced from SDTM and ADaM datasets. ADaM datasets such as ADSL (subject level), ADAE (adverse events) and ADPC or ADPP (PK concentrations and parameters) make outputs traceable. For FDA submissions, standardized data are generally expected, so building them from the start avoids rework.</p>
+    <h2>Population flags in every table</h2>
+    <p>Each table should state which analysis population it uses: safety, PK concentration or PK parameter population. Clear flags in the data and footnotes in the output prevent confusion when a participant is in one population but not another, for example because of vomiting or missing samples.</p>
+    <h2>Footnotes and abbreviations</h2>
+    <p>Good footnotes explain derived values, censoring rules and abbreviations. They also say which version of MedDRA or a grading scale was used. Reviewers often read tables out of context, so each table should make sense on its own.</p>
+    <h2>Reviewing draft outputs efficiently</h2>
+    <p>Sponsors receive many outputs at once. A review plan helps: clinical pharmacology checks PK tables, the medical monitor checks safety tables and the study manager checks disposition. Comments go into one tracker so programmers can respond to each point.</p>
+    <h2>Rerunning outputs after database changes</h2>
+    <p>If data change after a draft run, all affected outputs must be rerun from the same locked data. Version numbers and run dates printed on every output show which data were used.</p>
+    <p>These points are general. Confirm TLF content and standards with your statistical analysis plan and current regulatory expectations.</p>
   </div>
 </section>
 <section class="bg-light">
