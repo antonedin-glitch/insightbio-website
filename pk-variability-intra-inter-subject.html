@@ -86,6 +86,19 @@
     <p>High variability increases sample sizes, complicates dose selection and may require tighter control of conditions. Highly variable drugs may use reference-scaled BE.</p>
     <h2>Reducing avoidable variability</h2>
     <p>Standardized meals, fluid intake, posture, timing and strict sample handling reduce conduct-related variability.</p>
+    <h2>Converting variance to CV</h2>
+    <p>For log-normally distributed PK parameters, CV is calculated from the standard deviation on the log scale (σ):</p>
+    <p>CV% = 100 × √(exp(σ²) − 1)</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>σ (log scale)</th><th>Approximate CV%</th></tr></thead><tbody><tr><td>0.10</td><td>10%</td></tr><tr><td>0.20</td><td>20%</td></tr><tr><td>0.25</td><td>25%</td></tr><tr><td>0.294</td><td>30%</td></tr><tr><td>0.47</td><td>50%</td></tr></tbody></table></div>
+    <p>The value 0.294 is used in FDA's reference-scaled approach as the cut-off for highly variable drugs (about 30% CV).</p>
+    <h2>Typical sources by type (examples)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Source</th><th>Intra-subject (within)</th><th>Inter-subject (between)</th></tr></thead><tbody><tr><td>Food intake differences</td><td>Yes</td><td>Yes</td></tr><tr><td>Genetic polymorphisms</td><td>No</td><td>Yes</td></tr><tr><td>Body weight and composition</td><td>Minor</td><td>Yes</td></tr><tr><td>GI transit and pH</td><td>Yes</td><td>Yes</td></tr><tr><td>Formulation dissolution</td><td>Yes</td><td>Yes</td></tr><tr><td>Sample timing errors</td><td>Yes</td><td>Yes</td></tr><tr><td>Bioanalytical error</td><td>Yes</td><td>Yes</td></tr></tbody></table></div>
+    <h2>Effects on study design</h2>
+    <ol class="steps"><li><strong>High inter-subject variability, low intra-subject:</strong> crossover designs work well because each subject is their own control.</li><li><strong>High intra-subject variability:</strong> even crossover studies need more subjects; replicate designs may help.</li><li><strong>Both high:</strong> consider controlling diet, posture and timing more strictly, and plan larger sample sizes.</li></ol>
+    <h2>Spotting avoidable variability in data</h2>
+    <p>Large differences between periods for the same subject, outliers linked to specific days or staff, or patterns linked to meal timing can signal process problems rather than true biology. Reviewing these during the study, not only at the end, allows corrections.</p>
+    <h2>Reporting</h2>
+    <p>Report geometric means with CV% for each parameter, and the within-subject CV from the ANOVA in crossover studies. These numbers feed sample size calculations for later studies.</p>
   </div>
 </section>
 <section class="bg-light">
