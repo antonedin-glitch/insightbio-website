@@ -96,6 +96,16 @@
     <ol class="steps"><li>Pre-filled times on worksheets before procedures.</li><li>Backdated entries without explanation.</li><li>ECG or vital sign repeats not recorded.</li><li>Missing initials on sample processing logs.</li><li>Device clocks not synchronized with the study clock.</li></ol>
     <h2>Building it into daily work</h2>
     <p>Data integrity is easiest when forms and workflows make the right behavior simple. For example, worksheets with blank time fields next to each procedure, synchronized clocks in every room, and regular QC review of source records.</p>
+    <h2>Data integrity in hybrid paper and electronic workflows</h2>
+    <p>Many Phase 1 units use a mix of paper and electronic records. For example, vital signs may be captured electronically, while dose administration is recorded on paper and later entered into the EDC. Each transfer between systems is a point where errors can occur. Mapping the data flow for each key data point, from the first recording (the source) to the final database, helps identify these points and apply controls.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Data point</th><th>Typical source</th><th>Risk</th><th>Control</th></tr></thead><tbody><tr><td>Dose administration time</td><td>Paper dosing record or eSource</td><td>Transcription error</td><td>Second-person verification</td></tr><tr><td>PK sample time</td><td>Sample log or eSource</td><td>Clock differences</td><td>Synchronized clocks, real-time entry</td></tr><tr><td>Vital signs</td><td>Device printout or direct capture</td><td>Lost printouts</td><td>Direct electronic capture or immediate filing</td></tr><tr><td>ECG</td><td>ECG machine</td><td>Wrong participant ID</td><td>Barcode or ID check before recording</td></tr><tr><td>Adverse events</td><td>Medical notes</td><td>Incomplete descriptions</td><td>Structured templates, physician review</td></tr></tbody></table></div>
+    <h2>Audit trails and their review</h2>
+    <p>Electronic systems used for trial data should keep audit trails that show who changed what, when and why. Simply having an audit trail is not enough; regulators increasingly expect periodic review of audit trails for critical data, to detect unusual patterns such as many late changes or changes without reasons. Defining which audit trails are reviewed, how often and by whom is part of a data integrity plan.</p>
+    <h2>Training and culture</h2>
+    <p>Data integrity depends on daily behavior. Staff need to understand why contemporaneous recording matters, how to correct entries properly and how to report mistakes. A culture where errors are reported and fixed openly produces better data than one where people hide mistakes. Short refresher sessions using real examples from the unit are often more effective than general training.</p>
+    <h2>Signs of data integrity problems</h2>
+    <ul class="check-list"><li>Many entries made at the same time for events that happened at different times.</li><li>Identical values repeated across participants or time points.</li><li>Corrections without explanations or with unclear dates.</li><li>Missing original records with only transcribed copies.</li></ul>
+    <p>Confirm current regulatory guidance on data integrity, such as ICH E6(R3) and FDA expectations.</p>
   </div>
 </section>
 
