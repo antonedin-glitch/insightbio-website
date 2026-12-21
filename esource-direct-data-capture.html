@@ -94,6 +94,17 @@
     <p>Monitors shift from line-by-line comparison to checking processes: whether procedures happened on time, whether edits are justified, and whether audit trails show unusual patterns. Remote access, where allowed, reduces travel. See <a href="source-data-verification-sdv.html">source data verification</a>.</p>
     <h2>Questions to ask a site</h2>
     <ul class="check-list"><li>Which procedures are captured directly, and which still start on paper?</li><li>How are devices integrated?</li><li>What is the downtime procedure?</li><li>How do monitors get access?</li><li>How are records archived after the study?</li></ul>
+    <h2>Common pitfalls during implementation</h2>
+    <p>Moving from paper to eSource changes daily work at the site. Problems that come up often:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Pitfall</th><th>Effect</th><th>Mitigation</th></tr></thead><tbody><tr><td>Forms built late</td><td>Rushed testing, errors at first dosing</td><td>Build and test during start-up, not the week before</td></tr><tr><td>Edit checks too strict</td><td>Staff cannot record real values that fall outside ranges</td><td>Use warnings rather than hard stops for clinical values</td></tr><tr><td>Time stamps not aligned with devices</td><td>PK sample times disagree with dosing times</td><td>Synchronize clocks across devices</td></tr><tr><td>Unclear ownership of data corrections</td><td>Delays and inconsistent audit trails</td><td>Define who may change what, and how</td></tr><tr><td>Too many free-text fields</td><td>Data hard to analyze</td><td>Use coded fields where possible</td></tr></tbody></table></div>
+    <h2>Participant-facing eSource</h2>
+    <p>Some data come directly from participants: questionnaires, diaries, symptom scales. Electronic patient-reported outcome tools can be part of the eSource system. They need validated translations, simple interfaces and clear instructions. In confinement studies, completion can be supervised, which improves data quality.</p>
+    <h2>Downtime procedures</h2>
+    <p>Systems fail. Sites need a written plan for outages:</p>
+    <ul class="check-list"><li>Paper backup forms that mirror the electronic fields</li><li>Rules for when to switch to paper and how to record the switch</li><li>Process for entering paper data into the system afterwards, with the paper retained as source</li><li>Contact details for vendor support and escalation</li></ul>
+    <p>Practicing the downtime procedure before first dosing avoids confusion on a busy day.</p>
+    <h2>Inspection readiness</h2>
+    <p>Inspectors will want to see the audit trail, user access records, system validation documentation and evidence of training. They may also ask the site to show how a specific data point was created and changed. Sites should be able to produce these quickly, ideally with read-only inspector accounts prepared in advance.</p>
   </div>
 </section>
 <section class="bg-light">
