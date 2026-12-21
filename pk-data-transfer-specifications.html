@@ -94,6 +94,20 @@
     <h2>Checklist</h2>
     <ol class="steps"><li>Signed DTS before first sample analysis.</li><li>Test transfer completed and passed.</li><li>Reconciliation rules agreed (sample counts, IDs, times).</li><li>Contacts named on both sides.</li><li>Transfer schedule matched to safety review dates.</li></ol>
     <p>See also <a href="external-data-reconciliation.html">external data reconciliation</a>, <a href="cdisc-sdtm-adam-phase-1.html">CDISC SDTM and ADaM</a> and <a href="pharmacokinetic-report-phase-1.html">PK report</a>.</p>
+    <h2>Roles and sign-off</h2>
+    <p>A data transfer specification is a contract between people who rarely sit in the same room. Clear ownership prevents most problems:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Role</th><th>Responsibility</th></tr></thead><tbody><tr><td>Data management (sponsor or CRO)</td><td>Drafts the DTS, defines keys and formats, runs reconciliation</td></tr><tr><td>Bioanalytical lab</td><td>Confirms it can produce files in the agreed structure</td></tr><tr><td>PK scientist</td><td>Confirms the variables needed for analysis are present</td></tr><tr><td>Biostatistics</td><td>Checks compatibility with analysis datasets and standards</td></tr><tr><td>Sponsor representative</td><td>Approves the final version</td></tr></tbody></table></div>
+    <p>Every version should carry signatures or documented approvals from these roles before the first production transfer.</p>
+    <h2>Handling corrections and re-transfers</h2>
+    <p>Data change after first transfer: samples are reassayed, results are corrected, sample IDs are fixed. The DTS should say how this is handled:</p>
+    <ul class="check-list"><li>Whether each transfer is cumulative (the full dataset each time) or incremental (only new and changed records)</li><li>How changed records are flagged, and whether a change log accompanies the file</li><li>How deleted or invalidated results are represented</li><li>Who approves a re-transfer after database lock, and how that is documented</li></ul>
+    <p>Cumulative transfers are simpler to reconcile and are the usual default for Phase 1 studies with modest data volumes.</p>
+    <h2>Typical timeline</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Step</th><th>When</th></tr></thead><tbody><tr><td>DTS draft circulated</td><td>Before first participant is dosed</td></tr><tr><td>Test transfer with dummy data</td><td>Before first samples are analyzed</td></tr><tr><td>First production transfer</td><td>After first cohort's samples are analyzed</td></tr><tr><td>Interim transfers</td><td>Before each dose-escalation decision that uses PK</td></tr><tr><td>Final transfer</td><td>After all analysis and reassays are complete</td></tr><tr><td>Final reconciliation</td><td>Before database lock</td></tr></tbody></table></div>
+    <p>For dose-escalation studies, the interim transfers sit on the critical path. Agree turnaround times with the lab in the DTS or the lab contract so that PK data arrive in time for each safety review.</p>
+    <h2>Common errors</h2>
+    <ul class="check-list"><li>Sample IDs in the lab file do not match the IDs on the requisition or in EDC because of formatting (leading zeros, hyphens)</li><li>Nominal and actual times mixed in one column</li><li>Units changed between transfers without notice</li><li>Below-limit results sent as zero instead of a BLQ flag</li><li>Time zones not stated, so actual times shift by hours when merged</li><li>Files renamed by hand, breaking automated loading</li></ul>
+    <p>A test transfer with deliberately awkward dummy records (BLQ values, reassays, missing samples) catches most of these before real data are at stake.</p>
   </div>
 </section>
 
