@@ -93,6 +93,18 @@
     <h2>Frequently asked questions</h2>
     <h3>Can a loading dose speed steady state?</h3>
     <p>Yes, a loading dose can achieve target concentrations quickly. See <a href="loading-and-maintenance-dose.html">loading and maintenance doses</a>.</p>
+    <h2>Accumulation ratio by half-life and dosing interval</h2>
+    <p>For a drug with linear PK, the accumulation ratio (Rac) at steady state is approximately 1 / (1 − e^(−kτ)), where k = 0.693 / t½ and τ is the dosing interval.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Half-life</th><th>Dosing interval</th><th>kτ</th><th>Approximate Rac</th></tr></thead><tbody><tr><td>6 h</td><td>24 h</td><td>2.77</td><td>1.07</td></tr><tr><td>12 h</td><td>24 h</td><td>1.39</td><td>1.33</td></tr><tr><td>24 h</td><td>24 h</td><td>0.69</td><td>2.0</td></tr><tr><td>48 h</td><td>24 h</td><td>0.35</td><td>3.4</td></tr><tr><td>96 h</td><td>24 h</td><td>0.17</td><td>6.3</td></tr></tbody></table></div>
+    <p>A drug with a half-life of four days given once daily may reach exposures more than six times the first-dose level. MAD designs must allow for this when choosing doses from SAD data.</p>
+    <h2>Time to steady state</h2>
+    <p>About 50% of steady state is reached after one half-life, 75% after two, 87.5% after three, about 94% after four, and about 97% after five. MAD dosing durations are often set to cover at least five half-lives so steady-state data are reliable.</p>
+    <h2>Comparing observed and predicted accumulation</h2>
+    <p>If observed accumulation is much higher than predicted from single-dose half-life, possible causes include nonlinear elimination or a longer terminal phase than first estimated. If lower, auto-induction may be present. Both affect dose selection.</p>
+    <h2>Trough samples to confirm steady state</h2>
+    <p>Collect pre-dose (trough) samples on several days before the last dose. When trough levels stop rising, steady state is likely reached. Statistical tests on troughs are sometimes used but visual review is common in Phase 1.</p>
+    <h2>Practical design questions</h2>
+    <ol class="steps"><li>Will a loading dose shorten the time to steady state safely?</li><li>Does confinement need to cover the whole dosing period, or can later days be outpatient?</li><li>How long is follow-up after the last dose for a long half-life drug?</li></ol>
   </div>
 </section>
 <section class="bg-light">
