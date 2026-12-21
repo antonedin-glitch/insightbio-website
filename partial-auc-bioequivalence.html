@@ -93,6 +93,19 @@
     <p>pAUC is usually tested with the same average BE approach as AUC and Cmax: the 90% confidence interval of the geometric mean ratio within 80.00% to 125.00%. Higher variability in pAUC can drive sample size. Some guidances allow other approaches for highly variable drugs. Confirm current guidance. See <a href="be-statistical-analysis-anova.html">BE statistical analysis</a>.</p>
     <h2>How InsightBio can help</h2>
     <p>We design BE sampling schedules with dense early sampling around pAUC cut-off times and record actual times precisely.</p>
+    <h2>Worked pAUC example (illustrative)</h2>
+    <p>Suppose the cut-off time for an early partial AUC is 1 hour, based on the reference product's median Tmax. Concentrations for one participant:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Time (h)</th><th>Concentration (ng/mL)</th></tr></thead><tbody><tr><td>0</td><td>0</td></tr><tr><td>0.25</td><td>40</td></tr><tr><td>0.5</td><td>90</td></tr><tr><td>1.0</td><td>150</td></tr></tbody></table></div>
+    <p>Using the linear trapezoidal rule:</p>
+    <ul class="check-list"><li>0 to 0.25 h: 0.25 x (0 + 40) / 2 = 5.0</li><li>0.25 to 0.5 h: 0.25 x (40 + 90) / 2 = 16.25</li><li>0.5 to 1.0 h: 0.5 x (90 + 150) / 2 = 60.0</li><li>Partial AUC 0 to 1 h: 81.25 ng·h/mL</li></ul>
+    <p>The same calculation is done for each participant and treatment, and the ratio of geometric means with its 90% confidence interval is compared with acceptance limits. With only a few samples before the cut-off, small timing errors change the result noticeably, which is why dense early sampling matters.</p>
+    <h2>Risks of insufficient sampling</h2>
+    <ul class="check-list"><li>Too few points before the cut-off make pAUC imprecise</li><li>Missing samples in the early window can make a participant's pAUC unusable</li><li>Delays in actual sample times shift area into or out of the window</li></ul>
+    <p>Protocols often specify tight windows for early samples and require actual times to be recorded precisely.</p>
+    <h2>When pAUC is requested</h2>
+    <p>Partial AUC metrics are typically requested for products where early exposure relates to onset of effect, such as some modified-release products, abuse-deterrent formulations or drugs where rapid onset matters clinically. Product-specific guidance usually states whether pAUC is required and how cut-off times are defined. Check current guidance for the reference product.</p>
+    <h2>Checklist</h2>
+    <ol class="steps"><li>Confirm pAUC requirements and cut-off definitions in the product-specific guidance</li><li>Design sampling with enough points before each cut-off</li><li>Set narrow sample time windows for early timepoints</li><li>Pre-specify the calculation method in the statistical analysis plan</li><li>Plan sample size accounting for higher variability of pAUC</li></ol>
   </div>
 </section>
 <section class="bg-light">
