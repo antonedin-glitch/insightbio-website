@@ -80,6 +80,20 @@
     <p>See <a href="clinical-data-management.html">clinical data management</a>.</p>
   <h2>Specification contents</h2>
     <ul class="check-list"><li>File format and naming</li><li>Variables and definitions</li><li>Units and decimal places</li><li>Handling of BLQ and missing values</li><li>Transfer frequency and method</li><li>Reconciliation checks</li></ul>
+    <h2>Example DTS field list</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Variable</th><th>Example content</th><th>Common problem</th></tr></thead><tbody><tr><td>Study ID</td><td>ABC-101</td><td>Different formats between vendors</td></tr><tr><td>Participant ID</td><td>101-003</td><td>Leading zeros dropped</td></tr><tr><td>Period / day</td><td>P1D1</td><td>Codes not matching the protocol</td></tr><tr><td>Nominal time</td><td>2.0 h</td><td>Units missing</td></tr><tr><td>Actual date and time</td><td>ISO 8601 format</td><td>Time zone not stated</td></tr><tr><td>Analyte</td><td>Parent, metabolite</td><td>Names differ from SAP</td></tr><tr><td>Concentration</td><td>123.4</td><td>Decimal comma vs point</td></tr><tr><td>Units</td><td>ng/mL</td><td>Mixed units</td></tr><tr><td>BLQ flag</td><td>"<LLOQ"</td><td>Numeric zero entered instead</td></tr><tr><td>Comment</td><td>Hemolyzed</td><td>Free text not standardized</td></tr></tbody></table></div>
+    <p>Agree each field before the first transfer. Small format differences cause most reconciliation work.</p>
+    <h2>Test transfers</h2>
+    <p>Run a test transfer with dummy data before real samples are analyzed. The receiving team loads the file into their systems and reports any problems. Fixing format issues at this stage costs hours. Fixing them during a busy dose-escalation review costs days.</p>
+    <h2>Time zones and sample times</h2>
+    <p>When the clinical unit and the bioanalytical lab are in different countries, state the time zone of every time stamp. Actual sampling times come from the clinical database, not the lab file. The lab file should carry the sample ID so the two can be joined. See <a href="shipping-clinical-samples-to-us.html">shipping samples to the US</a>.</p>
+    <h2>Version control</h2>
+    <p>Each transfer should have a version number and a date. When a value is corrected, the new file replaces the old one, with a change log. Never edit received files by hand.</p>
+    <h2>Worked example (illustrative)</h2>
+    <p>A lab sends concentrations with participant IDs as "1013", while the clinical database uses "101-003". The PK analyst spends two days building a mapping table. For the next study, the DTS specifies the exact ID format, and a test transfer confirms it before the first cohort. Interim PK for the safety review is ready one day after receipt instead of three.</p>
+    <h2>Checklist</h2>
+    <ol class="steps"><li>Signed DTS before first sample analysis.</li><li>Test transfer completed and passed.</li><li>Reconciliation rules agreed (sample counts, IDs, times).</li><li>Contacts named on both sides.</li><li>Transfer schedule matched to safety review dates.</li></ol>
+    <p>See also <a href="external-data-reconciliation.html">external data reconciliation</a>, <a href="cdisc-sdtm-adam-phase-1.html">CDISC SDTM and ADaM</a> and <a href="pharmacokinetic-report-phase-1.html">PK report</a>.</p>
   </div>
 </section>
 
