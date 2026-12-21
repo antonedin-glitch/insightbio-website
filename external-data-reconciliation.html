@@ -100,6 +100,17 @@
     <h2>Who signs off</h2>
     <p>At the end of the study, data management should document that reconciliation is complete for each data type, with the sign-off of the responsible data manager. Include the reconciliation reports in the trial master file. Inspectors may ask how external data were checked, especially for primary endpoints.</p>
     <p>Data handling practices follow ICH E6 and sponsor SOPs. Confirm current requirements for your study.</p>
+    <h2>Data flows to map (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>External source</th><th>Data received</th><th>Key fields to match</th></tr></thead><tbody><tr><td>Central safety lab</td><td>Hematology, chemistry, urinalysis</td><td>Subject ID, visit, collection date and time</td></tr><tr><td>Bioanalytical lab</td><td>PK concentrations</td><td>Subject ID, nominal time, actual time, sample ID</td></tr><tr><td>ECG core lab</td><td>Interval measurements</td><td>Subject ID, time point, ECG date and time</td></tr><tr><td>IRT</td><td>Randomization and kit numbers</td><td>Subject ID, treatment, kit ID</td></tr><tr><td>Wearable vendor</td><td>Device data</td><td>Subject ID, device ID, date range</td></tr></tbody></table></div>
+    <h2>Data transfer agreements</h2>
+    <p>Each external vendor should have a data transfer agreement that defines file format, variable names, units, transfer frequency and how corrections are sent. Test transfers before the first real data catch format problems early. Changes to the agreement should be version controlled.</p>
+    <h2>Using automated checks</h2>
+    <p>Simple programs can compare external data with the clinical database and list mismatches, such as missing samples or wrong dates. Running these checks after each transfer keeps the discrepancy list short. Manual review is still needed to decide on corrections.</p>
+    <h2>Closing discrepancies before lock</h2>
+    <p>All discrepancies should be resolved or explained before database lock. Unresolved items should be documented with reasons, such as a sample lost in transit. A final reconciliation report signed by data management and the relevant vendor provides evidence for the file.</p>
+    <h2>Checklist for data managers</h2>
+    <ul class="check-list"><li>List all external data sources at study start.</li><li>Agree data transfer specifications with each vendor.</li><li>Run reconciliation after each transfer.</li><li>Track discrepancies to closure.</li></ul>
+    <p>These points are general. Confirm current guidance on data management and sponsor procedures.</p>
   </div>
 </section>
 <section class="bg-light">
