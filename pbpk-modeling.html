@@ -116,6 +116,21 @@
     <h2>Communicating results</h2>
     <p>Clear figures that compare simulated and observed concentrations help reviewers judge fit. Reports usually state what the model was used for and its limits.</p>
     <p>These points are general. Confirm current regulatory expectations for PBPK submissions with qualified modelers.</p>
+    <h2>How fraction metabolized drives DDI size (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Fraction metabolized by the enzyme (fm)</th><th>Enzyme inhibition</th><th>Predicted AUC ratio</th></tr></thead><tbody><tr><td>0.8</td><td>Complete</td><td>5.0</td></tr><tr><td>0.8</td><td>90%</td><td>about 3.6</td></tr><tr><td>0.5</td><td>Complete</td><td>2.0</td></tr></tbody></table></div>
+    <h2>Worked example: a simple static check (illustrative)</h2>
+    <p>If 80% of a drug's clearance goes through one enzyme and an inhibitor blocks it completely, the AUC ratio is 1 / (1 - 0.8), or 5. If inhibition is 90%, the ratio is 1 / (0.8 × 0.1 + 0.2), about 3.6. A full PBPK model adds time course and tissue detail, but this simple check shows why fm matters so much. These numbers are illustrative.</p>
+    <h2>Getting fm from data</h2>
+    <p>In vitro enzyme data and clinical DDI or genotype data help estimate fm.</p>
+    <h2>Verifying with a clinical study</h2>
+    <p>One well-designed DDI study can verify the model for many other predictions.</p>
+    <h2>Model versions</h2>
+    <p>Keep a log of model versions and changes.</p>
+    <h2>Inhibitor models</h2>
+    <p>The perpetrator drug model also needs verification.</p>
+    <h2>Using results in the label</h2>
+    <p>Agencies may accept PBPK results in place of some clinical studies when the model is well supported.</p>
+    <p>These points are general. Confirm PBPK use with current FDA and ICH guidance.</p>
   </div>
 </section>
 <section class="bg-light">
