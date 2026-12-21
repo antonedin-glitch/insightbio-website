@@ -92,6 +92,18 @@
     <p>Pre-dose levels of an endogenous compound are 10, 12 and 11 ng/mL, with a mean of 11 ng/mL. At 2 hours after dosing the measured level is 45 ng/mL. The corrected value is 45 minus 11, or 34 ng/mL. The baseline-corrected AUC uses these corrected values. FDA bioequivalence guidance for some products describes this approach. Confirm the current product-specific guidance.</p>
     <h2>Assay considerations</h2>
     <p>The assay must measure both low natural levels and high post-dose levels. Validate the method across this range and account for the endogenous level in calibration. See <a href="bioanalytical-method-validation-m10.html">bioanalytical method validation (M10)</a>.</p>
+    <h2>Common baseline correction methods</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Method</th><th>How it works</th><th>Notes</th></tr></thead><tbody><tr><td>Subtract mean predose level</td><td>Average several predose samples and subtract from each postdose value</td><td>Simple, commonly used</td></tr><tr><td>Subtract time-matched baseline</td><td>Use values from a baseline day at the same clock times</td><td>Handles daily rhythms</td></tr><tr><td>Model-based correction</td><td>Model endogenous production and drug input together</td><td>More complex, flexible</td></tr><tr><td>No correction</td><td>Use total concentrations</td><td>Rarely appropriate when baseline is substantial</td></tr></tbody></table></div>
+    <p>Negative values after subtraction are usually set to zero for calculations, and the analysis plan should state this rule.</p>
+    <h2>Controlling diet and lifestyle</h2>
+    <p>Endogenous levels can change with diet, sleep and activity. For example, potassium, iron and some vitamins depend strongly on diet. Controlled meals, fixed timing and restrictions before and during sampling reduce variability. For hormones with daily rhythms, sampling at consistent clock times matters.</p>
+    <h2>Suppressing endogenous production</h2>
+    <p>For some hormones, endogenous production can be suppressed during the study to make drug levels easier to measure. For example, some studies of testosterone products or other hormones may use suppression approaches. Such methods must be safe and justified.</p>
+    <h2>Dose selection</h2>
+    <p>Doses should be large enough that drug-derived levels clearly exceed baseline variation. Very low doses make baseline-corrected values unreliable. Regulators sometimes recommend higher doses for bioequivalence of endogenous compounds for this reason.</p>
+    <h2>More on assay considerations</h2>
+    <p>Assays must distinguish drug from endogenous compounds when possible, for example by using labeled drug. When this is not possible, assay precision near baseline levels becomes important.</p>
+    <p>These points are general. Confirm current product-specific guidance.</p>
   </div>
 </section>
 <section class="bg-light">
