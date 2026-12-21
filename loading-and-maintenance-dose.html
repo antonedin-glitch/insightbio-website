@@ -83,6 +83,17 @@
     <p>Drugs with long half-lives take a long time to reach steady state. A loading dose achieves target levels quickly, useful for antibiotics, antiarrhythmics and some biologics.</p>
     <h2>Risks</h2>
     <p>Large loading doses raise Cmax and may increase adverse effects; split loading doses can mitigate this.</p>
+    <h2>Worked example</h2>
+    <p>Illustrative values only. A drug has a volume of distribution of 50 L and clearance of 5 L/h, so its half-life is about 0.693 × 50 / 5 ≈ 7 hours. The target average steady-state concentration is 2 mg/L. Oral bioavailability is 0.8.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Step</th><th>Formula</th><th>Result</th></tr></thead><tbody><tr><td>Loading dose (oral)</td><td>Ctarget × Vd / F</td><td>2 × 50 / 0.8 = 125 mg</td></tr><tr><td>Maintenance rate</td><td>Ctarget × CL / F</td><td>2 × 5 / 0.8 = 12.5 mg/h</td></tr><tr><td>Every 12 h dose</td><td>Rate × 12</td><td>150 mg q12h</td></tr><tr><td>Time to ~94% steady state without loading</td><td>4 half-lives</td><td>~28 h</td></tr></tbody></table></div>
+    <p>In this example, the loading dose reaches the target from the first dose, instead of after more than a day. For a drug with a half-life of several days, the gain is much larger.</p>
+    <h2>When a Phase 1 study uses a loading dose</h2>
+    <ul class="check-list"><li><strong>Long half-life drugs</strong> where reaching steady state would take weeks.</li><li><strong>MAD studies</strong> where the goal is to study steady-state safety in a shorter confinement.</li><li><strong>Antibiotics and antivirals</strong> where early exposure matters for efficacy later in development.</li><li><strong>Some biologics</strong> with long half-lives, given as a higher first dose.</li></ul>
+    <h2>Safety risks to plan for</h2>
+    <p>A loading dose produces higher early concentrations, sometimes above the levels studied in SAD. Before using one in a MAD protocol:</p>
+    <ol class="steps"><li>Check that the predicted Cmax after the loading dose is covered by SAD data or nonclinical margins.</li><li>Consider giving the loading dose as split doses over the first day.</li><li>Add extra safety assessments around the expected peak.</li><li>Define stopping rules for the loading phase separately if needed.</li></ol>
+    <h2>Effect on PK analysis</h2>
+    <p>A loading dose changes the concentration-time profile in the first days, so day 1 data are not comparable with a standard single-dose profile. The statistical analysis plan should state which days are used for steady-state parameters such as Cmax,ss, Cmin,ss and AUCτ, and how accumulation ratios are calculated. Trough samples before several doses help confirm that steady state was actually reached.</p>
   </div>
 </section>
 <section class="bg-light">

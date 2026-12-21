@@ -83,6 +83,18 @@
     <h2>Frequently asked questions</h2>
     <h3>What is a Williams design?</h3>
     <p>A crossover design balanced for first-order carryover, used with three or more treatments.</p>
+    <h2>Worked sample-size illustration</h2>
+    <p>The numbers below are illustrative only. Suppose a bioequivalence study expects a true geometric mean ratio of 0.95 and wants 80% power with the standard 80-125% limits.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Within-subject CV</th><th>Approx. crossover N (2×2)</th><th>Between-subject CV</th><th>Approx. parallel N</th></tr></thead><tbody><tr><td>20%</td><td>~20</td><td>30%</td><td>~90-100</td></tr><tr><td>30%</td><td>~40</td><td>40%</td><td>~150+</td></tr></tbody></table></div>
+    <p>The exact numbers depend on assumptions and software. The point is the scale: because a crossover compares each subject with themselves, only the within-subject variability matters, and that is usually much smaller than between-subject variability. Run formal calculations with a biostatistician.</p>
+    <h2>Long half-life drugs</h2>
+    <p>A crossover needs a washout between periods, often at least five half-lives. For a drug with a half-life of two weeks, that means a washout of ten weeks or more. That raises dropout risk and makes the study long. In such cases a parallel design, sometimes with a truncated AUC (for example AUC0-72h), is often chosen. Check product-specific guidance for the exact approach.</p>
+    <h2>Checklist before choosing</h2>
+    <ol class="steps"><li>What is the half-life, and how long would washout take?</li><li>What are the expected within- and between-subject CVs?</li><li>Is the drug safe to give twice to healthy volunteers?</li><li>Could there be period effects, such as seasonal changes or learning effects?</li><li>Are there sequence-dependent risks, such as immunogenicity after the first dose?</li><li>How many subjects can the site recruit and how fast?</li></ol>
+    <h2>Carryover and how to handle it</h2>
+    <p>Carryover means drug or effect from period 1 is still present in period 2. Pre-dose samples in period 2 help detect it. In BE studies, a subject whose pre-dose concentration exceeds 5% of their Cmax in that period is often excluded from the analysis for that period, per common FDA and EMA practice. Confirm current guidance. Good washout planning prevents most of these cases.</p>
+    <h2>Other designs to consider</h2>
+    <ul class="check-list"><li><strong>Replicate crossover:</strong> for highly variable drugs, allows reference-scaled approaches.</li><li><strong>Williams design:</strong> for three or more treatments, balanced for first-order carryover.</li><li><strong>Partial crossover:</strong> used in some food-effect or DDI studies.</li></ul>
   </div>
 </section>
 

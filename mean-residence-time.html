@@ -81,6 +81,20 @@
     <p>MRT = AUMC0-inf / AUC0-inf, where AUMC is the area under the first moment curve (concentration × time vs time). After IV bolus, MRT relates to clearance and volume at steady state: Vss = CL × MRT.</p>
     <h2>Uses</h2>
     <p>MRT summarizes how long drug molecules stay in the body on average and helps compare formulations, particularly modified-release products.</p>
+    <h2>MRT in a worked example</h2>
+    <p>The numbers below are illustrative, not from a real study. After a single oral dose, non-compartmental analysis gives AUC0-inf = 1,200 ng·h/mL and AUMC0-inf = 14,400 ng·h²/mL. MRT is AUMC divided by AUC, so MRT = 14,400 / 1,200 = 12 hours. Because the dose was oral, this value includes the time the drug spends being absorbed. If an intravenous arm in the same subjects gave MRT(iv) = 9 hours, the mean absorption time (MAT) is 12 − 9 = 3 hours.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Quantity</th><th>Formula</th><th>Illustrative value</th></tr></thead><tbody><tr><td>AUC0-inf</td><td>Trapezoidal AUC plus Clast / λz</td><td>1,200 ng·h/mL</td></tr><tr><td>AUMC0-inf</td><td>Area under C×t curve plus extrapolation</td><td>14,400 ng·h²/mL</td></tr><tr><td>MRT (oral)</td><td>AUMC / AUC</td><td>12 h</td></tr><tr><td>MRT (IV)</td><td>AUMC / AUC after IV bolus</td><td>9 h</td></tr><tr><td>MAT</td><td>MRT(oral) − MRT(IV)</td><td>3 h</td></tr><tr><td>Vss (IV only)</td><td>CL × MRT(IV)</td><td>Depends on CL</td></tr></tbody></table></div>
+    <h2>How MRT relates to half-life</h2>
+    <p>For a drug that behaves like a one-compartment model after an IV bolus, MRT equals 1/k, which is about 1.44 times the elimination half-life. In multi-compartment drugs the link is looser. A drug with a long terminal phase that holds only a small share of the AUC can have a long terminal half-life but a modest MRT. That is one reason sponsors look at both numbers. Half-life describes the last log-linear phase. MRT describes how long an average molecule stays in the body across the whole profile.</p>
+    <h2>Why AUMC is fragile</h2>
+    <p>AUMC weights late concentrations by time, so it is far more sensitive to the terminal phase than AUC is. In practice:</p>
+    <ul class="check-list"><li>The extrapolated share of AUMC is often 30-50% even when extrapolated AUC is under 20%.</li><li>A short sampling window or a poorly estimated λz can move MRT a lot.</li><li>Concentrations near the LLOQ carry large relative error, and AUMC magnifies it.</li></ul>
+    <p>A common working rule is to flag MRT when the extrapolated AUMC exceeds a pre-set threshold in the statistical analysis plan, and to report it as descriptive only. Confirm current practice with your pharmacokineticist.</p>
+    <h2>MRT in steady-state and infusion studies</h2>
+    <p>After a constant-rate infusion of duration T, the MRT computed from the data includes T/2 for the infusion itself, so the corrected value is MRT − T/2. At steady state, MRT calculated over one dosing interval needs a different formula that uses AUC and AUMC over τ plus a term for the accumulated drug. Most NCA software handles these cases, but the dosing type must be set correctly in the analysis setup.</p>
+    <h2>What a sponsor should ask</h2>
+    <ol class="steps"><li>Is MRT a reported parameter in the protocol or only exploratory?</li><li>Does the sampling schedule cover at least three half-lives so the terminal phase is well defined?</li><li>What rule applies when the extrapolated AUMC is large?</li><li>Is MAT needed, and is there an IV or solution reference to compute it?</li></ol>
+    <p>In a Phase 1 unit, these choices are made before the first dose, when the sampling plan is fixed. Changing them after database lock rarely helps.</p>
   </div>
 </section>
 <section class="bg-light">
