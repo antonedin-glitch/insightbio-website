@@ -95,6 +95,17 @@
     <p>Carryover means drug or effect from period 1 is still present in period 2. Pre-dose samples in period 2 help detect it. In BE studies, a subject whose pre-dose concentration exceeds 5% of their Cmax in that period is often excluded from the analysis for that period, per common FDA and EMA practice. Confirm current guidance. Good washout planning prevents most of these cases.</p>
     <h2>Other designs to consider</h2>
     <ul class="check-list"><li><strong>Replicate crossover:</strong> for highly variable drugs, allows reference-scaled approaches.</li><li><strong>Williams design:</strong> for three or more treatments, balanced for first-order carryover.</li><li><strong>Partial crossover:</strong> used in some food-effect or DDI studies.</li></ul>
+    <h2>Period and sequence effects</h2>
+    <p>Crossover designs assume that conditions are similar in each period. In practice, participants may change between periods:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Effect</th><th>Example</th><th>How it is handled</th></tr></thead><tbody><tr><td>Period effect</td><td>Participants more relaxed in the second period</td><td>Included as a factor in the statistical model</td></tr><tr><td>Sequence effect</td><td>Order of treatments influences results</td><td>Balanced sequences and model terms</td></tr><tr><td>Carryover</td><td>Drug from period 1 still present in period 2</td><td>Adequate washout, pre-dose checks</td></tr></tbody></table></div>
+    <p>Balanced designs, where each treatment appears in each period equally often, reduce bias from these effects.</p>
+    <h2>Statistical model basics</h2>
+    <p>Crossover studies are typically analyzed with a mixed model including sequence, period and treatment as fixed effects and participant as a random effect (or nested within sequence). Bioequivalence studies use this model on log-transformed PK parameters to estimate the ratio of geometric means and its confidence interval. The within-subject variability estimated from the model drives sample size for future studies.</p>
+    <h2>Dropouts in crossover studies</h2>
+    <p>A participant who drops out after one period contributes limited information to within-subject comparisons. Strategies include:</p>
+    <ul class="check-list"><li>Over-enrolling to allow for dropouts</li><li>Pre-specifying how incomplete data are handled</li><li>Replacing dropouts where the protocol allows</li><li>Keeping periods short and schedules convenient</li></ul>
+    <h2>Example schedules (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Design</th><th>Periods</th><th>Example use</th></tr></thead><tbody><tr><td>Two-period, two-sequence (AB/BA)</td><td>2</td><td>Standard bioequivalence</td></tr><tr><td>Three-period, six-sequence (Williams)</td><td>3</td><td>Comparing three formulations</td></tr><tr><td>Four-period replicate</td><td>4</td><td>Highly variable drugs</td></tr><tr><td>Parallel two-arm</td><td>1</td><td>Long half-life drugs</td></tr></tbody></table></div>
   </div>
 </section>
 
