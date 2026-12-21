@@ -112,6 +112,15 @@
     <p>Population PK analyses use specialized software designed for nonlinear mixed-effects modeling. Whatever tool is used, analyses should be documented with code, datasets, outputs and version information so that results can be reproduced.</p>
     <h2>Common pitfalls</h2>
     <ul class="check-list"><li>Too many covariates tested without clinical rationale</li><li>Ignoring data quality problems such as sampling time errors</li><li>Overreliance on a model outside the range of observed data</li><li>Poor documentation that prevents review</li></ul>
+    <h2>Common covariates and their typical effects (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Covariate</th><th>Parameter often affected</th><th>Typical rationale</th></tr></thead><tbody><tr><td>Body weight</td><td>Clearance, volume</td><td>Body size scaling</td></tr><tr><td>Renal function</td><td>Clearance</td><td>Renal elimination</td></tr><tr><td>Hepatic markers</td><td>Clearance</td><td>Hepatic metabolism</td></tr><tr><td>Age</td><td>Clearance</td><td>Organ function changes</td></tr><tr><td>Sex</td><td>Volume, clearance</td><td>Body composition and enzyme differences</td></tr><tr><td>Formulation or food</td><td>Absorption rate, bioavailability</td><td>Product and dosing conditions</td></tr><tr><td>Concomitant drugs</td><td>Clearance</td><td>Drug interactions</td></tr></tbody></table></div>
+    <h2>Pooling Phase 1 studies</h2>
+    <p>Population models often combine data from several early studies, such as single and multiple ascending dose studies, food effect and special populations. Pooling needs consistent definitions, units and time handling across studies. A data specification written before the first study ends makes later pooling easier and reduces errors.</p>
+    <h2>Explaining results to non-modelers</h2>
+    <p>Covariate effects are often shown as forest plots of exposure ratios with intervals, compared against a predefined range of no clinical relevance. This lets clinicians see quickly which factors matter for dosing.</p>
+    <h2>Planning sparse sampling in later studies</h2>
+    <p>Phase 1 rich data help design sparse sampling schemes for Phase 2 and 3. Simulations can show which sampling times give the most information with the fewest samples per patient.</p>
+    <p>These points are general. Confirm current guidance on population PK with qualified pharmacometricians.</p>
   </div>
 </section>
 <section class="bg-light">
