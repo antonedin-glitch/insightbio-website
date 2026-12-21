@@ -81,6 +81,16 @@
   <h2>Types of hysteresis</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Type</th><th>Direction</th><th>Common cause</th></tr></thead><tbody><tr><td>Counterclockwise</td><td>Effect lags concentration</td><td>Distribution to effect site, indirect response</td></tr><tr><td>Clockwise</td><td>Effect decreases faster</td><td>Tolerance, active metabolite antagonism</td></tr></tbody></table></div>
     <p>Effect-compartment models handle delays between plasma concentration and effect.</p>
+    <h2>Reading a hysteresis loop</h2>
+    <p>Plot effect against plasma concentration, connecting points in time order.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Loop direction</th><th>Meaning</th><th>Common causes</th></tr></thead><tbody><tr><td>Counterclockwise</td><td>Effect lags behind concentration</td><td>Distribution to effect site, indirect response, active metabolite</td></tr><tr><td>Clockwise</td><td>Effect falls faster than concentration</td><td>Tolerance, receptor desensitization</td></tr><tr><td>No loop</td><td>Direct relationship</td><td>Rapid equilibrium</td></tr></tbody></table></div>
+    <h2>Effect compartment model</h2>
+    <p>When effect lags concentration, a link model adds a hypothetical effect compartment with an equilibration rate constant, ke0. The half-life of equilibration is 0.693 / ke0.</p>
+    <h2>Worked example (illustrative)</h2>
+    <p>A CNS drug reaches peak plasma concentration at 1 hour, but peak sedation occurs at 3 hours. Plotting sedation against concentration gives a counterclockwise loop. A model with ke0 of 0.35 per hour (equilibration half-life about 2 hours) collapses the loop. This tells the team that brain levels lag plasma, so safety assessments must continue for several hours after Tmax.</p>
+    <h2>Practical implications</h2>
+    <ul class="check-list"><li>Time PD measurements to capture the delayed peak.</li><li>Do not rely on Cmax alone for safety decisions.</li><li>Consider whether repeated dosing leads to tolerance.</li><li>Use sampling that covers both rising and falling phases.</li></ul>
+    <p>See also <a href="ec50-emax-dose-response.html">EC50 and Emax</a>, <a href="exposure-response-analysis.html">exposure-response</a> and <a href="pharmacokinetics-vs-pharmacodynamics.html">PK vs PD</a>.</p>
   </div>
 </section>
 <section class="bg-light">
