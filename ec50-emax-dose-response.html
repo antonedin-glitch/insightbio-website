@@ -83,6 +83,21 @@
     <ul class="check-list"><li>Choose doses that reach a target fraction of Emax</li><li>Compare potency between compounds</li><li>Predict effects at new doses</li><li>Support MABEL calculations for biologics</li></ul>
     <h2>Data needs</h2>
     <p>Several doses or concentrations spanning the effect range are needed for reliable estimates.</p>
+    <h2>Worked Emax example</h2>
+    <p>Illustrative values. A biomarker has a baseline (E0) of 0, maximum drug effect (Emax) of 80 units, and EC50 of 100 ng/mL.</p>
+    <p>Effect = E0 + Emax × C / (EC50 + C)</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Concentration (ng/mL)</th><th>Effect</th><th>% of Emax</th></tr></thead><tbody><tr><td>33</td><td>≈ 20</td><td>25%</td></tr><tr><td>100</td><td>40</td><td>50%</td></tr><tr><td>300</td><td>60</td><td>75%</td></tr><tr><td>900</td><td>72</td><td>90%</td></tr><tr><td>2,700</td><td>≈ 77</td><td>96%</td></tr></tbody></table></div>
+    <p>Tripling concentration from 300 to 900 ng/mL raises the effect by only 15 percentage points. Above about EC90, further dose increases add little effect but may add side effects. This is often the key message for dose selection.</p>
+    <h2>Sigmoid Emax (Hill) model</h2>
+    <p>When the curve is steeper or flatter than a simple Emax curve, a Hill coefficient (γ) is added:</p>
+    <p>Effect = E0 + Emax × C^γ / (EC50^γ + C^γ)</p>
+    <p>A γ above 1 gives a steep curve, where small changes in concentration near EC50 change effect a lot. This matters for drugs with narrow windows.</p>
+    <h2>Getting useful estimates from Phase 1</h2>
+    <ol class="steps"><li>Test a wide range of doses, ideally spanning from little effect to near maximum.</li><li>Collect PD samples at the same times as PK samples.</li><li>Check for delays between concentration and effect (hysteresis).</li><li>Use placebo data to define baseline variability.</li></ol>
+    <h2>From EC50 to dose</h2>
+    <p>Once EC50 and PK are known, simulations can predict the dose needed to keep concentrations above, for example, EC80 for most of the dosing interval. These predictions guide Phase 2 dose selection and support dose optimization discussions with regulators.</p>
+    <h2>Common pitfalls</h2>
+    <ul class="check-list"><li>Fitting Emax with data only on the rising part of the curve gives unreliable Emax estimates.</li><li>Using total instead of free concentration can mislead for highly bound drugs.</li><li>Ignoring tolerance or time-dependent effects can bias estimates.</li></ul>
   </div>
 </section>
 <section class="bg-light">
