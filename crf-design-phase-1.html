@@ -89,6 +89,17 @@
     <p>Electronic CRFs in EDC are standard, with faster data availability and built-in checks.</p>
     <h3>Can CRFs change mid-study?</h3>
     <p>Yes, through controlled change processes, but changes add work and risk.</p>
+    <h2>Typical Phase 1 CRF modules</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Module</th><th>Key fields</th></tr></thead><tbody><tr><td>Demographics</td><td>Age, sex, race, ethnicity, height, weight</td></tr><tr><td>Eligibility</td><td>Inclusion/exclusion criteria met, investigator sign-off</td></tr><tr><td>Dosing</td><td>Date, actual time, dose, route, fed/fasted status</td></tr><tr><td>PK sampling</td><td>Nominal timepoint, actual time, sample ID</td></tr><tr><td>Vital signs</td><td>Position, BP, HR, temperature, respiratory rate</td></tr><tr><td>ECG</td><td>Intervals, interpretation, triplicate if required</td></tr><tr><td>Safety labs</td><td>Results or lab data transfer reference</td></tr><tr><td>Adverse events</td><td>Term, onset, severity, seriousness, causality, outcome</td></tr><tr><td>Concomitant medications</td><td>Name, dose, route, start/stop</td></tr><tr><td>Study completion</td><td>Status, reason for discontinuation</td></tr></tbody></table></div>
+    <h2>Design rules that save time</h2>
+    <ol class="steps"><li>Collect only data needed for protocol objectives and safety.</li><li>Use the same field formats across forms (for example 24-hour time).</li><li>Record actual times for every time-critical procedure.</li><li>Use coded lists instead of free text where possible.</li><li>Align field names with CDISC CDASH to ease SDTM mapping.</li></ol>
+    <h2>Edit checks to include</h2>
+    <ul class="check-list"><li>Dose time before PK sample times.</li><li>Out-of-range values for vital signs and labs.</li><li>Consistency between AE dates and conmed dates.</li><li>Completeness checks for required fields.</li></ul>
+    <p>Too many checks slow data entry; focus on those that catch real errors.</p>
+    <h2>User acceptance testing</h2>
+    <p>Before go-live, test the CRF with realistic dummy data covering normal cases, edge cases and expected errors. Site staff who will enter data should take part, since they find usability issues that designers miss.</p>
+    <h2>Amendments</h2>
+    <p>Protocol amendments often require CRF changes. Plan time for CRF updates, testing and retraining before the amended procedures start.</p>
   </div>
 </section>
 
