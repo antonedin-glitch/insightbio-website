@@ -96,6 +96,17 @@
     <ul class="check-list"><li>Drugs mainly cleared by metabolism with big species differences in enzymes.</li><li>Drugs with active transport in the liver or kidney.</li><li>Biologics with target-mediated disposition. See <a href="target-mediated-drug-disposition.html">TMDD</a>.</li><li>Drugs with high protein binding that differs by species.</li></ul>
     <h2>How predictions are used in Phase 1</h2>
     <p>Predicted human PK helps choose the starting dose, the escalation steps and the PK sampling schedule. Once first human data arrive, the model is updated before the next cohort. See <a href="first-in-human-starting-dose.html">first-in-human starting dose</a> and <a href="human-equivalent-dose-calculation.html">human equivalent dose</a>.</p>
+    <h2>Comparing prediction methods</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Method</th><th>Inputs</th><th>Strengths</th><th>Limitations</th></tr></thead><tbody><tr><td>Simple allometry</td><td>Clearance or volume in several species and body weights</td><td>Easy, quick</td><td>Poor for drugs with species-specific metabolism</td></tr><tr><td>Allometry with correction factors</td><td>Adds brain weight or maximum lifespan</td><td>May improve some predictions</td><td>Empirical</td></tr><tr><td>In vitro-in vivo extrapolation</td><td>Human liver microsomes or hepatocytes</td><td>Uses human enzymes</td><td>Needs good scaling factors</td></tr><tr><td>PBPK modeling</td><td>Physiology plus drug data</td><td>Mechanistic, flexible</td><td>Many inputs and assumptions</td></tr><tr><td>Single-species scaling</td><td>One species with fixed exponent</td><td>Useful when data are limited</td><td>Higher uncertainty</td></tr></tbody></table></div>
+    <h2>Protein binding corrections</h2>
+    <p>Species differ in protein binding. Scaling unbound clearance rather than total clearance often improves predictions. Using unbound values requires reliable binding data in each species and in human plasma.</p>
+    <h2>Predicting half-life</h2>
+    <p>Half-life depends on both clearance and volume. Predicting each separately and combining them gives a half-life estimate. Errors in either parameter affect the result. Checking the predicted half-life against species values helps spot unlikely predictions.</p>
+    <h2>Ranges, not single values</h2>
+    <p>Because predictions are uncertain, presenting a range of plausible human PK helps planning. Dose escalation schemes can be designed to work across the range, and sampling schedules can cover both short and long predicted half-lives.</p>
+    <h2>Learning from first-in-human data</h2>
+    <p>After the first cohorts, observed human PK replaces predictions. Comparing predictions with observed data improves methods for future compounds.</p>
+    <p>These points are general. Confirm approaches with experienced pharmacokineticists.</p>
   </div>
 </section>
 <section class="bg-light">
