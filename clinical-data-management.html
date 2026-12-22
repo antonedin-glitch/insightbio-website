@@ -127,6 +127,25 @@
     <p>Phase 1 studies receive data from many sources: safety lab, ECG core lab, bioanalytical lab, telemetry, PD assays. Each needs a transfer agreement, test transfers before go-live and reconciliation rules. Unreconciled external data are a common cause of delayed locks.</p>
     <h2>Archiving</h2>
     <p>At study end, the database, audit trails, metadata and CRFs are archived in formats that remain readable for the retention period. Sites receive copies of their participants' data.</p>
+    <h2>From protocol to database: the build steps</h2>
+    <p>Data management starts when the protocol is close to final. The data manager reads the protocol and lists every data point the study needs, then designs the case report form screens to collect them. Each field gets a definition, a format and, where useful, an automatic check. For example, a check can flag a heart rate outside a set range or a sample time that is earlier than the dose time. The design is reviewed by the medical, statistical and PK leads so that the database collects what the analysis will need.</p>
+    <p>Once the design is agreed, the database is built and tested. Testing covers normal entries, wrong entries and missing entries, to make sure the checks fire when they should. The team signs off the testing and the database is released for use before the first participant is screened.</p>
+    <h2>Data cleaning during a Phase 1 study</h2>
+    <p>In Phase 1, data must be clean fast, because dose escalation decisions depend on them. A common approach is to enter data within a short time after each visit, run checks daily during dosing periods, and raise queries quickly. Site staff answer queries while the events are fresh. Before each safety review, the data manager confirms which data are clean and which are still open, so that the review committee knows what it is looking at.</p>
+    <h2>Typical data flow between cohorts (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Stage</th><th>Data management task</th></tr></thead><tbody><tr><td>During dosing</td><td>Daily entry and checks</td></tr><tr><td>After last sample of cohort</td><td>Close open queries for key data</td></tr><tr><td>Before safety review</td><td>Prepare listings and status report</td></tr><tr><td>After review</td><td>Record decision and next dose</td></tr><tr><td>Next cohort</td><td>Repeat with lessons learned</td></tr></tbody></table></div>
+    <p>Timelines depend on the protocol and the review plan. Agree them early so the site, data team and sponsor work to the same dates.</p>
+    <h2>Working with PK and lab data</h2>
+    <p>PK concentration data and central lab data usually come from outside the main database. The data manager agrees a transfer format with each vendor, checks each transfer for completeness, and reconciles sample IDs and times with the clinical database. Reconciliation finds mismatches, such as a sample in the lab file with no matching collection record, so that they can be fixed before analysis.</p>
+    <h2>Statistical analysis plan in Phase 1</h2>
+    <p>Phase 1 analyses are mostly descriptive, but they still need a plan. The statistical analysis plan defines the analysis populations, how safety data will be summarized, how PK parameters will be calculated and presented, and any formal tests, such as a food effect or dose proportionality assessment. Writing the plan before the database lock protects the integrity of the results.</p>
+    <h2>Choosing a data management partner</h2>
+    <p>Look for a team that has run early-phase studies, uses a validated system, can follow CDISC standards, and can support fast cohort reviews. Ask for a sample data management plan, a sample of the safety listings used for dose escalation reviews, and the usual time from last participant visit to database lock.</p>
+    <p>These points are general. Confirm data management and statistical methods with your study team and current guidance.</p>
+    <h2>Data security and access control</h2>
+    <p>Clinical data must be protected at every step. A validated system controls who can see and change data, records every change in an audit trail, and is backed up on a schedule. Access is given by role, so site staff, monitors, data managers and sponsor reviewers see only what they need. When a person leaves the study, access is removed promptly. Ask how the system handles these points and how data are protected when they are transferred to vendors and to the sponsor.</p>
+    <h2>How InsightBio supports data management</h2>
+    <p>For studies at our Panama City unit, we can coordinate data entry, query handling, lab and PK data transfers and fast data packages for dose escalation reviews. Ask us how we would set up the data flow for your protocol.</p>
   </div>
 </section>
 
