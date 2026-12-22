@@ -81,7 +81,7 @@
   <h2>Calculating half-life</h2>
     <p>The terminal half-life is calculated from the terminal elimination rate constant λz:</p>
     <p>t½ = 0.693 / λz</p>
-    <p>λz is the slope of the log-linear terminal phase, estimated by regression on the last several measurable concentrations. Reliable estimates need enough points spanning a sufficient time, ideally covering at least two to three half-lives.</p>
+    <p>λz is the negative of the slope of the terminal phase (λz = −slope), estimated by linear regression of natural-log concentrations against time on the last several measurable concentrations. Reliable estimates need enough points spanning a sufficient time, ideally covering at least two to three half-lives.</p>
     <h2>Half-life and accumulation</h2>
     <p>With repeated dosing at interval τ, the accumulation ratio for a drug with linear PK is approximately:</p>
     <p>R = 1 / (1 − e^(−λz × τ))</p>
