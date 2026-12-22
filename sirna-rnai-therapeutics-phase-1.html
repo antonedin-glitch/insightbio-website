@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>siRNA and RNAi Therapeutics: Phase 1 Design Guide | InsightBio</title>
+  <meta name="description" content="How Phase 1 studies of siRNA and RNAi drugs are designed: GalNAc conjugates, plasma vs tissue PK, long PD duration, safety monitoring and dose selection." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/sirna-rnai-therapeutics-phase-1.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="siRNA and RNAi Therapeutics: Phase 1 Design Guide | InsightBio" />
+  <meta property="og:description" content="How Phase 1 studies of siRNA and RNAi drugs are designed: GalNAc conjugates, plasma vs tissue PK, long PD duration, safety monitoring and dose selection." />
+  <meta property="og:url" content="https://insightbio.ai/sirna-rnai-therapeutics-phase-1.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="siRNA and RNAi Therapeutics: Phase 1 Design Guide | InsightBio" />
+  <meta name="twitter:description" content="How Phase 1 studies of siRNA and RNAi drugs are designed: GalNAc conjugates, plasma vs tissue PK, long PD duration, safety monitoring and dose selection." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "siRNA and RNAi Therapeutics in Phase 1", "item": "https://insightbio.ai/sirna-rnai-therapeutics-phase-1.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "siRNA and RNAi Therapeutics in Phase 1", "description": "How Phase 1 studies of siRNA and RNAi drugs are designed: GalNAc conjugates, plasma vs tissue PK, long PD duration, safety monitoring and dose selection.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/sirna-rnai-therapeutics-phase-1.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why is plasma PK so short for GalNAc-siRNAs?", "acceptedAnswer": {"@type": "Answer", "text": "The liver takes up the drug within hours, so plasma levels fall quickly while the drug stays active in liver cells."}}, {"@type": "Question", "name": "How long should follow-up last?", "acceptedAnswer": {"@type": "Answer", "text": "Usually until the knockdown biomarker returns toward baseline, which can take months."}}, {"@type": "Question", "name": "Are healthy volunteers suitable?", "acceptedAnswer": {"@type": "Answer", "text": "Often yes, if lowering the target is safe in healthy people; otherwise patients may be enrolled first."}}, {"@type": "Question", "name": "Do siRNAs cause CYP interactions?", "acceptedAnswer": {"@type": "Answer", "text": "Classic CYP interaction risk is generally low, but regulators may still ask for in vitro data."}}], "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>siRNA and RNAi Therapeutics in Phase 1</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>siRNA and RNAi Therapeutics in Phase 1</h1>
+  <p>GalNAc conjugates, short plasma PK and long-lasting knockdown.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Small interfering RNA (siRNA) drugs silence a target gene by guiding the cell's RNA-induced silencing complex to destroy the matching messenger RNA. Many approved and investigational siRNAs are conjugated to N-acetylgalactosamine (GalNAc), which sends them to liver cells. This gives them a pharmacology unlike small molecules or antibodies, and Phase 1 design must reflect it.</p>
+    <h2>Why siRNA Phase 1 studies are different</h2>
+    <p>Three features shape almost every early siRNA study.</p>
+    <ul class="check-list"><li><strong>Short plasma exposure, long tissue exposure.</strong> After a subcutaneous dose, a GalNAc-siRNA is taken up by the liver within hours. Plasma concentrations fall quickly, often within a day, while the drug remains active in liver cells for weeks or months.</li><li><strong>Delayed and long pharmacodynamic effect.</strong> Knockdown of the target protein builds over days to weeks, as existing protein is cleared, and can last for months after a single dose.</li><li><strong>Target-driven safety.</strong> Many safety questions come from the biology of the silenced gene, not from the chemistry of the molecule.</li></ul>
+    <p>These features mean plasma PK alone says little about how long the drug acts. Phase 1 protocols usually pair PK with a circulating biomarker of target knockdown, for example a plasma protein made by the liver.</p>
+    <h2>Typical first-in-human design</h2>
+    <p>Many siRNA programs start with a single ascending dose study in healthy volunteers, when the target can be lowered safely in healthy people, and add patient cohorts later. When the target matters only in disease, or lowering it carries risk, the first study may enroll patients directly.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Design element</th><th>Common approach (illustrative)</th></tr></thead><tbody><tr><td>Route</td><td>Subcutaneous injection</td></tr><tr><td>Cohort size</td><td>6 to 8 per cohort, often 6 active and 2 placebo</td></tr><tr><td>Dose steps</td><td>Wider than for small molecules, guided by knockdown</td></tr><tr><td>Follow-up</td><td>Weeks to months, until the biomarker returns toward baseline</td></tr><tr><td>Key PD</td><td>Circulating protein or other marker of target knockdown</td></tr><tr><td>Multiple dosing</td><td>Often monthly or quarterly, not daily</td></tr></tbody></table></div>
+    <p>Long follow-up is a practical point for sites. Participants return for visits long after dosing, so retention planning matters. See <a href="sad-vs-mad-studies.html">SAD vs MAD studies</a> for the general structure.</p>
+    <h2>Pharmacokinetics: what to measure</h2>
+    <p>Plasma PK is still needed. It shows absorption from the injection site, peak exposure and how fast the drug leaves the blood. Typical measures include Cmax, Tmax and AUC over the first one to two days. Urine may be collected to measure renal excretion of the intact drug and metabolites.</p>
+    <p>Bioanalysis of oligonucleotides often uses hybridization-based assays or LC-MS methods suited to these molecules. The method must separate the full-length drug from shortened metabolites. Plan the assay early, because method development can take longer than for a small molecule. See <a href="oligonucleotide-therapeutics-phase-1.html">oligonucleotide therapeutics</a> for related points.</p>
+    <h2>Pharmacodynamics: designing for a slow, long effect</h2>
+    <p>The biomarker schedule should follow the expected time course of knockdown, not the plasma PK. A common pattern is frequent sampling in the first weeks, then less frequent visits until the marker recovers. Recovery data help choose the dosing interval for later studies.</p>
+    <h3>Worked example (illustrative)</h3>
+    <p>Suppose a single dose lowers a liver-made plasma protein by 70% at day 28, with the effect fading to 40% by day 90 and close to baseline by day 180. This suggests quarterly dosing may keep the protein low, and the protocol for the multiple-dose part would follow participants for at least six months after the last dose. The numbers are illustrative only.</p>
+    <h2>Safety monitoring</h2>
+    <p>Common safety topics for GalNAc-siRNAs in early studies include:</p>
+    <ul class="check-list"><li><strong>Injection site reactions</strong>, usually mild and short-lived. See <a href="injection-site-reactions-phase-1.html">injection site reactions</a>.</li><li><strong>Liver tests</strong>, because the liver is the target organ for uptake. See <a href="alt-elevations-healthy-volunteers.html">ALT elevations in healthy volunteers</a>.</li><li><strong>Platelets and kidney function</strong>, which some oligonucleotide classes have affected.</li><li><strong>Effects of target lowering</strong>, defined by the biology of the gene.</li><li><strong>Immunogenicity</strong>, assessed in some programs. See <a href="immunogenicity-anti-drug-antibodies.html">anti-drug antibodies</a>.</li></ul>
+    <p>Because the effect lasts for months, there is no quick way to stop it. Stopping rules and dose escalation decisions should allow for this, and the safety review committee should see biomarker data, not just adverse events.</p>
+    <h2>Dose selection for the first cohort</h2>
+    <p>Starting dose selection usually combines toxicology data, the expected human knockdown at each dose and the safety of lowering the target. Because the effect is long, the gap between cohorts may be set by the time to reach peak knockdown, not by plasma PK. See <a href="first-in-human-starting-dose.html">first-in-human starting dose</a>.</p>
+    <h2>Drug interaction and special populations</h2>
+    <p>siRNAs are generally not metabolized by CYP enzymes, so classic CYP interaction risk is low. Regulators may still ask for in vitro assessment. Because uptake and activity depend on the liver, hepatic impairment can matter, and renal function may affect clearance of the circulating drug. See <a href="hepatic-impairment-studies.html">hepatic impairment studies</a> and <a href="renal-impairment-studies.html">renal impairment studies</a>.</p>
+    <h2>Practical points for the clinical site</h2>
+    <ul class="check-list"><li>Sample processing for oligonucleotide assays may need specific tubes or handling. Confirm with the lab before the study.</li><li>Long follow-up means good contact details, reminders and flexible visit windows.</li><li>Injection technique and site rotation should be standardized and recorded.</li><li>Biomarker samples may need fasting or a set time of day if the marker varies.</li></ul>
+    <h2>How InsightBio can help</h2>
+    <p>Our Phase 1 unit in Panama City runs healthy volunteer SAD and MAD studies with subcutaneous dosing, scheduled biomarker sampling and long outpatient follow-up. Contact us with your synopsis to discuss feasibility and timelines.</p>
+    <p>These points are general. Confirm the design for your molecule with current FDA guidance, your toxicology data and your clinical pharmacology team.</p>
+  <h2>Planning the multiple-dose part</h2>
+    <p>Because one dose can act for weeks or months, the multiple-dose part of an siRNA program looks different from a daily-dosing MAD. Doses are often given once a month or once every three months, and participants may receive only two to four doses during the study. The key questions are whether knockdown deepens or stays stable with repeat dosing, whether safety findings build up over time, and how long the effect lasts after the last dose. Plan visit schedules around the dosing interval and the expected recovery of the biomarker.</p>
+    <h2>Questions to settle before the first cohort (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Question</th><th>Why it matters</th></tr></thead><tbody><tr><td>Is lowering the target safe in healthy people?</td><td>Decides healthy volunteers or patients</td></tr><tr><td>Which biomarker shows knockdown?</td><td>Drives PD sampling and dose decisions</td></tr><tr><td>How fast does the biomarker change?</td><td>Sets the gap between cohorts</td></tr><tr><td>How long until recovery?</td><td>Sets follow-up length</td></tr><tr><td>Which assay measures the drug?</td><td>Affects sample handling and timelines</td></tr></tbody></table></div>
+    <h2>Reversal and stopping</h2>
+    <p>Small molecules wash out in days, but siRNA activity can last for months. If an unwanted effect appears, there is usually no quick way to reverse it. Some programs explore reversal agents, but most rely on careful dose steps, sentinel dosing and slow escalation. The protocol should explain how participants will be followed and supported if an effect persists.</p>
+    <p>These points are general. Confirm your program's design with regulators and your safety team.</p>
+    <h2>Questions sponsors often ask about siRNA Phase 1</h2>
+    <p><strong>How many cohorts are typical?</strong> Many programs run four to six single-dose cohorts, sometimes with wider dose steps than small molecules because knockdown data guide escalation.</p>
+    <p><strong>Can healthy volunteer data support dose selection in patients?</strong> Often yes, when the biomarker of knockdown behaves the same way in healthy people and patients. The team should check whether disease could change uptake or the biomarker.</p>
+    <p><strong>How should the safety committee review data?</strong> Along with adverse events and labs, the committee should see the biomarker curve for each cohort, since the effect peaks weeks after dosing. Decisions to escalate may wait for enough knockdown data, not just for the end of the acute safety window.</p>
+    <p>These points are general. Confirm your plan with your clinical team.</p>
+    <h2>Indicative timeline for a first siRNA study (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Stage</th><th>Typical activities</th></tr></thead><tbody><tr><td>Months before dosing</td><td>Assay development, biomarker assay validation, protocol and IB</td></tr><tr><td>Start-up</td><td>Ethics and regulatory review, site training, kit set-up</td></tr><tr><td>SAD cohorts</td><td>Dosing and early safety, then weeks of biomarker follow-up per cohort</td></tr><tr><td>Overlap</td><td>Next cohort starts once enough knockdown data are reviewed</td></tr><tr><td>Final follow-up</td><td>Visits until biomarkers recover, often months after the last cohort</td></tr></tbody></table></div>
+    <p>Total duration is driven more by biomarker follow-up than by dosing. Plan budgets and staffing for the long tail of outpatient visits.</p>
+    <p>These points are general. Confirm timelines with your site.</p>
+  </div>
+</section>
+<section class="bg-light">
+  <div class="section-inner narrow">
+    <div class="section-header">
+      <span class="section-label">FAQ</span>
+      <h2>FAQ</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item"><summary>Why is plasma PK so short for GalNAc-siRNAs?</summary><p>The liver takes up the drug within hours, so plasma levels fall quickly while the drug stays active in liver cells.</p></details>
+      <details class="faq-item"><summary>How long should follow-up last?</summary><p>Usually until the knockdown biomarker returns toward baseline, which can take months.</p></details>
+      <details class="faq-item"><summary>Are healthy volunteers suitable?</summary><p>Often yes, if lowering the target is safe in healthy people; otherwise patients may be enrolled first.</p></details>
+      <details class="faq-item"><summary>Do siRNAs cause CYP interactions?</summary><p>Classic CYP interaction risk is generally low, but regulators may still ask for in vitro data.</p></details>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="oligonucleotide-therapeutics-phase-1.html"><strong>Oligonucleotides in Phase 1</strong><span>ASO and siRNA studies</span></a>
+      <a class="link-card" href="mrna-therapeutics-phase-1.html"><strong>mRNA therapeutics Phase 1</strong><span>Beyond vaccines</span></a>
+      <a class="link-card" href="injection-site-reactions-phase-1.html"><strong>Injection site reactions</strong><span>Assessment and grading</span></a>
+      <a class="link-card" href="immunogenicity-anti-drug-antibodies.html"><strong>Immunogenicity and ADA</strong><span>Anti-drug antibodies</span></a>
+      <a class="link-card" href="sad-vs-mad-studies.html"><strong>SAD vs MAD studies</strong><span>Designs, cohorts and dose escalation</span></a>
+      <a class="link-card" href="duffy-null-neutrophil-eligibility.html"><strong>Duffy-Null Neutrophil Counts and Eligibility</strong><span>How the Duffy-null phenotype is associated with lower neutrophil</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
