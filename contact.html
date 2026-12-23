@@ -143,14 +143,9 @@
             <label data-en="Message" data-es="Mensaje">Message</label>
             <textarea name="message" required placeholder="Briefly describe your project or inquiry..."></textarea>
           </div>
-          <div style="position:absolute;left:-9999px;" aria-hidden="true"><input type="text" name="_honey" tabindex="-1" autocomplete="off" /></div>
-          <button type="submit" id="formButton" class="btn btn-dark btn-full" data-en="Send Message" data-es="Enviar Mensaje">Send Message</button>
-          <div id="formError" role="alert" style="display:none;margin-top:1rem;padding:1rem;border:1px solid #c0392b;border-radius:var(--radius);color:#922b21;font-size:0.9rem;">
-            <span data-en="Your message was not sent. Please try again, or email us directly:" data-es="Su mensaje no se envió. Inténtelo de nuevo o escríbanos directamente:">Your message was not sent. Please try again, or email us directly:</span>
-            <a id="formErrorMail" href="mailto:info@insightbio.ai" style="font-weight:600;text-decoration:underline;">info@insightbio.ai</a>
-          </div>
+          <button type="submit" class="btn btn-dark btn-full" data-en="Send Message" data-es="Enviar Mensaje">Send Message</button>
         </form>
-        <div id="formSuccess" role="status" style="display:none;text-align:center;padding:2rem;">
+        <div id="formSuccess" style="display:none;text-align:center;padding:2rem;">
           <div style="font-size:2.5rem;margin-bottom:0.75rem;">✅</div>
           <h3 style="color:var(--dark);margin-bottom:0.5rem;" data-en="Message Sent!" data-es="¡Mensaje Enviado!">Message Sent!</h3>
           <p data-en="Thank you for reaching out. We will respond within 24 business hours." data-es="Gracias por contactarnos. Responderemos dentro de las 24 horas hábiles.">Thank you for reaching out. We will respond within 24 business hours.</p>
@@ -197,55 +192,14 @@
 </footer>
 
 <script>
-// Sends the form to info@insightbio.ai through FormSubmit (formsubmit.co).
-// "Message Sent" is shown only after the service confirms it accepted the message.
-const FORM_ENDPOINT = 'https://formsubmit.co/ajax/info@insightbio.ai';
-
-async function handleSubmit(e) {
+function handleSubmit(e) {
   e.preventDefault();
   const form = document.getElementById('contactForm');
-  const button = document.getElementById('formButton');
-  const errorBox = document.getElementById('formError');
   const data = new FormData(form);
-  const value = (key) => (data.get(key) || '').trim();
-  const name = `${value('firstname')} ${value('lastname')}`;
-  const subject = `INSIGHTBIO Inquiry — ${value('company') || name}`;
-  const body = `Name: ${name}\nCompany: ${value('company')}\nEmail: ${value('email')}\nService: ${value('service')}\n\n${value('message')}`;
-
-  errorBox.style.display = 'none';
-  button.disabled = true;
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 20000);
-  try {
-    const response = await fetch(FORM_ENDPOINT, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({
-        name: name,
-        company: value('company'),
-        email: value('email'),
-        service: value('service'),
-        message: value('message'),
-        _subject: subject,
-        _replyto: value('email'),
-        _template: 'table',
-        _honey: value('_honey')
-      }),
-      signal: controller.signal
-    });
-    const result = await response.json();
-    if (!response.ok || String(result.success) !== 'true') throw new Error(result.message || response.status);
-    form.style.display = 'none';
-    document.getElementById('formSuccess').style.display = 'block';
-  } catch (err) {
-    console.error('Contact form was not sent:', err);
-    document.getElementById('formErrorMail').href =
-      `mailto:info@insightbio.ai?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    errorBox.style.display = 'block';
-  } finally {
-    clearTimeout(timer);
-    button.disabled = false;
-  }
+  const body = `Name: ${data.get('firstname')} ${data.get('lastname')}\nCompany: ${data.get('company')}\nEmail: ${data.get('email')}\nService: ${data.get('service')}\n\n${data.get('message')}`;
+  window.location.href = `mailto:info@insightbio.ai?subject=INSIGHTBIO Inquiry — ${data.get('company') || data.get('firstname')}&body=${encodeURIComponent(body)}`;
+  form.style.display = 'none';
+  document.getElementById('formSuccess').style.display = 'block';
 }
 </script>
 <script src="js/lang.js"></script>
