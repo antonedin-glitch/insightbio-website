@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Missing Data in Clinical Trials: Prevent and Analyze | InsightBio</title>
+  <meta name="description" content="Missing data in clinical trials: why prevention matters most, missing data mechanisms, multiple imputation, tipping point analysis and how data management reduces gaps." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/missing-data-clinical-trials.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Missing Data in Clinical Trials: Prevent and Analyze | InsightBio" />
+  <meta property="og:description" content="Missing data in clinical trials: why prevention matters most, missing data mechanisms, multiple imputation, tipping point analysis and how data management reduces gaps." />
+  <meta property="og:url" content="https://insightbio.ai/missing-data-clinical-trials.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Missing Data in Clinical Trials: Prevent and Analyze | InsightBio" />
+  <meta name="twitter:description" content="Missing data in clinical trials: why prevention matters most, missing data mechanisms, multiple imputation, tipping point analysis and how data management reduces gaps." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Missing Data in Clinical Trials", "item": "https://insightbio.ai/missing-data-clinical-trials.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Missing Data in Clinical Trials", "description": "Missing data in clinical trials: why prevention matters most, missing data mechanisms, multiple imputation, tipping point analysis and how data management reduces gaps.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/missing-data-clinical-trials.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best way to handle missing data?", "acceptedAnswer": {"@type": "Answer", "text": "Prevent it through design and conduct."}}, {"@type": "Question", "name": "What is multiple imputation?", "acceptedAnswer": {"@type": "Answer", "text": "Filling missing values several times under a model and combining results."}}, {"@type": "Question", "name": "Can we know why data are missing?", "acceptedAnswer": {"@type": "Answer", "text": "Not fully; sensitivity analyses test assumptions."}}, {"@type": "Question", "name": "How does data management help?", "acceptedAnswer": {"@type": "Answer", "text": "By detecting gaps early and following up with sites."}}], "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Missing Data in Clinical Trials</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Missing Data in Clinical Trials</h1>
+  <p>Preventing gaps, and analyzing them when they happen.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Missing data weaken a trial's results and can bias them. The best approach is prevention: design and conduct the study to keep missing data low. When gaps happen anyway, pre-specified analyses and sensitivity analyses show how robust the results are. A report from the US National Research Council on missing data in trials has strongly influenced regulators' expectations.</p>
+    <h2>Why data go missing</h2>
+    <ul class="check-list"><li>Participants withdraw or are lost to follow-up.</li><li>Visits are missed.</li><li>Samples are lost or not analyzable.</li><li>Data are not recorded.</li></ul>
+    <h2>Mechanisms</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Mechanism</th><th>Meaning (illustrative)</th></tr></thead><tbody><tr><td>Missing completely at random</td><td>Missingness unrelated to any data</td></tr><tr><td>Missing at random</td><td>Related to observed data only</td></tr><tr><td>Missing not at random</td><td>Related to the unobserved values themselves</td></tr></tbody></table></div>
+    <p>The mechanism cannot be proven from the data, so sensitivity analyses test different assumptions.</p>
+    <h2>Prevention</h2>
+    <ul class="check-list"><li>Reduce visit burden.</li><li>Collect key outcomes even after treatment stops, where the estimand needs it.</li><li>Train sites on the importance of complete data.</li><li>Track missing data by site in real time.</li></ul>
+    <h2>Analysis methods</h2>
+    <ul class="check-list"><li><strong>Multiple imputation.</strong> Fill gaps several times under a model and combine results.</li><li><strong>Mixed models for repeated measures.</strong> Use all available data under missing-at-random assumptions.</li><li><strong>Reference-based imputation.</strong> Assume participants who stopped behave like the control group.</li><li><strong>Tipping point analysis.</strong> Find how extreme assumptions must be to change conclusions.</li></ul>
+    <h2>Data management's role</h2>
+    <p>Data management finds missing data early through edit checks, missing page reports and site metrics. Fast follow-up with sites often recovers data. See <a href="query-management-clinical-data.html">query management</a>.</p>
+    <h2>PK studies</h2>
+    <p>In PK studies, missing samples affect parameter estimates. See <a href="missing-data-pk-analysis.html">missing data in PK analysis</a>.</p>
+    <h2>Common pitfalls</h2>
+    <ul class="check-list"><li>Last observation carried forward as the main method without justification.</li><li>No sensitivity analyses.</li><li>Stopping follow-up when treatment stops.</li></ul>
+    <h2>How InsightBio can help</h2>
+    <p>InsightBio is a CRO focused on clinical data management and biostatistics for sponsors running studies in the US and across Latin America, in any phase. We can work as your full data and statistics team or alongside your existing CRO. For first-in-human, Phase 1 and bioequivalence studies, we also run our own inpatient unit in Panama City. See <a href="clinical-data-management.html">data management and biostatistics</a>.</p>
+    <p>These points are general. Confirm methods with regulators and your statisticians.</p>
+  <h2>Worked example (illustrative)</h2>
+    <p>In a 12-month study, 15 percent of participants leave before the final visit. The main analysis uses a mixed model assuming data are missing at random. A tipping point analysis then adds a growing penalty to imputed values in the treatment group. The result stays significant until the penalty reaches an implausible size, which supports the conclusion.</p>
+    <h2>Site metrics to watch</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Metric</th><th>Action if high</th></tr></thead><tbody><tr><td>Missed visits</td><td>Contact site, review scheduling</td></tr><tr><td>Withdrawals</td><td>Review reasons, retention support</td></tr><tr><td>Missing key fields</td><td>Retraining, targeted queries</td></tr><tr><td>Lost samples</td><td>Review processing and shipping</td></tr></tbody></table></div>
+  </div>
+</section>
+<section class="bg-light">
+  <div class="section-inner narrow">
+    <div class="section-header">
+      <span class="section-label">FAQ</span>
+      <h2>FAQ</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item"><summary>What is the best way to handle missing data?</summary><p>Prevent it through design and conduct.</p></details>
+      <details class="faq-item"><summary>What is multiple imputation?</summary><p>Filling missing values several times under a model and combining results.</p></details>
+      <details class="faq-item"><summary>Can we know why data are missing?</summary><p>Not fully; sensitivity analyses test assumptions.</p></details>
+      <details class="faq-item"><summary>How does data management help?</summary><p>By detecting gaps early and following up with sites.</p></details>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="estimands-ich-e9-r1.html"><strong>Estimands and ICH E9(R1)</strong><span>Defining what a trial estimates</span></a>
+      <a class="link-card" href="statistical-analysis-plan-phase-1.html"><strong>Statistical analysis plan</strong><span>SAP for Phase 1</span></a>
+      <a class="link-card" href="query-management-clinical-data.html"><strong>Query management</strong><span>Cleaning data</span></a>
+      <a class="link-card" href="outsourcing-biostatistics.html"><strong>Outsourcing biostatistics</strong><span>How to choose a biostatistics partner</span></a>
+      <a class="link-card" href="data-management-plan-phase-1.html"><strong>Data management plan</strong><span>The DMP for Phase 1</span></a>
+      <a class="link-card" href="clinical-data-due-diligence.html"><strong>Clinical Data Due Diligence</strong><span>What partners, licensees and acquirers check in Phase 1 data</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
