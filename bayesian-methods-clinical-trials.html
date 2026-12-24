@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bayesian Methods in Clinical Trials: Sponsor Guide | InsightBio</title>
+  <meta name="description" content="Bayesian methods in clinical trials for sponsors: priors, posterior probabilities, borrowing external data, adaptive designs, simulations and FDA&#x27;s views on Bayesian approaches." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/bayesian-methods-clinical-trials.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Bayesian Methods in Clinical Trials: Sponsor Guide | InsightBio" />
+  <meta property="og:description" content="Bayesian methods in clinical trials for sponsors: priors, posterior probabilities, borrowing external data, adaptive designs, simulations and FDA&#x27;s views on Bayesian approaches." />
+  <meta property="og:url" content="https://insightbio.ai/bayesian-methods-clinical-trials.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bayesian Methods in Clinical Trials: Sponsor Guide | InsightBio" />
+  <meta name="twitter:description" content="Bayesian methods in clinical trials for sponsors: priors, posterior probabilities, borrowing external data, adaptive designs, simulations and FDA&#x27;s views on Bayesian approaches." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Bayesian Methods in Clinical Trials", "item": "https://insightbio.ai/bayesian-methods-clinical-trials.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Bayesian Methods in Clinical Trials", "description": "Bayesian methods in clinical trials for sponsors: priors, posterior probabilities, borrowing external data, adaptive designs, simulations and FDA's views on Bayesian approaches.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/bayesian-methods-clinical-trials.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a prior?", "acceptedAnswer": {"@type": "Answer", "text": "What is believed about the effect before the trial."}}, {"@type": "Question", "name": "Does FDA accept Bayesian designs?", "acceptedAnswer": {"@type": "Answer", "text": "FDA has accepted Bayesian approaches in many settings and encourages early discussion."}}, {"@type": "Question", "name": "Why use simulations?", "acceptedAnswer": {"@type": "Answer", "text": "To show type I error, power and bias of the design."}}, {"@type": "Question", "name": "Where are Bayesian methods common?", "acceptedAnswer": {"@type": "Answer", "text": "Dose finding, adaptive designs, rare diseases and pediatrics."}}], "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Bayesian Methods in Clinical Trials</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Bayesian Methods in Clinical Trials</h1>
+  <p>Priors, borrowing, adaptive designs and FDA expectations.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Bayesian statistics combine prior information with new trial data to estimate the probability that a treatment works. Bayesian methods are widely used in dose finding and adaptive designs, and increasingly in later-phase trials, especially for rare diseases and pediatrics. FDA has published guidance relevant to Bayesian approaches, including in medical devices and complex innovative designs, and has signaled continued interest.</p>
+    <h2>Key ideas</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Term</th><th>Meaning (illustrative)</th></tr></thead><tbody><tr><td>Prior</td><td>What is believed before the trial</td></tr><tr><td>Likelihood</td><td>What the trial data show</td></tr><tr><td>Posterior</td><td>Updated belief after the data</td></tr><tr><td>Posterior probability</td><td>Chance the effect exceeds a threshold</td></tr><tr><td>Borrowing</td><td>Using external or historical data in the prior</td></tr></tbody></table></div>
+    <h2>Where Bayesian methods help</h2>
+    <ul class="check-list"><li><strong>Dose finding.</strong> Methods such as CRM and BOIN guide escalation. See <a href="bayesian-dose-escalation-crm-boin.html">Bayesian dose escalation</a>.</li><li><strong>Adaptive designs.</strong> Response-adaptive randomization or early stopping.</li><li><strong>Rare diseases.</strong> Borrowing from adult or historical data when patients are few.</li><li><strong>Pediatrics.</strong> Extrapolating from adult data.</li></ul>
+    <h2>Operating characteristics</h2>
+    <p>Regulators usually want to know how a Bayesian design behaves: its type I error, power and bias under different scenarios. Simulations show this. Plans should include simulation reports.</p>
+    <h2>Choosing priors</h2>
+    <p>Priors should be justified and pre-specified. Skeptical or weakly informative priors reduce the risk of overstating effects. When borrowing external data, methods can down-weight it if it conflicts with trial data.</p>
+    <h2>Early discussion with FDA</h2>
+    <p>Because Bayesian designs vary, discuss them with FDA early, for example at a Type C meeting or through FDA's complex innovative design program.</p>
+    <h2>Common pitfalls</h2>
+    <ul class="check-list"><li>Priors chosen after seeing data.</li><li>No simulations.</li><li>Overly strong borrowing.</li></ul>
+    <h2>How InsightBio can help</h2>
+    <p>InsightBio is a CRO focused on clinical data management and biostatistics for sponsors running studies in the US and across Latin America, in any phase. We can work as your full data and statistics team or alongside your existing CRO. For first-in-human, Phase 1 and bioequivalence studies, we also run our own inpatient unit in Panama City. See <a href="clinical-data-management.html">data management and biostatistics</a>.</p>
+    <p>These points are general. Confirm designs with FDA and your statisticians.</p>
+  <h2>Worked example (illustrative)</h2>
+    <p>A rare disease trial can enroll only 30 patients. The sponsor uses a prior based on an earlier adult study, down-weighted by 50 percent. Success is declared if the posterior probability that the treatment beats placebo exceeds 97.5 percent. Simulations show the design's false positive rate under different scenarios, including when adult and pediatric effects differ.</p>
+    <h2>Bayesian and frequentist together</h2>
+    <p>Some trials use Bayesian methods for interim decisions and frequentist methods for the final analysis, or report both. The SAP should state which analysis is primary.</p>
+    <h2>Software and validation</h2>
+    <p>Bayesian analyses often use specialized software. Programs should be validated and results reproducible, with seeds and settings documented.</p>
+  </div>
+</section>
+<section class="bg-light">
+  <div class="section-inner narrow">
+    <div class="section-header">
+      <span class="section-label">FAQ</span>
+      <h2>FAQ</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item"><summary>What is a prior?</summary><p>What is believed about the effect before the trial.</p></details>
+      <details class="faq-item"><summary>Does FDA accept Bayesian designs?</summary><p>FDA has accepted Bayesian approaches in many settings and encourages early discussion.</p></details>
+      <details class="faq-item"><summary>Why use simulations?</summary><p>To show type I error, power and bias of the design.</p></details>
+      <details class="faq-item"><summary>Where are Bayesian methods common?</summary><p>Dose finding, adaptive designs, rare diseases and pediatrics.</p></details>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="phase-1-statistics-basics.html"><strong>Phase 1 statistics basics</strong><span>Descriptive stats and CIs</span></a>
+      <a class="link-card" href="statistical-analysis-plan-phase-1.html"><strong>Statistical analysis plan</strong><span>SAP for Phase 1</span></a>
+      <a class="link-card" href="outsourcing-biostatistics.html"><strong>Outsourcing biostatistics</strong><span>How to choose a biostatistics partner</span></a>
+      <a class="link-card" href="multiplicity-clinical-trials.html"><strong>Multiplicity in clinical trials</strong><span>Controlling false positives</span></a>
+      <a class="link-card" href="rare-disease-phase-1-studies.html"><strong>Rare disease Phase 1</strong><span>Small populations</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
