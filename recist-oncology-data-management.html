@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RECIST Data Management in Oncology Trials | InsightBio</title>
+  <meta name="description" content="Managing RECIST tumor assessment data in oncology trials: target and non-target lesions, eCRF design, derived response, central review reconciliation and PFS dates." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/recist-oncology-data-management.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="RECIST Data Management in Oncology Trials | InsightBio" />
+  <meta property="og:description" content="Managing RECIST tumor assessment data in oncology trials: target and non-target lesions, eCRF design, derived response, central review reconciliation and PFS dates." />
+  <meta property="og:url" content="https://insightbio.ai/recist-oncology-data-management.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="RECIST Data Management in Oncology Trials | InsightBio" />
+  <meta name="twitter:description" content="Managing RECIST tumor assessment data in oncology trials: target and non-target lesions, eCRF design, derived response, central review reconciliation and PFS dates." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "RECIST Data Management in Oncology Trials", "item": "https://insightbio.ai/recist-oncology-data-management.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "RECIST Data Management in Oncology Trials", "description": "Managing RECIST tumor assessment data in oncology trials: target and non-target lesions, eCRF design, derived response, central review reconciliation and PFS dates.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/recist-oncology-data-management.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is RECIST?", "acceptedAnswer": {"@type": "Answer", "text": "Criteria for assessing tumor response in solid tumors."}}, {"@type": "Question", "name": "Why derive response programmatically?", "acceptedAnswer": {"@type": "Answer", "text": "To check the investigator's assessment against lesion data."}}, {"@type": "Question", "name": "What is central review?", "acceptedAnswer": {"@type": "Answer", "text": "Independent blinded assessment of scans."}}, {"@type": "Question", "name": "What is iRECIST?", "acceptedAnswer": {"@type": "Answer", "text": "An adaptation for immunotherapy response patterns."}}], "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>RECIST Data Management in Oncology Trials</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>RECIST Data Management in Oncology Trials</h1>
+  <p>Tumor assessments from scan to database.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Solid tumor trials often assess response with RECIST (Response Evaluation Criteria in Solid Tumors). RECIST data are complex: target and non-target lesions, measurements over time, new lesions and derived response categories. Errors in these data directly affect efficacy endpoints such as response rate and progression-free survival.</p>
+    <h2>Key data elements</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Element</th><th>Description (illustrative)</th></tr></thead><tbody><tr><td>Target lesions</td><td>Measured lesions, sum of diameters</td></tr><tr><td>Non-target lesions</td><td>Assessed qualitatively</td></tr><tr><td>New lesions</td><td>Indicate progression</td></tr><tr><td>Overall response</td><td>CR, PR, SD, PD, not evaluable</td></tr><tr><td>Assessment dates</td><td>Drive PFS and response timing</td></tr></tbody></table></div>
+    <h2>eCRF design</h2>
+    <p>Lesion-level forms track each lesion across visits. Edit checks verify sums, consistent lesion identifiers and logical response derivation.</p>
+    <h2>Derived response</h2>
+    <p>Overall response can be derived programmatically from lesion data and compared with the investigator's assessment. Mismatches become queries.</p>
+    <h2>Central review</h2>
+    <p>Many trials use blinded independent central review. Data management reconciles central and site assessments, and statistical plans specify which is primary. See <a href="external-data-reconciliation.html">external data reconciliation</a>.</p>
+    <h2>PFS dates</h2>
+    <p>Progression dates and censoring rules must follow the SAP. See <a href="survival-analysis-clinical-trials.html">survival analysis</a>.</p>
+    <h2>Immunotherapy</h2>
+    <p>iRECIST adapts criteria for immunotherapies with pseudo-progression. Protocols must state which criteria apply.</p>
+    <h2>Common pitfalls</h2>
+    <ul class="check-list"><li>Lesion identifiers changing between visits.</li><li>Missing assessment dates.</li><li>Unreconciled central and site results.</li></ul>
+    <h2>How InsightBio can help</h2>
+    <p>We provide <a href="clinical-data-management.html">data management and biostatistics</a> for studies in the US and Latin America, and run Phase I studies in our own unit in Panama City.</p>
+    <p>These points are general. Follow protocol-specified criteria.</p>
+  <h2>Edit check examples (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Check</th><th>Logic</th></tr></thead><tbody><tr><td>Sum mismatch</td><td>Recorded sum differs from lesion total</td></tr><tr><td>Missing lesion</td><td>Target lesion not assessed at visit</td></tr><tr><td>Response conflict</td><td>PR recorded with new lesion</td></tr></tbody></table></div>
+    <h2>Imaging logistics</h2>
+    <p>Scans must be collected on schedule, de-identified and sent to the central reader. Tracking scan receipt and quality against the visit schedule prevents gaps in efficacy data.</p>
+  </div>
+</section>
+<section class="bg-light">
+  <div class="section-inner narrow">
+    <div class="section-header">
+      <span class="section-label">FAQ</span>
+      <h2>FAQ</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item"><summary>What is RECIST?</summary><p>Criteria for assessing tumor response in solid tumors.</p></details>
+      <details class="faq-item"><summary>Why derive response programmatically?</summary><p>To check the investigator&#x27;s assessment against lesion data.</p></details>
+      <details class="faq-item"><summary>What is central review?</summary><p>Independent blinded assessment of scans.</p></details>
+      <details class="faq-item"><summary>What is iRECIST?</summary><p>An adaptation for immunotherapy response patterns.</p></details>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="survival-analysis-clinical-trials.html"><strong>Survival analysis in trials</strong><span>Kaplan-Meier, hazard ratios, censoring</span></a>
+      <a class="link-card" href="phase-1-oncology-trials.html"><strong>Phase 1 oncology trials</strong><span>Early-phase cancer studies</span></a>
+      <a class="link-card" href="oncology-trials-latin-america.html"><strong>Oncology trials in Latin America</strong><span>Sites, populations and planning</span></a>
+      <a class="link-card" href="edit-checks-uat-edc.html"><strong>Edit checks and UAT in EDC</strong><span>Building a database that catches errors</span></a>
+      <a class="link-card" href="clinical-data-management-latin-america.html"><strong>Data management for Latin American trials</strong><span>Multi-country data, languages and labs</span></a>
+      <a class="link-card" href="botanical-drugs-phase-1.html"><strong>Botanical Drugs in Phase 1</strong><span>How botanical drugs enter Phase 1 under FDA guidance</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
