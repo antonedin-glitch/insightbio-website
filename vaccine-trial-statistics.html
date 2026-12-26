@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Statistics for Vaccine Clinical Trials | InsightBio</title>
+  <meta name="description" content="Statistics for vaccine trials: efficacy estimation, case-driven designs, immunogenicity non-inferiority, geometric mean titers, seroconversion and reactogenicity." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/vaccine-trial-statistics.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Statistics for Vaccine Clinical Trials | InsightBio" />
+  <meta property="og:description" content="Statistics for vaccine trials: efficacy estimation, case-driven designs, immunogenicity non-inferiority, geometric mean titers, seroconversion and reactogenicity." />
+  <meta property="og:url" content="https://insightbio.ai/vaccine-trial-statistics.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Statistics for Vaccine Clinical Trials | InsightBio" />
+  <meta name="twitter:description" content="Statistics for vaccine trials: efficacy estimation, case-driven designs, immunogenicity non-inferiority, geometric mean titers, seroconversion and reactogenicity." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Statistics for Vaccine Clinical Trials", "item": "https://insightbio.ai/vaccine-trial-statistics.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Statistics for Vaccine Clinical Trials", "description": "Statistics for vaccine trials: efficacy estimation, case-driven designs, immunogenicity non-inferiority, geometric mean titers, seroconversion and reactogenicity.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/vaccine-trial-statistics.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Statistics for Vaccine Clinical Trials</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Statistics for Vaccine Clinical Trials</h1>
+  <p>Efficacy, immunogenicity and safety analyses.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Vaccine trials differ from therapeutic trials in several statistical ways. Participants are usually healthy, efficacy depends on how many people in the trial get the disease, immunogenicity endpoints use antibody titers, and safety databases are large. Planning these analyses well affects sample size, timelines and regulatory success.</p>
+    <h2>Vaccine efficacy</h2>
+    <p>Vaccine efficacy is usually defined as the relative reduction in disease incidence in vaccinated versus control participants: one minus the relative risk or hazard ratio. Efficacy trials are often case-driven: the analysis happens when a set number of confirmed cases accrue. Success criteria typically require the lower bound of the confidence interval for efficacy to exceed a pre-set threshold.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Parameter</th><th>Planning input (illustrative)</th></tr></thead><tbody><tr><td>Expected attack rate in controls</td><td>Drives sample size and duration</td></tr><tr><td>Target vaccine efficacy</td><td>Assumed true effect</td></tr><tr><td>Lower bound criterion</td><td>Minimum acceptable efficacy</td></tr><tr><td>Case definition</td><td>Confirmed by lab test, symptom criteria</td></tr><tr><td>Follow-up</td><td>Season length, waning</td></tr></tbody></table></div>
+    <h2>Immunogenicity</h2>
+    <p>Immunogenicity endpoints include geometric mean titers (GMTs), geometric mean fold rises, and seroconversion or seroresponse rates. Analyses usually log-transform titers. Non-inferiority of immune response is common in trials comparing lots, schedules, co-administration with other vaccines, or new formulations.</p>
+    <h2>Lot-to-lot consistency</h2>
+    <p>Lot consistency studies show that manufacturing lots produce equivalent immune responses, usually with equivalence margins on GMT ratios. These need careful sample size planning because all pairwise comparisons must pass.</p>
+    <h2>Reactogenicity and safety</h2>
+    <p>Solicited local and systemic reactions are collected for a set number of days after each dose, often through diaries. Analyses summarize frequency and severity by dose. Unsolicited events and serious adverse events are followed longer. Large safety databases help detect rare events.</p>
+    <h2>Correlates of protection</h2>
+    <p>When a correlate of protection is established, immunogenicity can support approval without a new efficacy trial. Statistical methods for correlates analysis are specialized and need early planning.</p>
+    <h2>Vaccine trials in Latin America</h2>
+    <p>Endemic diseases and large public health systems make Latin America a common region for vaccine efficacy trials. Attack rates can vary by country and season, which affects case accrual. See <a href="vaccine-trials-latin-america.html">vaccine trials in Latin America</a>.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics CRO</a> team plans efficacy and immunogenicity analyses, and our <a href="clinical-data-management.html">data management</a> team handles diary and reactogenicity data.</p>
+    <p>These points are general. Confirm vaccine trial designs with regulators and your study team.</p>
+  <h2>Example immunogenicity non-inferiority criteria (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Endpoint</th><th>Criterion</th></tr></thead><tbody><tr><td>GMT ratio (new/reference)</td><td>Lower bound of 95% CI above 0.67</td></tr><tr><td>Seroresponse rate difference</td><td>Lower bound of 95% CI above -10 percentage points</td></tr></tbody></table></div>
+    <p>Specific thresholds depend on the vaccine and regulatory context; confirm them with regulators.</p>
+    <h2>Handling titers below detection</h2>
+    <p>Titers below the assay's lower limit are usually imputed at half the limit for GMT calculations. The SAP should state the rule. Seroconversion definitions depend on baseline status and should be pre-specified.</p>
+    <h2>Interim analyses in efficacy trials</h2>
+    <p>Case-driven efficacy trials often include interim analyses at set numbers of cases, with alpha spending and DMC oversight. Early success can shorten development substantially, but estimates from early stops are uncertain. See <a href="group-sequential-designs.html">group sequential designs</a>.</p>
+    <h2>Multiplicity</h2>
+    <p>Vaccine trials often have several immunogenicity endpoints across serotypes or strains. Success criteria may require all endpoints to pass, which controls error but needs larger samples. Plan these criteria carefully.</p>
+    <h2>Diary data quality</h2>
+    <p>Reactogenicity diaries, often electronic, need compliance monitoring and clear handling of missing days. Data management should track diary completion and follow up quickly.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="vaccine-trials-latin-america.html"><strong>Vaccine trials in Latin America</strong><span>Disease burden, sites and regulators</span></a>
+      <a class="link-card" href="vaccine-phase-1-trials.html"><strong>Vaccine Phase 1</strong><span>Reactogenicity and safety</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="non-inferiority-trials.html"><strong>Non-inferiority trials</strong><span>Margins, assay sensitivity and analysis</span></a>
+      <a class="link-card" href="survival-analysis-clinical-trials.html"><strong>Survival analysis in trials</strong><span>Kaplan-Meier, hazard ratios, censoring</span></a>
+      <a class="link-card" href="rare-disease-trial-statistics.html"><strong>Statistics for Rare Disease Clinical Trials</strong><span>Statistical approaches for rare disease trials</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
