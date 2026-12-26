@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Group Sequential Designs and Interim Analyses | InsightBio</title>
+  <meta name="description" content="Group sequential designs explained: planned interim looks, alpha spending functions such as O&#x27;Brien-Fleming and Pocock, futility rules, DMC roles and FDA expectations." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/group-sequential-designs.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Group Sequential Designs and Interim Analyses | InsightBio" />
+  <meta property="og:description" content="Group sequential designs explained: planned interim looks, alpha spending functions such as O&#x27;Brien-Fleming and Pocock, futility rules, DMC roles and FDA expectations." />
+  <meta property="og:url" content="https://insightbio.ai/group-sequential-designs.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Group Sequential Designs and Interim Analyses | InsightBio" />
+  <meta name="twitter:description" content="Group sequential designs explained: planned interim looks, alpha spending functions such as O&#x27;Brien-Fleming and Pocock, futility rules, DMC roles and FDA expectations." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Group Sequential Designs and Interim Analyses", "item": "https://insightbio.ai/group-sequential-designs.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Group Sequential Designs and Interim Analyses", "description": "Group sequential designs explained: planned interim looks, alpha spending functions such as O'Brien-Fleming and Pocock, futility rules, DMC roles and FDA expectations.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/group-sequential-designs.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Group Sequential Designs and Interim Analyses</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Group Sequential Designs and Interim Analyses</h1>
+  <p>Stopping early for efficacy or futility without inflating type I error.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">A group sequential design lets a trial look at accumulating data at planned points and stop early if the result is already clear, or if continuing is futile. Because each look is another chance to find a false positive, the design spends the overall type I error across looks using pre-specified boundaries.</p>
+    <h2>How boundaries work</h2>
+    <p>At each interim analysis, the test statistic is compared with an efficacy boundary and, optionally, a futility boundary. Crossing the efficacy boundary supports stopping for benefit; crossing the futility boundary supports stopping for lack of effect. The boundaries are set so that the overall chance of a false positive stays at the planned level, usually a one-sided 2.5 percent.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Approach</th><th>Character (illustrative)</th></tr></thead><tbody><tr><td>O'Brien-Fleming type</td><td>Very strict early boundaries, close to the nominal level at the final analysis</td></tr><tr><td>Pocock type</td><td>Equal boundaries at each look; easier early stopping, stricter final test</td></tr><tr><td>Lan-DeMets spending functions</td><td>Spend alpha as information accrues; looks need not be exactly at planned times</td></tr><tr><td>Haybittle-Peto</td><td>Very strict fixed boundary at interims, nearly full alpha at the end</td></tr></tbody></table></div>
+    <p>O'Brien-Fleming-type spending is common in confirmatory trials because it preserves most of the alpha for the final analysis and only stops early for overwhelming results.</p>
+    <h2>Information fraction</h2>
+    <p>Interim timing is described by the information fraction: the share of the total planned information available at the look. For time-to-event endpoints, information depends on events, not patients. Spending functions let looks happen at the actual information fraction, which helps when event rates differ from assumptions.</p>
+    <h2>Futility rules</h2>
+    <p>Futility boundaries can be binding or non-binding. Non-binding futility is common because a DMC may continue a trial for other reasons, such as safety data or secondary endpoints, without inflating type I error. Futility analysis often uses conditional power: the chance of success at the end given the current data and an assumed effect.</p>
+    <h2>Sample size cost</h2>
+    <p>Planning interim looks with efficacy stopping increases the maximum sample size slightly compared with a fixed design, but the expected sample size is often smaller if the drug works. The trade-off depends on the number and timing of looks and the boundary type. See <a href="sample-size-calculation-clinical-trials.html">sample size calculation</a>.</p>
+    <h2>Who sees interim results</h2>
+    <p>Unblinded interim results should be seen only by an independent data monitoring committee and an independent statistician, not by the sponsor's study team. The DMC charter defines the process. See <a href="dmc-charter.html">DMC charter</a> and <a href="independent-statistician-data-monitoring-committee.html">independent statistician</a>.</p>
+    <h2>Estimation after early stopping</h2>
+    <p>Trials stopped early for efficacy tend to overestimate the treatment effect. Adjusted estimates and confidence intervals exist and should be planned in the SAP, along with how secondary endpoints will be tested after stopping.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics CRO</a> team designs group sequential plans, writes the interim sections of the SAP and can act as independent statistician for a DMC when there is no conflict.</p>
+    <p>These points are general. Confirm interim analysis plans with regulators and your study team before you finalize a protocol or SAP.</p>
+  <h2>Worked example (illustrative)</h2>
+    <p>Suppose a trial plans two interim analyses at 33 and 67 percent of the planned information, plus a final analysis, with overall one-sided alpha of 2.5 percent and O'Brien-Fleming-type spending. Early boundaries are very strict, so the first look stops only for an extreme result. Most of the alpha remains for the final analysis, so the final boundary is close to the boundary of a fixed design. The exact values come from software and depend on timing; they should be computed and documented in the SAP rather than taken from tables.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Look</th><th>Information fraction</th><th>Boundary character</th></tr></thead><tbody><tr><td>Interim 1</td><td>33%</td><td>Very strict; stops only for overwhelming benefit</td></tr><tr><td>Interim 2</td><td>67%</td><td>Strict but reachable for a strong effect</td></tr><tr><td>Final</td><td>100%</td><td>Close to the fixed-design critical value</td></tr></tbody></table></div>
+    <h2>Group sequential designs for time-to-event endpoints</h2>
+    <p>For survival endpoints, interim looks are triggered by numbers of events. Event rates often differ from assumptions, so calendar timing of looks is uncertain. Spending functions handle this well. The SAP should also define what happens if the final event count is reached later or earlier than planned and how the data cutoff is set. See <a href="survival-analysis-clinical-trials.html">survival analysis</a>.</p>
+    <h2>Combining with other adaptations</h2>
+    <p>Group sequential designs can be combined with sample size re-estimation, dropping arms or population enrichment, but each added adaptation needs methods that control type I error and more planning. FDA's guidance on adaptive designs describes expectations for pre-specification, simulation and documentation. See <a href="blinded-sample-size-re-estimation.html">blinded sample size re-estimation</a>.</p>
+    <h2>Operational requirements</h2>
+    <ul class="check-list"><li>Clean data at each interim, not just at the end; plan data cuts and cleaning sprints.</li><li>An independent statistician and DMC with a signed charter.</li><li>Firewalls so that the sponsor's study team stays blinded.</li><li>Documented interim results and DMC recommendations, archived for regulators.</li></ul>
+    <h2>Secondary endpoints after stopping</h2>
+    <p>If the primary endpoint crosses the efficacy boundary early, testing secondary endpoints needs a plan that keeps multiplicity control. Hierarchical testing at the same look, or separate spending for secondaries, are common approaches. See <a href="multiplicity-clinical-trials.html">multiplicity</a>.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="independent-statistician-data-monitoring-committee.html"><strong>Independent statistician for a DMC</strong><span>Unblinded reporting done right</span></a>
+      <a class="link-card" href="sample-size-calculation-clinical-trials.html"><strong>Sample size calculation</strong><span>Power, effect size and assumptions</span></a>
+      <a class="link-card" href="multiplicity-clinical-trials.html"><strong>Multiplicity in clinical trials</strong><span>Controlling false positives</span></a>
+      <a class="link-card" href="interim-analysis-phase-1.html"><strong>Interim analyses in Phase 1</strong><span>Reviewing data mid-study</span></a>
+      <a class="link-card" href="inpatient-vs-outpatient-phase-1.html"><strong>Inpatient vs Outpatient Phase 1 Designs</strong><span>Inpatient vs outpatient Phase 1 designs</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
