@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Statistics for Rare Disease Clinical Trials | InsightBio</title>
+  <meta name="description" content="Statistical approaches for rare disease trials: small samples, crossover and n-of-1 designs, Bayesian borrowing, external controls, endpoints and FDA flexibility." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/rare-disease-trial-statistics.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Statistics for Rare Disease Clinical Trials | InsightBio" />
+  <meta property="og:description" content="Statistical approaches for rare disease trials: small samples, crossover and n-of-1 designs, Bayesian borrowing, external controls, endpoints and FDA flexibility." />
+  <meta property="og:url" content="https://insightbio.ai/rare-disease-trial-statistics.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Statistics for Rare Disease Clinical Trials | InsightBio" />
+  <meta name="twitter:description" content="Statistical approaches for rare disease trials: small samples, crossover and n-of-1 designs, Bayesian borrowing, external controls, endpoints and FDA flexibility." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Statistics for Rare Disease Clinical Trials", "item": "https://insightbio.ai/rare-disease-trial-statistics.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Statistics for Rare Disease Clinical Trials", "description": "Statistical approaches for rare disease trials: small samples, crossover and n-of-1 designs, Bayesian borrowing, external controls, endpoints and FDA flexibility.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/rare-disease-trial-statistics.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Statistics for Rare Disease Clinical Trials</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Statistics for Rare Disease Clinical Trials</h1>
+  <p>Getting credible evidence from small populations.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Rare disease trials often have few eligible patients, heterogeneous disease courses and limited natural history data. Standard designs that need hundreds of participants may be impossible. Statistical methods can make the most of small samples, and FDA has described flexibility for rare diseases while still requiring substantial evidence of effectiveness.</p>
+    <h2>Design options</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Design</th><th>Fit (illustrative)</th></tr></thead><tbody><tr><td>Randomized placebo-controlled</td><td>Still preferred when feasible, even if small</td></tr><tr><td>Crossover</td><td>Stable, chronic conditions with reversible effects</td></tr><tr><td>Randomized withdrawal</td><td>Participants who respond are randomized to continue or stop</td></tr><tr><td>N-of-1 series</td><td>Repeated crossovers within individuals, pooled</td></tr><tr><td>Delayed start</td><td>All eventually get treatment; early versus late start compared</td></tr><tr><td>External or natural history control</td><td>When randomization is not feasible or ethical</td></tr></tbody></table></div>
+    <h2>Endpoints</h2>
+    <p>Endpoints must be meaningful to patients and sensitive enough to detect change in a small sample. Continuous endpoints usually give more power than responder endpoints. Composite or multi-domain endpoints can capture heterogeneous disease. Endpoint validation may need natural history data. See <a href="responder-analysis-clinical-trials.html">responder analysis</a>.</p>
+    <h2>Bayesian approaches</h2>
+    <p>Bayesian methods can formally combine prior information, such as adult data in pediatric trials or data from related populations, with new trial data. The prior must be justified and its influence shown through sensitivity analyses. See <a href="bayesian-methods-clinical-trials.html">Bayesian methods</a>.</p>
+    <h2>External controls</h2>
+    <p>When randomization is not possible, external controls from natural history studies or registries may support the comparison. Key issues are comparability of populations, endpoint definitions and timing, and bias. Pre-specified methods, such as propensity score approaches, and early FDA discussion are important. See <a href="external-control-arms.html">external controls</a>.</p>
+    <h2>Analysis choices</h2>
+    <ul class="check-list"><li>Use baseline covariates to reduce variability.</li><li>Consider repeated measures to use all data.</li><li>Plan for missing data carefully; every participant matters.</li><li>Pre-specify everything possible; small trials are vulnerable to analytic flexibility.</li><li>Report individual participant data plots alongside summaries.</li></ul>
+    <h2>Recruiting across countries</h2>
+    <p>Rare disease trials often need many countries to find enough patients, including sites in Latin America. Consistent data collection across countries is critical because each participant carries more weight. See <a href="rare-disease-trials-latin-america.html">rare disease trials in Latin America</a>.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics CRO</a> team helps design small-population studies, plan analyses and prepare statistical arguments for FDA meetings.</p>
+    <p>These points are general. Confirm design and analysis plans with FDA and your study team.</p>
+  <h2>Sample size example (illustrative)</h2>
+    <p>A crossover study in a stable rare condition measures a continuous endpoint. Because each participant serves as their own control, between-participant variability drops out and the required sample size can be a fraction of a parallel design. If within-participant variability is low, a crossover might need around 20 participants where a parallel design needs 80 or more. Actual numbers depend on the endpoint, carryover and washout, and should be calculated for the specific study.</p>
+    <h2>Natural history data</h2>
+    <p>Natural history studies describe how the disease progresses without treatment. They help choose endpoints, estimate variability, define eligibility and support external controls. Starting a natural history study early, even before the drug is ready, pays off later.</p>
+    <h2>Regulatory flexibility</h2>
+    <p>FDA has stated that it applies flexibility for rare diseases in the amount and type of evidence, while still requiring substantial evidence of effectiveness. In some cases one adequate and well-controlled trial with confirmatory evidence can be enough. Discuss the evidence strategy early, often at pre-IND and End-of-Phase 2 meetings.</p>
+    <h2>Multiplicity and endpoints</h2>
+    <p>With few participants and several endpoints, multiplicity control matters. Hierarchical testing lets the primary endpoint carry full alpha. Global tests or multi-domain responder indices can combine endpoints into one test.</p>
+    <h2>Data quality</h2>
+    <p>Every data point matters in a small trial. Missing primary assessments can change conclusions. Data management should prioritize complete primary endpoint data, quick query resolution and careful handling of protocol deviations.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="rare-disease-trials-latin-america.html"><strong>Rare disease trials in Latin America</strong><span>Finding patients and planning</span></a>
+      <a class="link-card" href="bayesian-methods-clinical-trials.html"><strong>Bayesian methods in clinical trials</strong><span>Priors, borrowing and FDA views</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="responder-analysis-clinical-trials.html"><strong>Responder analysis</strong><span>Turning scores into response rates</span></a>
+      <a class="link-card" href="sample-size-calculation-clinical-trials.html"><strong>Sample size calculation</strong><span>Power, effect size and assumptions</span></a>
+      <a class="link-card" href="sjogrens-disease-phase-1.html"><strong>Sjögren&#x27;s Disease Drugs in Phase 1</strong><span>How early trials of Sjögren&#x27;s disease drugs are designed</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
