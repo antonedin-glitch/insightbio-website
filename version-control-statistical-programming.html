@@ -93,6 +93,21 @@
     <p>Distributed version control systems are widely used. The choice matters less than consistent use and integration with validated environments.</p>
     <h2>Milestone tags</h2>
     <p>Tagging the exact code used for each delivery allows any output to be traced to its program version.</p>
+    <h2>A practical repository structure</h2>
+    <p>A consistent structure across studies makes it easier for programmers, reviewers and auditors to find what they need.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Folder</th><th>Contents</th></tr></thead><tbody><tr><td>specs</td><td>Dataset and TLF specifications, or links to their controlled versions</td></tr><tr><td>programs/sdtm</td><td>Programs creating SDTM datasets</td></tr><tr><td>programs/adam</td><td>Programs creating ADaM datasets</td></tr><tr><td>programs/tlf</td><td>Programs creating tables, listings and figures</td></tr><tr><td>validation</td><td>Independent validation programs and comparison reports</td></tr><tr><td>macros</td><td>Study-specific macros or functions, with links to standard libraries</td></tr><tr><td>run</td><td>Scripts that run programs in the right order</td></tr><tr><td>docs</td><td>Readme, environment notes and change logs</td></tr></tbody></table></div>
+    <h2>Linking code changes to quality records</h2>
+    <p>When a QC finding leads to a program change, the commit message or review record should reference the finding. This creates a clear trail from issue to fix to re-validation, which is useful in audits.</p>
+    <h2>Environment control</h2>
+    <p>Version control tracks code, but results also depend on software versions and packages. Recording the environment used for each milestone, and locking package versions where possible, allows outputs to be reproduced later.</p>
+    <h2>Working with blinded and unblinded code</h2>
+    <p>For studies with DMCs, unblinded programming may happen in a separate, access-controlled repository or branch. Clear separation prevents blinded team members from seeing unblinded code or outputs.</p>
+    <h2>Release process for deliverables</h2>
+    <p>Before a delivery, such as topline outputs, the team tags the code, runs all programs in a clean environment, checks logs and archives outputs with the tag reference. This makes each delivery traceable.</p>
+    <h2>Collaboration across teams and time zones</h2>
+    <p>Teams spread across the US and Latin America can work in the same repository with clear branching rules and review workflows. Overlapping working hours make it easier to resolve merge conflicts and review questions quickly.</p>
+    <h2>Example workflow (illustrative)</h2>
+    <p>A programmer creates a branch to update a derivation after a SAP amendment, updates the specification reference, re-runs validation and opens a review. After approval, the change is merged and the next milestone tag includes it.</p>
   </div>
 </section>
 

@@ -96,6 +96,21 @@
     <p>Replicate designs with four periods multiply these rules. See <a href="replicate-design-highly-variable-drugs.html">replicate BE designs</a>.</p>
     <h2>Listings</h2>
     <p>Listings sorted by participant and period make review of period-level data easier.</p>
+    <h2>Common crossover data errors and checks</h2>
+    <p>Crossover studies have recurring data problems because the same participant appears in several periods. Targeted checks catch most of them.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Error</th><th>Effect</th><th>Check</th></tr></thead><tbody><tr><td>Dose recorded in the wrong period</td><td>Wrong treatment attribution</td><td>Dosing date within period dates</td></tr><tr><td>Sequence in EDC differs from randomization</td><td>Wrong treatment assignment</td><td>Reconcile EDC and randomization list</td></tr><tr><td>Washout shorter than protocol minimum</td><td>Possible carryover</td><td>Compare actual dates with protocol rule</td></tr><tr><td>Pre-dose sample missing in a later period</td><td>Cannot assess carryover</td><td>Missing sample query</td></tr><tr><td>AE start time near a period boundary</td><td>Attribution unclear</td><td>Review AE times against dosing times</td></tr></tbody></table></div>
+    <h2>Deriving period and treatment</h2>
+    <p>Analysis datasets derive period and actual treatment from dosing records, not only from the planned sequence. If a participant received the wrong treatment in a period, the derivation should reflect what was actually given, with the planned treatment kept for reference.</p>
+    <h2>Period-level disposition</h2>
+    <p>Disposition in crossover studies is recorded per period as well as for the study. Analyses need to know which participants completed which periods, since some analyses require complete data for all periods.</p>
+    <h2>Carryover and pre-dose concentrations</h2>
+    <p>Pre-dose concentrations in later periods help assess whether washout was sufficient. Regulatory guidance for bioequivalence describes how such cases are handled; the SAP should reflect the applicable guidance.</p>
+    <h2>Safety data across periods</h2>
+    <p>Adverse events, labs and vital signs are summarized by treatment rather than by period. Clear attribution rules, especially for events starting during washout or soon after a dose, are defined in the SAP and applied consistently.</p>
+    <h2>Panama Phase I crossover studies</h2>
+    <p>Crossover designs are common in Phase I and bioequivalence studies run in inpatient units such as InsightBio's unit in Panama. Confinement schedules, dosing times and sampling times are recorded precisely, which supports clean period-level data.</p>
+    <h2>Example reconciliation (illustrative)</h2>
+    <p>A participant's EDC dosing record shows the reference product in period 1, but the randomization list assigns test first. Investigation finds a transcription error in EDC; the pharmacy record confirms test was given, and the EDC is corrected with an audit trail.</p>
   </div>
 </section>
 
