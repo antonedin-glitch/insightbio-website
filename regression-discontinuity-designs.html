@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Regression Discontinuity Designs | InsightBio</title>
+  <meta name="description" content="How regression discontinuity designs estimate causal effects when treatment depends on a threshold, such as a lab value or age cut-off, with assumptions and limitations." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/regression-discontinuity-designs.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Regression Discontinuity Designs | InsightBio" />
+  <meta property="og:description" content="How regression discontinuity designs estimate causal effects when treatment depends on a threshold, such as a lab value or age cut-off, with assumptions and limitations." />
+  <meta property="og:url" content="https://insightbio.ai/regression-discontinuity-designs.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Regression Discontinuity Designs | InsightBio" />
+  <meta name="twitter:description" content="How regression discontinuity designs estimate causal effects when treatment depends on a threshold, such as a lab value or age cut-off, with assumptions and limitations." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Regression Discontinuity Designs", "item": "https://insightbio.ai/regression-discontinuity-designs.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Regression Discontinuity Designs", "description": "How regression discontinuity designs estimate causal effects when treatment depends on a threshold, such as a lab value or age cut-off, with assumptions and limitations.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/regression-discontinuity-designs.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Regression Discontinuity Designs</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Regression Discontinuity Designs</h1>
+  <p>Causal effects at a threshold.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">When treatment is given to patients above a cut-off on a continuous measure, such as a biomarker or risk score, patients just above and just below the cut-off are similar except for treatment. Comparing outcomes on either side of the threshold estimates a causal effect for patients near the cut-off.</p>
+    <ol class="steps"><li><strong>Running variable:</strong> the continuous measure that determines treatment, such as eGFR or a risk score.</li><li><strong>Threshold:</strong> the cut-off value above or below which treatment is given.</li><li><strong>Sharp design:</strong> everyone above the threshold is treated, nobody below.</li><li><strong>Fuzzy design:</strong> the threshold changes the probability of treatment but not perfectly; analyzed like an instrumental variable. See <a href="instrumental-variable-analysis.html">instrumental variables</a>.</li><li><strong>Estimate:</strong> the jump in outcome at the threshold, from regressions fitted on each side.</li></ol>
+    <h2>Key assumptions</h2>
+    <p>Patients cannot precisely manipulate their value of the running variable to get or avoid treatment, and other factors change smoothly across the threshold. Checks include looking for a jump in the density of the running variable at the cut-off and confirming that baseline characteristics are smooth across it.</p>
+    <h2>Bandwidth and model choice</h2>
+    <p>Analyses use data within a window around the threshold. Narrow windows reduce bias but increase variance. Data-driven bandwidth selection and local linear regression are standard. Results should be shown for several bandwidths.</p>
+    <h2>Limitations</h2>
+    <p>The effect applies to patients near the threshold and may not generalize to those far from it. Statistical power is lower than in a randomized trial of the same size.</p>
+    <h2>Uses in health research</h2>
+    <p>Examples include treatment guidelines based on lab thresholds, age-based eligibility for screening and policy changes with eligibility cut-offs. In drug development, regression discontinuity is mainly a real-world evidence tool.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team applies quasi-experimental designs to real-world data. See <a href="interrupted-time-series-analysis.html">interrupted time series</a>.</p>
+    <p>These points are general. Confirm methods with your statistician.</p>
+  <h2>Example (illustrative)</h2>
+    <p>A health system starts a treatment for patients whose risk score is 10 or more. Comparing outcomes for patients scoring 9.5 to 9.9 with those scoring 10.0 to 10.4 estimates the effect of treatment for patients near the threshold, provided scores were not manipulated and nothing else changes at 10.</p>
+    <h2>Diagnostic checks</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Check</th><th>Purpose</th></tr></thead><tbody><tr><td>Density test (for example McCrary)</td><td>Detects bunching just above or below the threshold</td></tr><tr><td>Covariate balance at the threshold</td><td>Baseline variables should not jump</td></tr><tr><td>Placebo thresholds</td><td>No jump expected at other cut-offs</td></tr><tr><td>Bandwidth sensitivity</td><td>Estimates should be stable across reasonable windows</td></tr></tbody></table></div>
+    <h2>Graphical presentation</h2>
+    <p>A plot of binned outcome averages against the running variable, with fitted lines on each side, shows the discontinuity visually. Readers should be able to see the jump without relying only on the model.</p>
+    <h2>Fuzzy designs in practice</h2>
+    <p>Clinicians often use thresholds as guides rather than strict rules, so treatment probability jumps but not from 0% to 100%. The effect is then estimated by dividing the jump in outcome by the jump in treatment probability, giving an effect for patients whose treatment depends on the threshold.</p>
+    <h2>Polynomial order</h2>
+    <p>High-order polynomials fitted across the whole range can produce misleading estimates. Local linear or quadratic fits near the threshold are generally preferred.</p>
+    <h2>Reporting</h2>
+    <p>Report the threshold, bandwidth selection method, kernel, model, diagnostic checks and estimates across bandwidths.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="instrumental-variable-analysis.html"><strong>Instrumental variable analysis</strong><span>Causal effects with unmeasured confounding</span></a>
+      <a class="link-card" href="interrupted-time-series-analysis.html"><strong>Interrupted time series analysis</strong><span>Evaluating changes over time</span></a>
+      <a class="link-card" href="difference-in-differences-analysis.html"><strong>Difference-in-differences</strong><span>Comparing changes before and after</span></a>
+      <a class="link-card" href="observational-study-statistics.html"><strong>Observational study statistics</strong><span>Confounding, bias and causal inference</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="beta-regression-proportion-outcomes.html"><strong>Beta Regression for Proportion Outcomes</strong><span>How beta regression models continuous outcomes bounded between 0</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beta Regression for Proportion Outcomes | InsightBio</title>
+  <meta name="description" content="How beta regression models continuous outcomes bounded between 0 and 1, such as percent of time in range or fraction of lesions cleared, and how to handle exact 0s and 1s." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/beta-regression-proportion-outcomes.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Beta Regression for Proportion Outcomes | InsightBio" />
+  <meta property="og:description" content="How beta regression models continuous outcomes bounded between 0 and 1, such as percent of time in range or fraction of lesions cleared, and how to handle exact 0s and 1s." />
+  <meta property="og:url" content="https://insightbio.ai/beta-regression-proportion-outcomes.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Beta Regression for Proportion Outcomes | InsightBio" />
+  <meta name="twitter:description" content="How beta regression models continuous outcomes bounded between 0 and 1, such as percent of time in range or fraction of lesions cleared, and how to handle exact 0s and 1s." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Beta Regression for Proportion Outcomes", "item": "https://insightbio.ai/beta-regression-proportion-outcomes.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Beta Regression for Proportion Outcomes", "description": "How beta regression models continuous outcomes bounded between 0 and 1, such as percent of time in range or fraction of lesions cleared, and how to handle exact 0s and 1s.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/beta-regression-proportion-outcomes.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Beta Regression for Proportion Outcomes</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Beta Regression for Proportion Outcomes</h1>
+  <p>Modeling outcomes bounded between 0 and 1.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Some endpoints are continuous proportions: percent of days symptom-free, fraction of time in glucose target range, or the proportion of skin area cleared. These are bounded, often skewed and have variance that shrinks near the bounds. Linear regression can give predictions outside 0 to 1 and misstate uncertainty. Beta regression models them directly.</p>
+    <h2>The model</h2>
+    <p>Beta regression assumes the outcome follows a beta distribution, with its mean linked to covariates through a logit (or other) link and a precision parameter describing spread. Treatment effects are reported as odds ratios for the mean proportion or as differences in predicted mean proportions.</p>
+    <h2>Handling exact 0s and 1s</h2>
+    <p>The beta distribution excludes exact 0 and 1. Options include:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Approach</th><th>Description</th></tr></thead><tbody><tr><td>Small transformation</td><td>Shrink values slightly toward 0.5 using a standard formula</td></tr><tr><td>Zero-one inflated beta</td><td>Separate models for the probability of 0, of 1, and for values in between</td></tr><tr><td>Fractional logit</td><td>Quasi-likelihood model that accepts 0 and 1 directly</td></tr></tbody></table></div>
+    <p>Many zeros or ones suggest a two-part model is more informative.</p>
+    <h2>Comparison with other approaches</h2>
+    <p>Fractional logistic regression with robust standard errors is a simpler alternative that estimates the mean proportion without full distributional assumptions. See <a href="robust-sandwich-variance-estimators.html">sandwich estimators</a>. For counts with a known denominator, such as events out of trials, binomial models are usually better.</p>
+    <h2>Interpretation</h2>
+    <p>Reporting predicted mean proportions by arm, and their difference, is usually clearer for clinicians than odds ratios on the mean.</p>
+    <h2>Pre-specification</h2>
+    <p>If a bounded endpoint is primary, the SAP should name the model and any transformation, with a sensitivity analysis using an alternative approach.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team selects models for non-standard endpoints. See <a href="generalized-linear-models-clinical-trials.html">generalized linear models</a>.</p>
+    <p>These points are general. Confirm methods in your SAP.</p>
+  <h2>Example endpoints</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Endpoint</th><th>Why it is bounded</th></tr></thead><tbody><tr><td>Time in glucose range (CGM)</td><td>Percentage of readings within target</td></tr><tr><td>Percent days symptom-free</td><td>Fraction of diary days</td></tr><tr><td>Body surface area affected</td><td>Percentage of skin</td></tr><tr><td>Adherence</td><td>Fraction of doses taken</td></tr><tr><td>Lesion clearance</td><td>Fraction cleared</td></tr></tbody></table></div>
+    <h2>Variable precision</h2>
+    <p>Beta regression can model the precision parameter as a function of covariates, allowing spread to differ by treatment or baseline. This is useful when, for example, an active treatment both raises and tightens the distribution of a proportion.</p>
+    <h2>Baseline adjustment</h2>
+    <p>Including the baseline proportion (often on the logit scale) as a covariate improves precision, as in ANCOVA. Interpretation remains on the mean-proportion scale.</p>
+    <h2>Example interpretation (illustrative)</h2>
+    <p>A model gives predicted mean time in range of 55% on control and 65% on treatment, a difference of 10 percentage points. The corresponding odds ratio on the mean is (0.65/0.35) divided by (0.55/0.45), about 1.52. Reporting the 10-point difference is clearer for most readers.</p>
+    <h2>Alternatives for skewed proportions</h2>
+    <p>Rank-based methods compare distributions without assumptions but do not give a mean difference. Linear models on the original scale may be adequate when values are far from the bounds and roughly symmetric.</p>
+    <h2>Software</h2>
+    <p>The betareg package in R and PROC GLIMMIX in SAS fit beta regression; zero-one inflated models are available in gamlss and brms.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="generalized-linear-models-clinical-trials.html"><strong>Generalized linear models</strong><span>One framework for binary, count and continuous data</span></a>
+      <a class="link-card" href="robust-sandwich-variance-estimators.html"><strong>Robust (sandwich) variance estimators</strong><span>Standard errors when model assumptions fail</span></a>
+      <a class="link-card" href="zero-inflated-hurdle-models.html"><strong>Zero-inflated and hurdle models</strong><span>Count endpoints with many zeros</span></a>
+      <a class="link-card" href="log-transformation-skewed-data.html"><strong>Log transformation of skewed data</strong><span>Analyzing right-skewed endpoints</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="firth-penalized-logistic-regression-separation.html"><strong>Firth Logistic Regression and Separation</strong><span>What complete and quasi-complete separation are in logistic</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>

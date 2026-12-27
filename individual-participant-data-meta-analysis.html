@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Individual Participant Data Meta-Analysis | InsightBio</title>
+  <meta name="description" content="How IPD meta-analysis pools patient-level data from several trials, its advantages over aggregate data for subgroups and covariates, one-stage versus two-stage models, and logistics." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/individual-participant-data-meta-analysis.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Individual Participant Data Meta-Analysis | InsightBio" />
+  <meta property="og:description" content="How IPD meta-analysis pools patient-level data from several trials, its advantages over aggregate data for subgroups and covariates, one-stage versus two-stage models, and logistics." />
+  <meta property="og:url" content="https://insightbio.ai/individual-participant-data-meta-analysis.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Individual Participant Data Meta-Analysis | InsightBio" />
+  <meta name="twitter:description" content="How IPD meta-analysis pools patient-level data from several trials, its advantages over aggregate data for subgroups and covariates, one-stage versus two-stage models, and logistics." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Individual Participant Data Meta-Analysis", "item": "https://insightbio.ai/individual-participant-data-meta-analysis.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Individual Participant Data Meta-Analysis", "description": "How IPD meta-analysis pools patient-level data from several trials, its advantages over aggregate data for subgroups and covariates, one-stage versus two-stage models, and logistics.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/individual-participant-data-meta-analysis.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Individual Participant Data Meta-Analysis</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Individual Participant Data Meta-Analysis</h1>
+  <p>Pooling patient-level data across trials.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">An individual participant data (IPD) meta-analysis collects the raw patient-level data from each trial instead of using published summaries. It is more work but allows consistent definitions, checks of data quality and more reliable analysis of treatment effects across patient characteristics.</p>
+    <h2>Advantages over aggregate data</h2>
+    <ul class="check-list"><li>Consistent outcome definitions and analysis methods across trials.</li><li>Updated follow-up and inclusion of unpublished outcomes.</li><li>Patient-level covariates allow valid analysis of treatment-covariate interactions, avoiding ecological bias from study-level meta-regression.</li><li>Time-to-event analyses using actual event times.</li></ul>
+    <h2>One-stage versus two-stage</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Approach</th><th>Description</th></tr></thead><tbody><tr><td>Two-stage</td><td>Analyze each trial separately, then combine estimates with standard meta-analysis</td></tr><tr><td>One-stage</td><td>Fit one model to all patients with trial-specific terms</td></tr></tbody></table></div>
+    <p>Both give similar results in many settings. One-stage models are more flexible for rare events and interactions but need care to separate within-trial from between-trial information.</p>
+    <h2>Interactions</h2>
+    <p>To estimate how treatment effects vary with a patient characteristic, use within-trial interactions. Mixing within- and across-trial information can produce misleading results driven by differences between trials.</p>
+    <h2>Logistics</h2>
+    <p>Obtaining data requires agreements with sponsors and investigators, de-identification and harmonization. Data-sharing platforms have made sponsor data more accessible. Plans should allow substantial time for data acquisition and cleaning. See <a href="data-transfer-agreements.html">data transfer agreements</a>.</p>
+    <h2>Sponsor uses</h2>
+    <p>Sponsors use IPD pooling within their own programs, for example integrated summaries of efficacy and safety across Phase 2 and 3 trials. See <a href="integrated-summary-safety-efficacy.html">ISS and ISE</a>.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> and data teams harmonize and pool patient-level data.</p>
+    <p>These points are general. Confirm methods with your statistician.</p>
+  <h2>Data harmonization steps</h2>
+    <ol class="steps"><li>Agree on a common data model and variable definitions.</li><li>Map each trial's variables to the common model.</li><li>Check data quality: ranges, missing values, consistency with published results.</li><li>Resolve queries with original trial teams.</li><li>Document all derivations for transparency.</li></ol>
+    <p>CDISC standards in the original trials make harmonization much easier. See <a href="cdisc-sdtm-adam-phase-1.html">SDTM and ADaM</a>.</p>
+    <h2>Checking against published results</h2>
+    <p>Re-analyzing each trial's data and comparing with published results is a key validation step. Differences should be understood and documented before pooling.</p>
+    <h2>Missing trials</h2>
+    <p>If IPD cannot be obtained for some trials, their aggregate data can be combined with IPD from others. Sensitivity analyses show whether conclusions depend on trials without IPD, guarding against availability bias.</p>
+    <h2>Treatment-covariate interactions</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Approach</th><th>Risk</th></tr></thead><tbody><tr><td>Within-trial interaction, then pooled</td><td>Low risk of ecological bias</td></tr><tr><td>Across-trial meta-regression</td><td>High risk of ecological bias</td></tr><tr><td>One-stage model mixing both</td><td>Can be biased unless within-trial terms are separated</td></tr></tbody></table></div>
+    <h2>Time-to-event outcomes</h2>
+    <p>With IPD, analyses can use consistent censoring rules and follow-up, and check proportional hazards in each trial. Aggregate hazard ratios from publications often use different methods and follow-up periods.</p>
+    <h2>Governance and privacy</h2>
+    <p>Data use agreements, ethics approvals and privacy protections are required. Secure analysis environments that keep data on a platform are increasingly common.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="meta-analysis-clinical-trials.html"><strong>Meta-analysis of clinical trials</strong><span>Combining evidence across studies</span></a>
+      <a class="link-card" href="adam-pooled-data-iss.html"><strong>Pooled ADaM data for the ISS</strong><span>Integrating studies for safety summaries</span></a>
+      <a class="link-card" href="heterogeneity-prediction-intervals-meta-analysis.html"><strong>Heterogeneity and prediction intervals in meta-analysis</strong><span>I-squared, tau and what to expect in a new study</span></a>
+      <a class="link-card" href="subgroup-analysis-clinical-trials.html"><strong>Subgroup analysis</strong><span>Interpreting results by group</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="microbiome-trial-data-analysis.html"><strong>Microbiome Trial Data and Analysis</strong><span>Handling microbiome data in clinical trials</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>

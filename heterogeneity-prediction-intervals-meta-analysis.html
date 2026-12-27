@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heterogeneity and Prediction Intervals in Meta-Analysis | InsightBio</title>
+  <meta name="description" content="How Cochran&#x27;s Q, I-squared and tau-squared describe heterogeneity between studies, and why prediction intervals show the range of effects expected in a new setting." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/heterogeneity-prediction-intervals-meta-analysis.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Heterogeneity and Prediction Intervals in Meta-Analysis | InsightBio" />
+  <meta property="og:description" content="How Cochran&#x27;s Q, I-squared and tau-squared describe heterogeneity between studies, and why prediction intervals show the range of effects expected in a new setting." />
+  <meta property="og:url" content="https://insightbio.ai/heterogeneity-prediction-intervals-meta-analysis.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Heterogeneity and Prediction Intervals in Meta-Analysis | InsightBio" />
+  <meta name="twitter:description" content="How Cochran&#x27;s Q, I-squared and tau-squared describe heterogeneity between studies, and why prediction intervals show the range of effects expected in a new setting." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Heterogeneity and Prediction Intervals in Meta-Analysis", "item": "https://insightbio.ai/heterogeneity-prediction-intervals-meta-analysis.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Heterogeneity and Prediction Intervals in Meta-Analysis", "description": "How Cochran's Q, I-squared and tau-squared describe heterogeneity between studies, and why prediction intervals show the range of effects expected in a new setting.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/heterogeneity-prediction-intervals-meta-analysis.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Heterogeneity and Prediction Intervals in Meta-Analysis</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Heterogeneity and Prediction Intervals in Meta-Analysis</h1>
+  <p>I-squared, tau and what to expect in a new study.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Trials of the same treatment rarely give identical results. Some variation is chance; some reflects real differences in patients, doses or settings. Meta-analysts quantify this heterogeneity and should report how much true effects vary, not only the average effect.</p>
+    <h2>The main measures</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Measure</th><th>What it tells you</th></tr></thead><tbody><tr><td>Cochran's Q</td><td>A test of whether variation exceeds what chance would produce; low power with few studies</td></tr><tr><td>I-squared</td><td>The percentage of observed variation attributed to true differences rather than chance</td></tr><tr><td>Tau-squared</td><td>The variance of true effects between studies, on the effect scale</td></tr><tr><td>Prediction interval</td><td>The range in which the true effect of a new similar study is expected to lie</td></tr></tbody></table></div>
+    <p>I-squared is calculated as (Q minus degrees of freedom) divided by Q, set to zero if negative. With Q = 20 from 10 studies (9 degrees of freedom), I-squared is (20 minus 9) / 20 = 55%.</p>
+    <h2>Why I-squared is not enough</h2>
+    <p>I-squared is a proportion and depends on study precision: large, precise studies can produce high I-squared even when true effects differ little in clinical terms. Tau describes the actual spread of effects and is more useful for judging clinical relevance.</p>
+    <h2>Prediction intervals (illustrative)</h2>
+    <p>A random-effects meta-analysis of 10 trials gives a pooled log odds ratio of -0.30 (odds ratio about 0.74) with standard error 0.08, and tau of 0.15. The 95% confidence interval for the mean odds ratio is about 0.63 to 0.87. The 95% prediction interval uses a t-distribution with 8 degrees of freedom and the square root of (tau squared plus SE squared), about 0.17, giving roughly 0.50 to 1.10. The average effect is clearly beneficial, but in a new setting the effect could plausibly be null.</p>
+    <h2>Exploring heterogeneity</h2>
+    <p>Subgroup analyses and meta-regression explore whether study characteristics explain variation. With few studies, these analyses are weak and prone to false findings.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team runs meta-analyses for development decisions. See <a href="meta-analysis-clinical-trials.html">meta-analysis</a>.</p>
+    <p>These points are general. Confirm methods with your statistician.</p>
+  <h2>Estimating tau-squared</h2>
+    <p>Several estimators exist. DerSimonian-Laird is traditional and simple; restricted maximum likelihood and Paule-Mandel often perform better. With few studies, all estimates of tau are imprecise, and confidence intervals for tau-squared should be reported where possible.</p>
+    <h2>Small numbers of studies</h2>
+    <p>With fewer than about five studies, between-study variance is hard to estimate. The Hartung-Knapp-Sidik-Jonkman adjustment widens confidence intervals to reflect this uncertainty and is often recommended over the standard approach. Bayesian methods with weakly informative priors on tau are another option.</p>
+    <h2>Interpreting I-squared bands</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>I-squared</th><th>Rough interpretation (from common guidance)</th></tr></thead><tbody><tr><td>0% to 40%</td><td>Might not be important</td></tr><tr><td>30% to 60%</td><td>May represent moderate heterogeneity</td></tr><tr><td>50% to 90%</td><td>May represent substantial heterogeneity</td></tr><tr><td>75% to 100%</td><td>Considerable heterogeneity</td></tr></tbody></table></div>
+    <p>The overlapping bands show that these labels are guides only; clinical judgment about the spread of effects matters more.</p>
+    <h2>Fixed versus random effects</h2>
+    <p>A fixed (common) effect model assumes one true effect; a random-effects model assumes a distribution of true effects. When heterogeneity is present, random-effects models give wider intervals and weight small studies relatively more, which can be problematic if small studies are biased. See <a href="fixed-vs-random-effects-models.html">fixed and random effects</a>.</p>
+    <h2>Reporting checklist</h2>
+    <ul class="check-list"><li>Pooled estimate with confidence interval.</li><li>Tau and I-squared with uncertainty where possible.</li><li>Prediction interval when there are enough studies.</li><li>Forest plot showing individual studies.</li></ul>
+    <h2>Using results for planning</h2>
+    <p>When using a meta-analysis to plan a new trial, the prediction interval, not just the pooled estimate, gives a realistic sense of the effect a new trial might observe.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="meta-analysis-clinical-trials.html"><strong>Meta-analysis of clinical trials</strong><span>Combining evidence across studies</span></a>
+      <a class="link-card" href="fixed-vs-random-effects-models.html"><strong>Fixed vs random effects models</strong><span>Modeling sites, subjects and studies</span></a>
+      <a class="link-card" href="indirect-treatment-comparisons.html"><strong>Indirect treatment comparisons</strong><span>NMA, MAIC and comparisons without head-to-head trials</span></a>
+      <a class="link-card" href="publication-bias-small-study-effects.html"><strong>Publication bias and small-study effects</strong><span>Funnel plots, Egger's test and their limits</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="adam-adeg-qtc-analysis-data.html"><strong>ADaM ADEG for QTc Analysis</strong><span>How an ADaM ECG dataset supports QTc analysis</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
