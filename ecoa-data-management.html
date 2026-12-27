@@ -91,6 +91,21 @@
     <p>Diaries often allow entries only within a set window to limit recall bias. Late entries may be blocked or flagged. The transfer specification and SAP should define how late or missing entries are handled.</p>
     <h2>Device provisioning</h2>
     <p>Studies may provide devices or use participants' own phones. Both need plans for lost devices, software updates and data synchronization failures.</p>
+    <h2>Planning eCOA with the vendor</h2>
+    <p>eCOA vendors build and host the instruments, but the sponsor and data management team define what data are needed and how they reach the analysis. Early alignment avoids late surprises.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Planning item</th><th>Decision</th></tr></thead><tbody><tr><td>Instruments and versions</td><td>Licensed versions and languages needed</td></tr><tr><td>Schedule</td><td>Which assessments at which visits or days</td></tr><tr><td>Windows</td><td>Allowed entry windows and handling of late entries</td></tr><tr><td>Alerts</td><td>Reminders to participants and alerts to sites for missed entries</td></tr><tr><td>Transfer specification</td><td>Variables, format, frequency, identifiers</td></tr><tr><td>Reconciliation</td><td>Matching eCOA records with EDC visits and participants</td></tr><tr><td>Data change process</td><td>How sites request corrections and how they are documented</td></tr></tbody></table></div>
+    <h2>User acceptance testing</h2>
+    <p>Before go-live, eCOA builds are tested against the specifications: question wording, response options, skip logic, scoring and timing rules. Testing each language version and device type reduces the risk of errors that cannot be fixed after participants start entering data.</p>
+    <h2>Reconciliation with EDC</h2>
+    <p>Common reconciliation checks include participants present in one system but not the other, assessments recorded on dates when the participant had no visit, and discrepancies in participant status such as discontinuation. Regular reconciliation keeps both systems aligned.</p>
+    <h2>Scoring and derivations</h2>
+    <p>Some instruments are scored by the eCOA system, others in analysis datasets. The specification states where scoring happens and which version of the scoring algorithm applies, so derived scores can be verified.</p>
+    <h2>Missing data and compliance</h2>
+    <p>Low compliance can weaken endpoints based on diaries. Sites need timely compliance reports so they can contact participants. Analysis plans should define how partial diary data are handled, such as minimum number of entries for a weekly average.</p>
+    <h2>Studies with Latin American participants</h2>
+    <p>eCOA in Latin America requires validated Spanish and Brazilian Portuguese versions, attention to phone and network availability in some areas, and participant training in the local language. Provisioned devices may be preferred where personal phone use is limited.</p>
+    <h2>Example check (illustrative)</h2>
+    <p>A weekly symptom score requires at least four daily entries out of seven. A derivation check counts entries per week and flags weeks with fewer entries, so the analysis applies the SAP rule consistently.</p>
   </div>
 </section>
 
