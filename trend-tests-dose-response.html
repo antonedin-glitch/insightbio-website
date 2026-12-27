@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trend Tests for Dose-Response | InsightBio</title>
+  <meta name="description" content="How Cochran-Armitage, Jonckheere-Terpstra and linear contrast tests detect a monotone dose-response trend, their assumptions, and how they compare with MCP-Mod." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/trend-tests-dose-response.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Trend Tests for Dose-Response | InsightBio" />
+  <meta property="og:description" content="How Cochran-Armitage, Jonckheere-Terpstra and linear contrast tests detect a monotone dose-response trend, their assumptions, and how they compare with MCP-Mod." />
+  <meta property="og:url" content="https://insightbio.ai/trend-tests-dose-response.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Trend Tests for Dose-Response | InsightBio" />
+  <meta name="twitter:description" content="How Cochran-Armitage, Jonckheere-Terpstra and linear contrast tests detect a monotone dose-response trend, their assumptions, and how they compare with MCP-Mod." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Trend Tests for Dose-Response", "item": "https://insightbio.ai/trend-tests-dose-response.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Trend Tests for Dose-Response", "description": "How Cochran-Armitage, Jonckheere-Terpstra and linear contrast tests detect a monotone dose-response trend, their assumptions, and how they compare with MCP-Mod.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/trend-tests-dose-response.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Trend Tests for Dose-Response</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Trend Tests for Dose-Response</h1>
+  <p>Cochran-Armitage, Jonckheere and contrast tests.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">When higher doses are expected to give larger effects, a trend test asks one focused question: does response increase with dose? This is often more powerful than comparing each dose separately with control.</p>
+    <h3>Common trend tests</h3>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Test</th><th>Outcome type</th><th>Notes</th></tr></thead><tbody><tr><td>Cochran-Armitage</td><td>Binary</td><td>Uses dose scores; tests a linear trend in proportions</td></tr><tr><td>Jonckheere-Terpstra</td><td>Ordinal or continuous</td><td>Rank-based, tests ordered alternatives</td></tr><tr><td>Linear contrast in ANOVA</td><td>Continuous</td><td>Weights chosen to match expected shape</td></tr><tr><td>Williams' test</td><td>Continuous</td><td>Identifies the minimum effective dose under monotonicity</td></tr></tbody></table></div>
+    <h3>Choosing dose scores</h3>
+    <p>Cochran-Armitage and contrast tests need scores for each dose: actual doses, log doses or equally spaced ranks. Results depend on this choice, so it must be pre-specified. If the true shape differs from the assumed one, power falls.</p>
+    <h3>Toxicology and safety uses</h3>
+    <p>Trend tests are common in carcinogenicity and toxicology studies, and in clinical safety analyses to look for dose-related adverse events. A significant trend in an adverse event across doses is a stronger safety signal than an isolated difference at one dose.</p>
+    <h3>Limitations</h3>
+    <p>A significant trend shows that response changes with dose, not which doses are effective. Combined approaches, such as MCP-Mod, test for a dose-response signal using several candidate shapes and then estimate the curve for dose selection. See <a href="mcp-mod-dose-response.html">MCP-Mod</a>.</p>
+    <h3>Non-monotone responses</h3>
+    <p>Umbrella-shaped responses, where effect peaks at a middle dose, defeat simple trend tests. Umbrella alternatives or modeling approaches are needed in such cases.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team analyzes dose-ranging data. See <a href="dunnett-many-to-one-comparisons.html">Dunnett's test</a>.</p>
+    <p>These points are general. Confirm methods in your SAP.</p>
+  <h2>Cochran-Armitage in practice</h2>
+    <p>Suppose adverse event rates rise across placebo and three doses. The Cochran-Armitage test weights each group by its dose score and tests whether the proportion increases linearly with score. Exact versions are available for small samples or rare events, common in safety data.</p>
+    <h2>Contrast weights for continuous outcomes</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Expected shape</th><th>Example contrast weights (placebo, low, mid, high)</th></tr></thead><tbody><tr><td>Linear</td><td>-3, -1, 1, 3</td></tr><tr><td>Plateau after low dose</td><td>-3, 1, 1, 1</td></tr><tr><td>Effect only at high dose</td><td>-1, -1, -1, 3</td></tr></tbody></table></div>
+    <p>Weights sum to zero. Choosing weights close to the true shape maximizes power, which is why MCP-Mod tests several candidate contrasts and adjusts for multiplicity.</p>
+    <h2>Minimum effective dose</h2>
+    <p>Williams' test and step-down trend procedures identify the lowest dose with a significant effect under a monotone assumption. This is useful for dose selection but depends on monotonicity holding.</p>
+    <h2>Use with ordinal data</h2>
+    <p>The Jonckheere-Terpstra test extends rank-based testing to ordered groups and works for ordinal outcomes such as severity scores. It assumes a monotone trend in location across groups.</p>
+    <h2>Pre-specification</h2>
+    <p>Trend tests should be specified in the SAP with dose scores, the test and the role of the result (primary, supportive or safety signal). Post hoc trend testing in safety tables should be labeled exploratory.</p>
+    <h2>Interpretation</h2>
+    <p>A trend test p-value supports a dose-response relationship. Estimating the size of effects at each dose still needs pairwise estimates or a fitted dose-response model.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="mcp-mod-dose-response.html"><strong>MCP-Mod dose-response</strong><span>Choosing doses for Phase 3</span></a>
+      <a class="link-card" href="dunnett-many-to-one-comparisons.html"><strong>Dunnett's test for comparisons with control</strong><span>Several doses against one control group</span></a>
+      <a class="link-card" href="adaptive-dose-selection-drop-the-loser.html"><strong>Adaptive dose selection (drop-the-loser)</strong><span>Choosing doses at an interim analysis</span></a>
+      <a class="link-card" href="exposure-safety-analysis.html"><strong>Exposure-safety analysis</strong><span>Linking drug exposure to adverse events</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="blrm-ewoc-dose-escalation.html"><strong>BLRM With Overdose Control (EWOC)</strong><span>How the Bayesian logistic regression model with escalation</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>

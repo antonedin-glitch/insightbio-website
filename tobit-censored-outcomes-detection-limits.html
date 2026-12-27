@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tobit and Censored Outcomes at Detection Limits | InsightBio</title>
+  <meta name="description" content="How to analyze biomarker or efficacy outcomes with values below an assay&#x27;s detection limit or above its upper limit, using Tobit and censored likelihood methods." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/tobit-censored-outcomes-detection-limits.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Tobit and Censored Outcomes at Detection Limits | InsightBio" />
+  <meta property="og:description" content="How to analyze biomarker or efficacy outcomes with values below an assay&#x27;s detection limit or above its upper limit, using Tobit and censored likelihood methods." />
+  <meta property="og:url" content="https://insightbio.ai/tobit-censored-outcomes-detection-limits.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Tobit and Censored Outcomes at Detection Limits | InsightBio" />
+  <meta name="twitter:description" content="How to analyze biomarker or efficacy outcomes with values below an assay&#x27;s detection limit or above its upper limit, using Tobit and censored likelihood methods." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Tobit and Censored Outcomes at Detection Limits", "item": "https://insightbio.ai/tobit-censored-outcomes-detection-limits.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Tobit and Censored Outcomes at Detection Limits", "description": "How to analyze biomarker or efficacy outcomes with values below an assay's detection limit or above its upper limit, using Tobit and censored likelihood methods.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/tobit-censored-outcomes-detection-limits.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Tobit and Censored Outcomes at Detection Limits</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Tobit and Censored Outcomes at Detection Limits</h1>
+  <p>Biomarker values below or above assay limits.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Many laboratory endpoints have values below the limit of detection or quantification, such as viral load, cytokines or biomarkers after treatment. Replacing them with zero, the limit or half the limit can bias means and treatment effects. Censored data methods treat these values as known only to lie below the limit.</p>
+    <h2>The Tobit model</h2>
+    <p>The Tobit model assumes a latent normally distributed outcome (often on the log scale) that is observed only above the limit. Values below the limit contribute the probability of being below it rather than an exact value. Treatment effects and covariates are estimated on the latent scale.</p>
+    <h2>Comparison of approaches</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Approach</th><th>Bias risk</th><th>Notes</th></tr></thead><tbody><tr><td>Substitute zero</td><td>High</td><td>Pulls means down</td></tr><tr><td>Substitute the limit or half the limit</td><td>Moderate to high</td><td>Arbitrary; distorts variance</td></tr><tr><td>Exclude censored values</td><td>High</td><td>Biased, loses data</td></tr><tr><td>Tobit or censored likelihood</td><td>Lower if model fits</td><td>Uses all data appropriately</td></tr><tr><td>Non-parametric rank methods</td><td>Low for testing</td><td>Treats censored values as tied lowest ranks</td></tr></tbody></table></div>
+    <h2>Multiple limits</h2>
+    <p>If limits change over time or between laboratories, censored likelihood methods handle a different limit for each observation.</p>
+    <h2>Longitudinal data</h2>
+    <p>Censored mixed models extend the approach to repeated measures, for example viral load over time. See <a href="random-coefficient-mixed-models.html">mixed models</a>.</p>
+    <h2>High proportion censored</h2>
+    <p>If most values are below the limit, consider analyzing the proportion above the limit as a binary endpoint, alongside the censored model.</p>
+    <h2>Relation to PK</h2>
+    <p>For PK concentrations, handling of values below the LLOQ follows similar ideas but with PK-specific conventions. See <a href="lloq-and-blq-handling.html">LLOQ and BLQ handling</a>.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team analyzes laboratory endpoints with censored data methods.</p>
+    <p>These points are general. Confirm methods in your SAP.</p>
+  <h2>Example: viral load</h2>
+    <p>In antiviral trials, viral load below the assay's lower limit is common after treatment. Analyzing the proportion below the limit at a key visit is standard for primary endpoints in many programs. For secondary analyses of change in log viral load, censored mixed models estimate the mean trajectory without arbitrary substitutions.</p>
+    <h2>Upper limits</h2>
+    <p>Some assays also have an upper limit of quantification. Values above it are right-censored. Censored likelihood methods handle both lower and upper limits together.</p>
+    <h2>Model checking</h2>
+    <p>Tobit models rely on the distributional assumption for the latent variable. Check the fit with residual plots for the observed part and compare predicted and observed proportions below the limit. Log transformation often improves normality for biomarkers.</p>
+    <h2>Multiple imputation alternative</h2>
+    <p>Values below the limit can be multiply imputed from a truncated distribution fitted to the data, then analyzed with standard methods and combined. This is flexible when the analysis model is complex. See <a href="multiple-imputation-clinical-trials.html">multiple imputation</a>.</p>
+    <h2>Data management considerations</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Item</th><th>Recommendation</th></tr></thead><tbody><tr><td>Recording</td><td>Store the censored indicator and the limit, not a substituted number</td></tr><tr><td>SDTM</td><td>Use result qualifiers and the limit fields as the standard allows</td></tr><tr><td>ADaM</td><td>Keep both the original and analysis values with flags</td></tr></tbody></table></div>
+    <p>Keeping the censoring information intact lets statisticians choose an appropriate method later.</p>
+    <h2>Reporting</h2>
+    <p>Report the number and percentage of values below each limit by arm and visit, the method used and any sensitivity analyses with alternative approaches.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="lloq-and-blq-handling.html"><strong>LLOQ and BLQ values</strong><span>Low concentrations in PK</span></a>
+      <a class="link-card" href="log-transformation-skewed-data.html"><strong>Log transformation of skewed data</strong><span>Analyzing right-skewed endpoints</span></a>
+      <a class="link-card" href="random-coefficient-mixed-models.html"><strong>Random coefficient (random slope) mixed models</strong><span>Modeling individual rates of change</span></a>
+      <a class="link-card" href="nonparametric-methods-clinical-trials.html"><strong>Nonparametric methods</strong><span>When normality fails</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="quality-tolerance-limits.html"><strong>Quality Tolerance Limits</strong><span>Quality tolerance limits explained</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
