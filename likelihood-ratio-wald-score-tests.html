@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Likelihood Ratio, Wald and Score Tests | InsightBio</title>
+  <meta name="description" content="How the likelihood ratio, Wald and score tests differ for testing model parameters in logistic, Cox and other models, and when they disagree in small samples." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/likelihood-ratio-wald-score-tests.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Likelihood Ratio, Wald and Score Tests | InsightBio" />
+  <meta property="og:description" content="How the likelihood ratio, Wald and score tests differ for testing model parameters in logistic, Cox and other models, and when they disagree in small samples." />
+  <meta property="og:url" content="https://insightbio.ai/likelihood-ratio-wald-score-tests.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Likelihood Ratio, Wald and Score Tests | InsightBio" />
+  <meta name="twitter:description" content="How the likelihood ratio, Wald and score tests differ for testing model parameters in logistic, Cox and other models, and when they disagree in small samples." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Likelihood Ratio, Wald and Score Tests", "item": "https://insightbio.ai/likelihood-ratio-wald-score-tests.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Likelihood Ratio, Wald and Score Tests", "description": "How the likelihood ratio, Wald and score tests differ for testing model parameters in logistic, Cox and other models, and when they disagree in small samples.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/likelihood-ratio-wald-score-tests.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Likelihood Ratio, Wald and Score Tests</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Likelihood Ratio, Wald and Score Tests</h1>
+  <p>Three ways to test model parameters.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Regression software reports p-values for model coefficients, often from a Wald test. Two alternatives, the likelihood ratio test and the score test, answer the same question differently. In large samples they agree; in small samples or with extreme data they can differ.</p>
+    <h3>The three tests</h3>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Test</th><th>How it works</th><th>Needs</th></tr></thead><tbody><tr><td>Wald</td><td>Estimate divided by its standard error</td><td>Full model only</td></tr><tr><td>Likelihood ratio</td><td>Compares log-likelihoods of models with and without the parameter</td><td>Both models</td></tr><tr><td>Score (Lagrange multiplier)</td><td>Slope of the likelihood at the null value</td><td>Reduced model only</td></tr></tbody></table></div>
+    <h3>Likelihood ratio test</h3>
+    <p>The statistic is the difference in −2 log-likelihood between the reduced and full models, compared with a chi-square distribution with degrees of freedom equal to the number of parameters removed.</p>
+    <h3>When they disagree</h3>
+    <p>Wald tests can behave poorly with small samples, very large effects or separation in logistic regression, where standard errors become unreliable. Likelihood ratio tests are generally preferred then. See <a href="firth-penalized-logistic-regression-separation.html">Firth penalized logistic regression</a>.</p>
+    <h3>Familiar examples</h3>
+    <p>The log-rank test is a score test from the Cox model. The Pearson chi-square test for a 2×2 table is a score test for logistic regression. See <a href="cox-proportional-hazards-model.html">Cox proportional hazards</a>.</p>
+    <h3>Confidence intervals</h3>
+    <p>Wald intervals are symmetric on the model scale; profile likelihood intervals, based on the likelihood ratio, can be more accurate in small samples.</p>
+    <h3>Model comparison</h3>
+    <p>Likelihood ratio tests compare nested models; AIC and BIC compare non-nested ones. See <a href="model-selection-aic-bic.html">model selection</a>.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team chooses appropriate tests and documents them in SAPs.</p>
+    <p>These points are general. Confirm methods in your SAP.</p>
+  <h2>Worked example (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Model</th><th>−2 log-likelihood</th></tr></thead><tbody><tr><td>Reduced (without treatment)</td><td>412.6</td></tr><tr><td>Full (with treatment)</td><td>405.1</td></tr><tr><td>Difference</td><td>7.5</td></tr></tbody></table></div>
+    <p>Compared with a chi-square distribution on 1 degree of freedom, 7.5 gives p ≈ 0.006.</p>
+    <h2>Multiple parameters</h2>
+    <p>Likelihood ratio tests handle several parameters at once, such as a categorical factor with several levels.</p>
+    <h2>Mixed models</h2>
+    <p>Comparing models with different fixed effects by likelihood ratio requires maximum likelihood rather than REML estimation.</p>
+    <h2>Boundary problems</h2>
+    <p>Testing whether a variance component is zero puts the null on a boundary; standard chi-square references are conservative.</p>
+    <h2>Software</h2>
+    <p>SAS, R and other packages report these tests with different defaults; SAPs should name which is used.</p>
+    <h2>Reporting</h2>
+    <p>Report the test used along with the estimate and confidence interval.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="binary-endpoints-logistic-regression.html"><strong>Binary endpoints</strong><span>Response rates and logistic regression</span></a>
+      <a class="link-card" href="model-selection-aic-bic.html"><strong>Model selection with AIC and BIC</strong><span>Comparing models fairly</span></a>
+      <a class="link-card" href="kaplan-meier-log-rank-test.html"><strong>Kaplan-Meier and log-rank test</strong><span>Describing and comparing survival</span></a>
+      <a class="link-card" href="p-values-confidence-intervals.html"><strong>P-values and confidence intervals</strong><span>Reading trial results correctly</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="permutation-tests-clinical-trials.html"><strong>Permutation Tests in Clinical Trials</strong><span>How permutation and re-randomization tests use the trial&#x27;s own</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
