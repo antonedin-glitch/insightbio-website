@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>QT Correction Formulas: Bazett vs Fridericia | InsightBio</title>
-  <meta name="description" content="Why the QT interval is corrected for heart rate, how Bazett, Fridericia and individual corrections differ, and which is used in Phase 1 ECG analysis." />
+  <title>QTcB vs QTcF: Bazett vs Fridericia QT Correction | InsightBio</title>
+  <meta name="description" content="QTcB vs QTcF explained: the Bazett and Fridericia formulas for correcting QT for heart rate, why Bazett overcorrects at high heart rates, and what Phase 1 uses." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://insightbio.ai/qt-correction-formulas.html" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="InsightBio" />
-  <meta property="og:title" content="QT Correction Formulas: Bazett vs Fridericia | InsightBio" />
-  <meta property="og:description" content="Why the QT interval is corrected for heart rate, how Bazett, Fridericia and individual corrections differ, and which is used in Phase 1 ECG analysis." />
+  <meta property="og:title" content="QTcB vs QTcF: Bazett vs Fridericia QT Correction | InsightBio" />
+  <meta property="og:description" content="QTcB vs QTcF explained: the Bazett and Fridericia formulas for correcting QT for heart rate, why Bazett overcorrects at high heart rates, and what Phase 1 uses." />
   <meta property="og:url" content="https://insightbio.ai/qt-correction-formulas.html" />
   <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
   <meta property="og:image:width" content="1200" />
@@ -18,8 +18,8 @@
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="es_PA" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="QT Correction Formulas: Bazett vs Fridericia | InsightBio" />
-  <meta name="twitter:description" content="Why the QT interval is corrected for heart rate, how Bazett, Fridericia and individual corrections differ, and which is used in Phase 1 ECG analysis." />
+  <meta name="twitter:title" content="QTcB vs QTcF: Bazett vs Fridericia QT Correction | InsightBio" />
+  <meta name="twitter:description" content="QTcB vs QTcF explained: the Bazett and Fridericia formulas for correcting QT for heart rate, why Bazett overcorrects at high heart rates, and what Phase 1 uses." />
   <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
   <meta name="theme-color" content="#02475A" />
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="css/style.css" />
   <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
   <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "QT Correction Formulas", "item": "https://insightbio.ai/qt-correction-formulas.html"}], "@context": "https://schema.org"}</script>
-  <script type="application/ld+json">{"@type": "Article", "headline": "QT Correction Formulas", "description": "Why the QT interval is corrected for heart rate, how Bazett, Fridericia and individual corrections differ, and which is used in Phase 1 ECG analysis.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/qt-correction-formulas.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "QT Correction Formulas", "description": "QTcB vs QTcF explained: the Bazett and Fridericia formulas for correcting QT for heart rate, why Bazett overcorrects at high heart rates, and what Phase 1 uses.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/qt-correction-formulas.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
   <script type="application/ld+json">{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which QT correction is standard in drug development?", "acceptedAnswer": {"@type": "Answer", "text": "Fridericia (QTcF) is the most commonly used, with individual or population-specific corrections when heart rate changes a lot."}}, {"@type": "Question", "name": "Why not Bazett?", "acceptedAnswer": {"@type": "Answer", "text": "It overcorrects at high heart rates, which can create false signals of QT prolongation."}}], "@context": "https://schema.org"}</script>
 </head>
 <body>
@@ -69,7 +69,7 @@
 <section>
   <div class="section-inner narrow prose">
     <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
-    <p class="lead">The QT interval on an ECG shortens as heart rate increases. To compare QT across times and people, it is corrected for heart rate (QTc). The formula used matters, especially when a drug changes heart rate.</p>
+    <p class="lead"><strong>QTcB</strong> is QT corrected with Bazett's formula (QT divided by the square root of RR) and <strong>QTcF</strong> uses Fridericia's formula (QT divided by the cube root of RR). Bazett overcorrects at high heart rates, so Fridericia is generally preferred in drug development. The QT interval on an ECG shortens as heart rate increases. To compare QT across times and people, it is corrected for heart rate (QTc). The formula used matters, especially when a drug changes heart rate.</p>
     <h2>Common formulas</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Formula</th><th>Calculation</th><th>Notes</th></tr></thead><tbody><tr><td>Bazett (QTcB)</td><td>QT / RR^0.5</td><td>Overcorrects at high heart rates, undercorrects at low; widely used clinically</td></tr><tr><td>Fridericia (QTcF)</td><td>QT / RR^(1/3)</td><td>Performs better across typical heart rates; common in drug development</td></tr><tr><td>Population-specific (QTcP)</td><td>Exponent estimated from study data</td><td>Fits the study population</td></tr><tr><td>Individual (QTcI)</td><td>Exponent estimated for each participant</td><td>Needs many baseline ECGs across heart rates</td></tr></tbody></table></div>
     <p>RR is the interval between beats in seconds.</p>
