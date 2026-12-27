@@ -86,6 +86,21 @@
     <div class="table-wrap"><table class="compare"><thead><tr><th>Check</th><th>Flag</th></tr></thead><tbody><tr><td>Site total differs from item sum</td><td>Query</td></tr><tr><td>Assessment shorter than expected minimum time</td><td>Review</td></tr><tr><td>Different rater from baseline</td><td>Flag for review</td></tr><tr><td>Identical item scores across all visits</td><td>Review</td></tr></tbody></table></div>
     <h2>Blinded data review</h2>
     <p>Blinded reviews of scale distributions by site can detect drift without seeing treatment assignment.</p>
+    <h2>Designing scale CRFs</h2>
+    <p>Rating scales have specific item structures, scoring rules and allowed values. Capturing items exactly as the scale defines them, with programmatic scoring, avoids errors that are common when sites add up totals by hand.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Design element</th><th>Recommendation</th><th>Reason</th></tr></thead><tbody><tr><td>Item capture</td><td>Every item as a separate field</td><td>Enables scoring checks and item analyses</td></tr><tr><td>Allowed values</td><td>Only the values the scale permits</td><td>Prevents impossible scores</td></tr><tr><td>Missing items</td><td>Code why an item is missing</td><td>Scoring rules often depend on it</td></tr><tr><td>Rater and time</td><td>Rater ID, start and end time</td><td>Supports rater and duration checks</td></tr><tr><td>Version and language</td><td>Scale version and language recorded</td><td>Licensing and translation traceability</td></tr></tbody></table></div>
+    <h2>Scoring rules and missing items</h2>
+    <p>Many scales have rules for handling missing items, such as prorating if only a small number are missing, or treating the total as missing beyond a limit. These rules come from the scale developer or are defined in the SAP. Programs apply them consistently rather than leaving them to site judgment.</p>
+    <h2>Electronic clinical outcome assessments</h2>
+    <p>Tablet-based capture for clinician-reported scales can enforce allowed values, prompt for missing items, record timing and guide raters through structured interviews. Electronic systems also make it easier to monitor rater behavior centrally. Validation of the electronic version against the paper original is needed, especially for licensed scales.</p>
+    <h2>Rater training and certification</h2>
+    <p>Raters are trained on the scale and certified before rating study participants. Certification may use video cases with expected scores. Recertification after a period or after a scale change maintains consistency. Training records are kept for inspection.</p>
+    <h2>Central review and surveillance</h2>
+    <p>Some studies record interviews (with consent) for independent review. Others use statistical surveillance to flag raters whose score distributions, change patterns or interview durations differ from peers. Flags lead to retraining or targeted review, not automatic exclusion.</p>
+    <h2>Language and culture</h2>
+    <p>Clinician-rated scales depend on interviews in the participant's language. Validated translations, raters who are native speakers and training that addresses cultural expression of symptoms improve consistency in multinational studies, including sites across Latin America.</p>
+    <h2>Preparing for analysis</h2>
+    <p>Clean item-level data allow sensitivity analyses, such as using subscales or excluding ratings flagged for quality issues. Such analyses should be pre-specified, so that they support rather than undermine the primary result.</p>
   </div>
 </section>
 
