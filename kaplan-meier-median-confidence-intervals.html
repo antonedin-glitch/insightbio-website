@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaplan-Meier Median and Confidence Intervals | InsightBio</title>
+  <meta name="description" content="How median survival is read from a Kaplan-Meier curve, how its confidence interval is calculated, why medians can be not estimable and how to report them clearly." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/kaplan-meier-median-confidence-intervals.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Kaplan-Meier Median and Confidence Intervals | InsightBio" />
+  <meta property="og:description" content="How median survival is read from a Kaplan-Meier curve, how its confidence interval is calculated, why medians can be not estimable and how to report them clearly." />
+  <meta property="og:url" content="https://insightbio.ai/kaplan-meier-median-confidence-intervals.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kaplan-Meier Median and Confidence Intervals | InsightBio" />
+  <meta name="twitter:description" content="How median survival is read from a Kaplan-Meier curve, how its confidence interval is calculated, why medians can be not estimable and how to report them clearly." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Kaplan-Meier Median and Confidence Intervals", "item": "https://insightbio.ai/kaplan-meier-median-confidence-intervals.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Kaplan-Meier Median and Confidence Intervals", "description": "How median survival is read from a Kaplan-Meier curve, how its confidence interval is calculated, why medians can be not estimable and how to report them clearly.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/kaplan-meier-median-confidence-intervals.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Kaplan-Meier Median and Confidence Intervals</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Kaplan-Meier Median and Confidence Intervals</h1>
+  <p>Estimating and reporting median survival.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">The median survival time is the time at which the Kaplan-Meier curve first reaches or drops below 50%. It is the most reported summary of time-to-event data, but its confidence interval and its limits are often misunderstood.</p>
+    <h2>Reading the median</h2>
+    <p>The median is the smallest time where estimated survival is at or below 0.5. If the curve never drops to 0.5, because fewer than half the participants had events, the median is not estimable (NE).</p>
+    <h2>Confidence intervals</h2>
+    <p>A common method (Brookmeyer and Crowley) finds the times where the confidence interval for survival includes 0.5. The interval for survival can use different transformations, such as log-log or plain, and software defaults differ. The SAP should name the method. See <a href="kaplan-meier-log-rank-test.html">Kaplan-Meier and log-rank</a>.</p>
+    <h2>Not estimable limits</h2>
+    <p>The upper confidence limit is often NE when the upper confidence band for survival never drops below 0.5 during follow-up. Reporting "12.0 months (95% CI 9.5, NE)" is common and correct.</p>
+    <h2>Medians with heavy censoring</h2>
+    <p>When many participants are censored early, the curve's tail is unstable and the median can jump. Report the number at risk under the curve. See <a href="median-follow-up-reverse-kaplan-meier.html">median follow-up</a>.</p>
+    <h2>Medians versus hazard ratios</h2>
+    <p>A difference in medians describes one point on the curves. Hazard ratios and restricted mean survival time summarize the whole curve. See <a href="restricted-mean-survival-time.html">RMST</a>.</p>
+    <h2>Landmark rates</h2>
+    <p>Survival at fixed times, such as 12 months, with confidence intervals often complements the median.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team produces survival analyses and figures for oncology and outcome trials.</p>
+    <p>These points are general. Confirm methods in your SAP.</p>
+  <h2>Example estimate (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Month</th><th>Survival estimate</th></tr></thead><tbody><tr><td>8</td><td>0.62</td></tr><tr><td>10</td><td>0.55</td></tr><tr><td>12</td><td>0.49</td></tr><tr><td>14</td><td>0.44</td></tr></tbody></table></div>
+    <p>The first time survival is at or below 0.5 is month 12, so the median is 12 months.</p>
+    <h2>Ties and step functions</h2>
+    <p>Because the curve is a step function, the median equals an observed event time.</p>
+    <h2>Software differences</h2>
+    <p>Different packages may give slightly different confidence limits because of transformation defaults.</p>
+    <h2>Small samples</h2>
+    <p>With few events, intervals are wide and medians are unreliable.</p>
+    <h2>Figures</h2>
+    <p>Plots show the median with a dashed line and number at risk below the axis.</p>
+    <h2>Comparisons</h2>
+    <p>Median differences are descriptive; formal comparisons use log-rank tests or models.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="kaplan-meier-log-rank-test.html"><strong>Kaplan-Meier and log-rank test</strong><span>Describing and comparing survival</span></a>
+      <a class="link-card" href="median-follow-up-reverse-kaplan-meier.html"><strong>Median follow-up and reverse Kaplan-Meier</strong><span>Reporting how long patients were followed</span></a>
+      <a class="link-card" href="restricted-mean-survival-time.html"><strong>Restricted mean survival time</strong><span>An alternative to hazard ratios</span></a>
+      <a class="link-card" href="survival-analysis-clinical-trials.html"><strong>Survival analysis in trials</strong><span>Kaplan-Meier, hazard ratios, censoring</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="delta-method-fieller-ratio-confidence-intervals.html"><strong>Delta Method and Fieller Intervals for Ratios</strong><span>How to build confidence intervals for a ratio of two estimates using</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
