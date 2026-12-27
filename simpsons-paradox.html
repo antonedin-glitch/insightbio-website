@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simpson&#x27;s Paradox in Clinical Data | InsightBio</title>
+  <meta name="description" content="How Simpson&#x27;s paradox makes a treatment look better in every subgroup but worse overall, why it happens with unbalanced groups and how stratified analysis and randomization prevent it." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/simpsons-paradox.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Simpson&#x27;s Paradox in Clinical Data | InsightBio" />
+  <meta property="og:description" content="How Simpson&#x27;s paradox makes a treatment look better in every subgroup but worse overall, why it happens with unbalanced groups and how stratified analysis and randomization prevent it." />
+  <meta property="og:url" content="https://insightbio.ai/simpsons-paradox.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Simpson&#x27;s Paradox in Clinical Data | InsightBio" />
+  <meta name="twitter:description" content="How Simpson&#x27;s paradox makes a treatment look better in every subgroup but worse overall, why it happens with unbalanced groups and how stratified analysis and randomization prevent it." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Simpson's Paradox in Clinical Data", "item": "https://insightbio.ai/simpsons-paradox.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Simpson's Paradox in Clinical Data", "description": "How Simpson's paradox makes a treatment look better in every subgroup but worse overall, why it happens with unbalanced groups and how stratified analysis and randomization prevent it.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/simpsons-paradox.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Simpson's Paradox in Clinical Data</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Simpson's Paradox in Clinical Data</h1>
+  <p>When pooled and stratified results disagree.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Simpson's paradox occurs when a trend in every subgroup reverses once the subgroups are combined. It is not a statistical error but a warning that a third variable is unevenly distributed between the groups being compared.</p>
+    <h2>Why it happens</h2>
+    <p>If one treatment is used mostly in a high-risk group and the other mostly in a low-risk group, pooled results mix treatment effects with risk differences. The pooled comparison then reflects case mix rather than treatment.</p>
+    <h2>Where it appears</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Setting</th><th>Lurking variable</th></tr></thead><tbody><tr><td>Pooled multicenter data</td><td>Site with different enrollment by arm</td></tr><tr><td>Observational comparisons</td><td>Disease severity driving treatment choice</td></tr><tr><td>Meta-analysis of crude totals</td><td>Studies with different allocation ratios</td></tr><tr><td>Unequal randomization over time</td><td>Changing population across periods</td></tr></tbody></table></div>
+    <h2>Randomized trials</h2>
+    <p>With simple randomization and equal allocation, arms are balanced on average, so the paradox is unlikely in the main comparison. It can still occur when allocation ratios differ between strata or over time, which is why stratified analyses follow stratified designs. See <a href="cochran-mantel-haenszel-stratified-analysis.html">Cochran-Mantel-Haenszel analysis</a>.</p>
+    <h2>Meta-analysis</h2>
+    <p>Adding up events across studies, rather than combining study-level effects, can produce the paradox. Proper meta-analysis keeps comparisons within studies. See <a href="meta-analysis-clinical-trials.html">meta-analysis</a>.</p>
+    <h2>Which result to believe</h2>
+    <p>The answer depends on the causal structure. If the third variable is a confounder, stratified results are appropriate; if it is affected by treatment, adjusting for it may itself bias results. See <a href="collider-bias.html">collider bias</a>.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team designs stratified analyses that avoid misleading pooled results.</p>
+    <p>These points are general. Confirm approaches with your statistician.</p>
+  <h2>Worked example (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Stratum</th><th>Treatment responders</th><th>Control responders</th></tr></thead><tbody><tr><td>Site A (low risk)</td><td>18 of 20 (90%)</td><td>70 of 80 (87.5%)</td></tr><tr><td>Site B (high risk)</td><td>40 of 80 (50%)</td><td>8 of 20 (40%)</td></tr><tr><td>Pooled</td><td>58 of 100 (58%)</td><td>78 of 100 (78%)</td></tr></tbody></table></div>
+    <p>Treatment does better at both sites, yet worse in the pooled totals, because most treated participants were at the high-risk site.</p>
+    <h2>Reporting</h2>
+    <p>Showing stratum-specific results alongside pooled ones helps readers see imbalance.</p>
+    <h2>Adjusted estimates</h2>
+    <p>Stratified or regression-adjusted estimates combine strata correctly.</p>
+    <h2>Detecting it</h2>
+    <p>Large differences between crude and adjusted estimates are a warning sign.</p>
+    <h2>Safety data</h2>
+    <p>Pooling safety data across studies with different randomization ratios can produce the same problem; study-adjusted methods help.</p>
+    <h2>Teaching value</h2>
+    <p>The paradox is a useful reminder that totals alone can mislead.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="causal-diagrams-dags-confounding.html"><strong>Causal diagrams (DAGs)</strong><span>Choosing confounders with directed acyclic graphs</span></a>
+      <a class="link-card" href="meta-analysis-clinical-trials.html"><strong>Meta-analysis of clinical trials</strong><span>Combining evidence across studies</span></a>
+      <a class="link-card" href="stratified-randomization-minimization.html"><strong>Stratified randomization</strong><span>Stratification and minimization</span></a>
+      <a class="link-card" href="covariate-adjustment-clinical-trials.html"><strong>Covariate adjustment</strong><span>ANCOVA and FDA guidance</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="outlier-handling-clinical-data.html"><strong>Handling Outliers in Clinical Data</strong><span>How to find and handle outliers in clinical trial data</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
