@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analysis Visit Windows and Baseline | InsightBio</title>
+  <meta name="description" content="How the SAP assigns unscheduled and off-schedule assessments to analysis visits using windows, how multiple values in a window are handled and how baseline is defined." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/analysis-visit-windows-baseline.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Analysis Visit Windows and Baseline | InsightBio" />
+  <meta property="og:description" content="How the SAP assigns unscheduled and off-schedule assessments to analysis visits using windows, how multiple values in a window are handled and how baseline is defined." />
+  <meta property="og:url" content="https://insightbio.ai/analysis-visit-windows-baseline.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Analysis Visit Windows and Baseline | InsightBio" />
+  <meta name="twitter:description" content="How the SAP assigns unscheduled and off-schedule assessments to analysis visits using windows, how multiple values in a window are handled and how baseline is defined." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Analysis Visit Windows and Baseline", "item": "https://insightbio.ai/analysis-visit-windows-baseline.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Analysis Visit Windows and Baseline", "description": "How the SAP assigns unscheduled and off-schedule assessments to analysis visits using windows, how multiple values in a window are handled and how baseline is defined.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/analysis-visit-windows-baseline.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Analysis Visit Windows and Baseline</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Analysis Visit Windows and Baseline</h1>
+  <p>Assigning visits and defining baseline in the SAP.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Visits rarely happen exactly on schedule, and unscheduled or repeat assessments add extra values. Analysis visit windows decide which value counts for each planned timepoint, and a clear baseline definition makes change from baseline reproducible.</p>
+    <h2>Example windows (illustrative)</h2>
+    <p>Scheduled visits at Day 1, 15, 29 and 57, with windows split at midpoints between targets:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Analysis visit</th><th>Target day</th><th>Window</th></tr></thead><tbody><tr><td>Baseline</td><td>1</td><td>On or before first dose</td></tr><tr><td>Day 15</td><td>15</td><td>Days 2 to 22</td></tr><tr><td>Day 29</td><td>29</td><td>Days 23 to 43</td></tr><tr><td>Day 57</td><td>57</td><td>Days 44 to 71</td></tr></tbody></table></div>
+    <p>Midpoints: between 15 and 29 is 22; between 29 and 57 is 43. The last window's end is a study choice.</p>
+    <h2>Multiple values in one window</h2>
+    <p>Rules may choose the value closest to the target day, the later value if two are equally close, the worst value (for safety) or the average. The rule should fit the endpoint.</p>
+    <h2>Baseline definition</h2>
+    <p>Baseline is commonly the last non-missing value before first dose. For triplicate ECGs it may be the mean of pre-dose replicates. For crossover designs, a period-specific baseline may be used. See <a href="laboratory-shift-tables.html">laboratory shift tables</a>.</p>
+    <h2>Unscheduled visits</h2>
+    <p>Unscheduled values can be windowed into analysis visits or kept only for worst-case and shift summaries. Listings show all values.</p>
+    <h2>Phase 1 timepoints</h2>
+    <p>In Phase 1, time is often hours after dose. Nominal times are used for summaries and actual times for PK calculations. Allowed deviations from nominal time are defined in the protocol. See <a href="pk-sampling-schedule-design.html">PK sampling</a>.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team writes windowing rules in SAPs and specifications. See <a href="statistical-analysis-plan-guide.html">statistical analysis plans</a>.</p>
+    <p>These points are general. Confirm rules in your SAP.</p>
+  <h2>Change from baseline when baseline is missing</h2>
+    <p>If no pre-dose value exists, change from baseline is missing for that participant. The SAP may allow screening values as baseline if collected within a specified time before dosing.</p>
+    <h2>Worked example (illustrative)</h2>
+    <p>A participant has visits on Day 14 and Day 21. Both fall in the Day 15 window (Days 2 to 22). Under a "closest to target" rule, Day 14 (1 day from target) is used and Day 21 (6 days away) is not used for the by-visit summary, though it still appears in listings and worst-case summaries.</p>
+    <h2>Early termination visits</h2>
+    <p>Early termination assessments are often mapped to the next scheduled analysis visit if within its window, or kept separate.</p>
+    <h2>Windows in ADaM</h2>
+    <p>ADaM datasets carry both the collected visit and the analysis visit (AVISIT), plus flags showing which record is used for analysis (such as ANL01FL).</p>
+    <h2>Sensitivity to rules</h2>
+    <p>For key endpoints, alternative windowing rules can be checked to show results do not depend on the choice.</p>
+    <h2>Communication</h2>
+    <p>TLF footnotes should state the windowing approach so readers understand which values are summarized.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="statistical-analysis-plan-guide.html"><strong>Statistical analysis plan guide</strong><span>Writing a SAP for Phase 2 and 3</span></a>
+      <a class="link-card" href="laboratory-shift-tables.html"><strong>Laboratory shift tables</strong><span>Showing lab changes from baseline</span></a>
+      <a class="link-card" href="statistical-programming-specifications.html"><strong>Statistical programming specifications</strong><span>Dataset and output specs that drive programming</span></a>
+      <a class="link-card" href="partial-date-imputation-study-day.html"><strong>Partial date imputation and study day</strong><span>Handling incomplete dates in analysis datasets</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="individual-participant-data-meta-analysis.html"><strong>Individual Participant Data Meta-Analysis</strong><span>How IPD meta-analysis pools patient-level data from several trials</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
