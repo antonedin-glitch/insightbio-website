@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLRM With Overdose Control (EWOC) | InsightBio</title>
+  <meta name="description" content="How the Bayesian logistic regression model with escalation with overdose control guides oncology dose escalation, how dose recommendations are made, and practical setup." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/blrm-ewoc-dose-escalation.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="BLRM With Overdose Control (EWOC) | InsightBio" />
+  <meta property="og:description" content="How the Bayesian logistic regression model with escalation with overdose control guides oncology dose escalation, how dose recommendations are made, and practical setup." />
+  <meta property="og:url" content="https://insightbio.ai/blrm-ewoc-dose-escalation.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BLRM With Overdose Control (EWOC) | InsightBio" />
+  <meta name="twitter:description" content="How the Bayesian logistic regression model with escalation with overdose control guides oncology dose escalation, how dose recommendations are made, and practical setup." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "BLRM With Overdose Control (EWOC)", "item": "https://insightbio.ai/blrm-ewoc-dose-escalation.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "BLRM With Overdose Control (EWOC)", "description": "How the Bayesian logistic regression model with escalation with overdose control guides oncology dose escalation, how dose recommendations are made, and practical setup.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/blrm-ewoc-dose-escalation.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>BLRM With Overdose Control (EWOC)</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>BLRM With Overdose Control (EWOC)</h1>
+  <p>Model-based escalation that limits overdosing risk.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">The Bayesian logistic regression model (BLRM) links dose to the probability of a dose-limiting toxicity (DLT). Combined with escalation with overdose control (EWOC), it recommends doses that are likely to be in a target toxicity range while limiting the chance of overdosing.</p>
+    <ol class="steps"><li><strong>Model:</strong> log odds of DLT is a linear function of log dose, with two parameters.</li><li><strong>Prior:</strong> built from preclinical data, similar compounds or a weakly informative choice.</li><li><strong>Update:</strong> after each cohort, the posterior of the dose-toxicity curve is updated.</li><li><strong>Intervals:</strong> DLT probability is split into underdosing, target (often 16% to 33%) and excessive toxicity (33% or more).</li><li><strong>EWOC rule:</strong> a dose is allowed only if the posterior probability of excessive toxicity is below a bound, commonly 25%.</li><li><strong>Decision:</strong> among allowed doses, the one with the highest probability of target toxicity is usually recommended, within escalation limits.</li></ol>
+    <h2>Why overdose control matters</h2>
+    <p>Older model-based methods such as the original CRM could recommend large jumps. EWOC directly limits overdose risk and is often combined with a maximum escalation step, such as no more than doubling.</p>
+    <h2>Combinations</h2>
+    <p>Extensions model two drugs with an interaction term, common in oncology combination trials.</p>
+    <h2>Comparison with BOIN and CRM</h2>
+    <p>BOIN is simpler and rule-based; BLRM uses all data through a model and handles combinations and prior information well. See <a href="bayesian-dose-escalation-crm-boin.html">Bayesian dose escalation (CRM, BOIN)</a>.</p>
+    <h2>Practical setup</h2>
+    <p>Simulations under several true dose-toxicity curves show the chance of selecting the right dose and of overdosing. The safety review committee makes the final call each cohort, using model output as one input.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team sets up and runs BLRM designs. See <a href="dose-escalation-schemes.html">dose escalation schemes</a>.</p>
+    <p>These points are general. Confirm designs with regulators.</p>
+  <h2>Prior construction</h2>
+    <p>A common approach sets a prior median DLT rate at a reference dose, with uncertainty wide enough to let early cohorts shift the curve. Mixture priors can combine a weakly informative component with one built from preclinical or historical data, so the model can discount the prior if data conflict.</p>
+    <h2>A typical dose recommendation table</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Dose</th><th>Probability underdosing</th><th>Probability target</th><th>Probability excessive</th><th>EWOC allowed?</th></tr></thead><tbody><tr><td>Lower dose</td><td>High</td><td>Moderate</td><td>Low</td><td>Yes</td></tr><tr><td>Middle dose</td><td>Moderate</td><td>Highest</td><td>Below 25%</td><td>Yes</td></tr><tr><td>Higher dose</td><td>Low</td><td>Moderate</td><td>Above 25%</td><td>No</td></tr></tbody></table></div>
+    <p>These values are illustrative; real tables come from the posterior after each cohort.</p>
+    <h2>Stopping and MTD declaration</h2>
+    <p>The protocol defines when to declare an MTD, for example after a minimum number of patients at a dose with high target probability, and when to stop for safety if even the lowest dose is too toxic.</p>
+    <h2>Backfill and expansion</h2>
+    <p>Many oncology programs add backfill cohorts at doses below the current one to collect more safety, PK and early activity data. These data also update the model. See <a href="fda-project-optimus-dose-optimization.html">Project Optimus</a>.</p>
+    <h2>Software and validation</h2>
+    <p>BLRM is implemented in tools such as the OncoBayes2 R package. Programs and simulations should be validated, and model output for each cohort archived with the committee's decision.</p>
+    <h2>Common pitfalls</h2>
+    <ul class="check-list"><li>Overly confident priors that ignore early data.</li><li>Ignoring late-onset toxicities beyond the DLT window.</li><li>Treating model output as a decision rather than as input to clinical judgment.</li></ul>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="dose-escalation-schemes.html"><strong>Dose escalation schemes</strong><span>SAD, 3+3, BOIN</span></a>
+      <a class="link-card" href="mtd-and-dlt-explained.html"><strong>MTD and DLT</strong><span>Dose limits explained</span></a>
+      <a class="link-card" href="safety-review-committee-phase-1.html"><strong>Safety review committees</strong><span>Dose escalation decisions</span></a>
+      <a class="link-card" href="prior-elicitation-bayesian-trials.html"><strong>Prior elicitation for Bayesian trials</strong><span>Turning expert knowledge into priors</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="negative-control-outcomes-exposures.html"><strong>Negative Control Outcomes and Exposures</strong><span>How negative control outcomes and exposures help detect residual</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>

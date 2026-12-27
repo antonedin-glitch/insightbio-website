@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multi-State Models in Clinical Trials | InsightBio</title>
+  <meta name="description" content="How multi-state models describe transitions between disease states such as response, progression and death, and when they add value over single time-to-event analyses." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/multi-state-models-clinical-trials.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Multi-State Models in Clinical Trials | InsightBio" />
+  <meta property="og:description" content="How multi-state models describe transitions between disease states such as response, progression and death, and when they add value over single time-to-event analyses." />
+  <meta property="og:url" content="https://insightbio.ai/multi-state-models-clinical-trials.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Multi-State Models in Clinical Trials | InsightBio" />
+  <meta name="twitter:description" content="How multi-state models describe transitions between disease states such as response, progression and death, and when they add value over single time-to-event analyses." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Multi-State Models in Clinical Trials", "item": "https://insightbio.ai/multi-state-models-clinical-trials.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Multi-State Models in Clinical Trials", "description": "How multi-state models describe transitions between disease states such as response, progression and death, and when they add value over single time-to-event analyses.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/multi-state-models-clinical-trials.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Multi-State Models in Clinical Trials</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Multi-State Models in Clinical Trials</h1>
+  <p>Following patients through several disease states.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Many diseases involve more than one event: a patient may respond, then progress, then die, or move in and out of hospital. A multi-state model treats each condition as a state and estimates the rate of moving between states, giving a fuller picture than one time-to-event endpoint.</p>
+    <h2>Common structures</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Model</th><th>States</th><th>Example use</th></tr></thead><tbody><tr><td>Competing risks</td><td>Initial state, several absorbing end states</td><td>Death from disease versus other causes</td></tr><tr><td>Illness-death</td><td>Healthy, ill, dead</td><td>Progression then death in oncology</td></tr><tr><td>Progressive</td><td>A sequence of worsening states</td><td>Stages of kidney disease</td></tr><tr><td>Reversible</td><td>States a patient can leave and re-enter</td><td>Hospitalized versus at home</td></tr></tbody></table></div>
+    <h2>What the model estimates</h2>
+    <p>Each arrow between states has a transition hazard. From these, the model gives state occupation probabilities: the chance of being in each state at each time. It can also estimate expected time spent in each state, useful for quality-adjusted and economic analyses.</p>
+    <h2>Relation to familiar endpoints</h2>
+    <p>Progression-free survival combines two transitions (to progression and to death without progression). An illness-death model separates them, showing whether a treatment delays progression, extends survival after progression, or both. Overall survival is the probability of not being in the death state.</p>
+    <h2>Assumptions</h2>
+    <p>The simplest models are Markov: future transitions depend only on the current state, not on how long a patient has been there. Semi-Markov models allow dependence on time in the state. Checking these assumptions matters, especially when transition rates change after entering a state.</p>
+    <h2>Use in health economics</h2>
+    <p>Partitioned survival models are common in cost-effectiveness work, but multi-state models link states more coherently. See <a href="partitioned-survival-models.html">partitioned survival models</a>.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team fits multi-state models for exploratory and economic analyses.</p>
+    <p>These points are general. Confirm methods in your SAP.</p>
+  <h2>Data needed</h2>
+    <p>Multi-state analysis needs the date of every transition, not only the first event. Oncology trials, for example, must keep collecting survival after progression and record subsequent therapies. CRFs and the SAP should be designed with this in mind from the start.</p>
+    <h2>Estimation methods</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Approach</th><th>Notes</th></tr></thead><tbody><tr><td>Aalen-Johansen estimator</td><td>Non-parametric state occupation probabilities, a generalization of Kaplan-Meier</td></tr><tr><td>Cox models per transition</td><td>Covariate and treatment effects on each arrow</td></tr><tr><td>Parametric models</td><td>Allow extrapolation, useful for economic models</td></tr><tr><td>Markov or semi-Markov</td><td>Choice depends on whether time in state matters</td></tr></tbody></table></div>
+    <h2>Interpreting treatment effects</h2>
+    <p>A treatment may reduce the hazard of progression but not change survival after progression. Multi-state results can show this pattern, which a single PFS hazard ratio hides. Presenting stacked plots of state occupation over time makes results intuitive.</p>
+    <h2>Example settings</h2>
+    <ul class="check-list"><li><strong>Oncology:</strong> response, progression, death, with transitions after subsequent therapy.</li><li><strong>Transplant:</strong> engraftment, graft-versus-host disease, relapse, death.</li><li><strong>Chronic kidney disease:</strong> eGFR stages, dialysis, death.</li><li><strong>Infectious disease:</strong> infection, hospitalization, recovery, readmission.</li></ul>
+    <h2>Software</h2>
+    <p>R packages such as mstate, msm and flexsurv, and SAS PHREG with counting-process data, support these models. Data must be restructured into one row per possible transition per patient.</p>
+    <h2>Limitations</h2>
+    <p>Many transitions with few events lead to unstable estimates. Simplify the state structure to what the data and question support, and pre-specify it.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="competing-risks-analysis.html"><strong>Competing risks</strong><span>When another event prevents the one of interest</span></a>
+      <a class="link-card" href="survival-analysis-clinical-trials.html"><strong>Survival analysis in trials</strong><span>Kaplan-Meier, hazard ratios, censoring</span></a>
+      <a class="link-card" href="partitioned-survival-models.html"><strong>Partitioned survival models</strong><span>Oncology economic models from trial curves</span></a>
+      <a class="link-card" href="recurrent-event-analysis.html"><strong>Recurrent event analysis</strong><span>Counting every event, not just the first</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="delta-adjusted-pattern-mixture-models.html"><strong>Delta-Adjusted Pattern Mixture Models</strong><span>How delta-adjusted pattern mixture models test missing-not-at-random</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
