@@ -70,9 +70,9 @@
     <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
     <p class="lead">Continuous biomarkers are often turned into positive or negative results for patient selection or diagnosis. Choosing the cut-off is a trade-off between sensitivity and specificity. The ROC curve displays that trade-off across all possible cut-offs.</p>
     <h3>The Youden index</h3>
-    <p>The Youden index J equals sensitivity plus specificity minus 1. The cut-off maximizing J treats false positives and false negatives as equally costly.</p>
+    <p>The Youden index J equals sensitivity plus specificity minus 1. The cut-off maximizing J gives equal weight to sensitivity and specificity. That is not the same as treating each false positive and false negative as equally costly: when prevalence is not 50%, the cut-off that minimizes total misclassification also depends on prevalence. For example (illustrative), at 10% prevalence the middle cut-off below misclassifies 0.1 times 0.25 plus 0.9 times 0.20 = 20.5% of patients, while the high cut-off misclassifies 0.1 times 0.45 plus 0.9 times 0.08 = 11.7%.</p>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Cut-off</th><th>Sensitivity</th><th>Specificity</th><th>Youden J</th></tr></thead><tbody><tr><td>Low</td><td>0.85</td><td>0.60</td><td>0.45</td></tr><tr><td>Middle</td><td>0.75</td><td>0.80</td><td>0.55</td></tr><tr><td>High</td><td>0.55</td><td>0.92</td><td>0.47</td></tr></tbody></table></div>
-    <p>In this illustrative table, the middle cut-off maximizes J. If missing a case is much worse than a false alarm, a lower cut-off may be preferred despite a lower J.</p>
+    <p>In this illustrative table, the middle cut-off maximizes J. Cost-optimal cut-offs depend on both prevalence and the relative harm of each error: if missing a case is much worse than a false alarm, a lower cut-off may be preferred despite a lower J.</p>
     <h3>Data-driven cut-offs are optimistic</h3>
     <p>Choosing the cut-off that looks best in one dataset overestimates its performance, much like overfitting. Performance should be confirmed in independent data or estimated with cross-validation or bootstrap correction.</p>
     <h3>Cut-offs for trial enrichment</h3>
