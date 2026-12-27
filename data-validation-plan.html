@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Validation Plan | InsightBio</title>
+  <meta name="description" content="What a data validation plan contains: programmed edit checks, manual listing reviews, external data reconciliation and query wording, and how it is written, tested and maintained." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/data-validation-plan.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Data Validation Plan | InsightBio" />
+  <meta property="og:description" content="What a data validation plan contains: programmed edit checks, manual listing reviews, external data reconciliation and query wording, and how it is written, tested and maintained." />
+  <meta property="og:url" content="https://insightbio.ai/data-validation-plan.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Data Validation Plan | InsightBio" />
+  <meta name="twitter:description" content="What a data validation plan contains: programmed edit checks, manual listing reviews, external data reconciliation and query wording, and how it is written, tested and maintained." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Data Validation Plan", "item": "https://insightbio.ai/data-validation-plan.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Data Validation Plan", "description": "What a data validation plan contains: programmed edit checks, manual listing reviews, external data reconciliation and query wording, and how it is written, tested and maintained.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/data-validation-plan.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Data Validation Plan</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Data Validation Plan</h1>
+  <p>Specifying edit checks and manual reviews.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">The data validation plan (DVP), also called the edit check specification, lists every check applied to study data: what it tests, when it fires and what query text the site sees. It turns the data management plan's cleaning strategy into exact rules.</p>
+    <ol class="steps"><li><strong>Programmed edit checks</strong> in the EDC, fired at entry.</li><li><strong>Offline checks</strong> run as listings across forms or visits.</li><li><strong>Manual review</strong> by data managers and medical reviewers.</li><li><strong>External data checks</strong> against lab, PK and other vendor data.</li><li><strong>Query text</strong> for each check, written clearly for sites.</li></ol>
+    <h2>What a check entry includes</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Element</th><th>Example</th></tr></thead><tbody><tr><td>Check ID</td><td>AE_010</td></tr><tr><td>Forms and fields</td><td>AE start date, informed consent date</td></tr><tr><td>Logic</td><td>AE start date before consent date</td></tr><tr><td>Query text</td><td>"AE start date is before consent date. Please verify."</td></tr><tr><td>Type</td><td>Programmed, soft query</td></tr><tr><td>Priority</td><td>Critical data</td></tr></tbody></table></div>
+    <h2>Focusing on critical data</h2>
+    <p>Not every field needs many checks. Risk-based approaches concentrate checks on data that affect primary endpoints and safety. See <a href="data-review-plan.html">data review plan</a>.</p>
+    <h2>Writing good query text</h2>
+    <p>Queries should state the issue neutrally and not suggest an answer, which could bias data. Clear text reduces repeat queries.</p>
+    <h2>Testing</h2>
+    <p>Each check is tested with data that should and should not fire it, documented in UAT. See <a href="edit-checks-uat-edc.html">edit checks and UAT</a>.</p>
+    <h2>Maintenance</h2>
+    <p>Checks are revised after amendments and when false positives annoy sites. Each version of the DVP is controlled.</p>
+    <h2>Relationship to the DMP</h2>
+    <p>The <a href="data-management-plan-guide.html">data management plan</a> describes overall processes; the DVP lists the detailed checks.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="clinical-data-management.html">data management</a> team writes and programs validation plans for each study.</p>
+    <p>These points are general. Confirm processes in your data management plan.</p>
+  <h2>Example checks (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>ID</th><th>Logic</th><th>Query text</th></tr></thead><tbody><tr><td>VS_005</td><td>Systolic BP outside 70 to 220 mmHg</td><td>"Value outside expected range. Please confirm."</td></tr><tr><td>EX_002</td><td>Dose date after end of study date</td><td>"Dose date after end of study. Please review."</td></tr><tr><td>CM_008</td><td>Start date after stop date</td><td>"Start date after stop date. Please correct."</td></tr></tbody></table></div>
+    <h2>Hard versus soft checks</h2>
+    <p>Hard checks prevent saving invalid data, such as impossible dates. Soft checks raise queries but allow entry. Overusing hard checks can block legitimate unusual values.</p>
+    <h2>Cross-form checks</h2>
+    <p>Many important checks span forms, such as AE and conmed consistency, and are run offline if the EDC cannot program them.</p>
+    <h2>Reusable libraries</h2>
+    <p>Standard checks for common forms speed setup. See <a href="clinical-metadata-repository-standards-library.html">metadata repositories</a>.</p>
+    <h2>Metrics</h2>
+    <p>Firing rates by check identify noisy checks to refine.</p>
+    <h2>Sign-off</h2>
+    <p>Data management, clinical and statistics sign the DVP before go-live.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="edit-checks-uat-edc.html"><strong>Edit checks and UAT in EDC</strong><span>Building a database that catches errors</span></a>
+      <a class="link-card" href="data-management-plan-guide.html"><strong>Data management plan guide</strong><span>Writing a DMP for Phase 2 and 3</span></a>
+      <a class="link-card" href="data-review-plan.html"><strong>Data review plan</strong><span>Who reviews which data, and when</span></a>
+      <a class="link-card" href="query-management-clinical-data.html"><strong>Query management</strong><span>Cleaning data</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="mcnemar-test-paired-binary-data.html"><strong>McNemar&#x27;s Test for Paired Binary Data</strong><span>How McNemar&#x27;s test compares paired yes/no outcomes such as before</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
