@@ -95,6 +95,16 @@
     <p>BE studies use crossover designs and sample size based on intra-subject CV and the 80% to 125% limits. Two-stage designs can update the CV estimate. See <a href="two-stage-adaptive-bioequivalence.html">two-stage BE</a>.</p>
     <h2>Practical notes</h2>
     <p>Round up to a multiple of the number of sequences so each sequence has equal numbers. Add dropouts and consider extra participants for safety cohorts if relevant.</p>
+    <h2>Sensitivity of sample size to within-subject SD (illustrative)</h2>
+    <p>Using the same assumptions as the worked example (difference of 4, two-sided 5% significance, 80% power, normal approximation), the total number of patients changes quickly with the within-subject SD.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Within-subject SD</th><th>Approximate total patients</th><th>Rounded for two sequences</th></tr></thead><tbody><tr><td>3</td><td>about 9</td><td>10</td></tr><tr><td>4</td><td>about 16</td><td>16</td></tr><tr><td>5</td><td>about 25</td><td>26</td></tr><tr><td>6</td><td>about 36</td><td>36</td></tr></tbody></table></div>
+    <p>Because sample size scales with the variance, a 20% higher SD needs roughly 44% more patients. Using a conservative SD estimate protects against an underpowered study.</p>
+    <h2>Adding dropouts</h2>
+    <p>If 15% of patients are expected to drop out before completing both periods, 26 completers need about 26 divided by 0.85, or about 31, enrolled patients, rounded up to 32 for equal sequences.</p>
+    <h2>Uncertainty in the variance estimate</h2>
+    <p>SD estimates from small earlier studies are imprecise. Some teams use the upper confidence limit of the SD, or plan a blinded sample size re-estimation at an interim point, to reduce the risk of an underpowered crossover.</p>
+    <h2>Binary and other endpoints</h2>
+    <p>For binary outcomes, sample size depends on the proportion of discordant pairs rather than overall response rates. Count and time-to-event outcomes in crossovers need specialized methods and are usually planned with simulation.</p>
   </div>
 </section>
 
