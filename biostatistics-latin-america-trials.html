@@ -84,6 +84,27 @@
     <p>These points are general. Confirm statistical plans with regulators and your team.</p>
   <h2>Example regional summary (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Region</th><th>n</th><th>Treatment difference (95% CI)</th></tr></thead><tbody><tr><td>United States</td><td>300</td><td>-2.8 (-4.4, -1.2)</td></tr><tr><td>Latin America</td><td>200</td><td>-3.2 (-5.2, -1.2)</td></tr><tr><td>Overall</td><td>500</td><td>-3.0 (-4.2, -1.8)</td></tr></tbody></table></div>
+    <h2>Where regional questions come from</h2>
+    <p>When a US-sponsored study adds sites in Brazil, Mexico, Colombia, Argentina or Panama, the statistical questions are rarely about exotic methods. They are about whether the population, the standard of care and the way outcomes are measured are similar enough that pooling makes sense. ICH E17 (general principles for multi-regional clinical trials) asks sponsors to think about this at the design stage, not after unblinding. A short regional section in the protocol and the SAP usually covers it.</p>
+    <h2>Intrinsic and extrinsic factors to review</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Factor type</th><th>Examples to check</th><th>Why it matters for the analysis</th></tr></thead><tbody><tr><td>Intrinsic</td><td>Body weight, genetics relevant to metabolism, age profile</td><td>Can change exposure and response</td></tr><tr><td>Extrinsic</td><td>Background therapy, diet, access to care, diagnostic practice</td><td>Can change the control arm and event rates</td></tr><tr><td>Measurement</td><td>Translated questionnaires, local lab methods, rater training</td><td>Can add noise or bias to endpoints</td></tr><tr><td>Operational</td><td>Visit windows, retention, data entry timing</td><td>Can change missing data patterns</td></tr></tbody></table></div>
+    <p>Not every factor needs its own analysis. The point is to show that the team looked, and to pre-specify which factors enter the model as covariates or strata.</p>
+    <h2>Pre-specifying region in the SAP</h2>
+    <p>A practical SAP section for a trial with Latin American sites usually states:</p>
+    <ul class="check-list"><li>How region is defined (for example, United States vs Latin America, or by country when enrollment allows).</li><li>Whether region is a stratification factor at randomization and a covariate in the primary model.</li><li>The regional consistency analysis, with a forest plot of the treatment effect by region.</li><li>That consistency analyses are descriptive unless the trial was sized for them.</li><li>How small countries are pooled so that no stratum is nearly empty.</li></ul>
+    <p>Writing this down before unblinding protects the sponsor from questions about post hoc subgroup choices.</p>
+    <h2>Consistency is not significance in each region</h2>
+    <p>A common misunderstanding is that each region must show a statistically significant effect. Most trials are not powered for that. ICH E17 instead discusses whether the regional estimates are consistent with the overall effect, for example whether the regional point estimate keeps the same direction and falls within a reasonable range. The example table above shows the kind of summary that answers this question; it is illustrative, not data from a real study.</p>
+    <h2>Estimands and intercurrent events</h2>
+    <p>Under ICH E9(R1), the estimand defines what treatment effect the trial is trying to measure and how events such as rescue medication or treatment discontinuation are handled. These events can occur at different rates by region if rescue therapies or follow-up practices differ. The statistician should check that the chosen strategy (treatment policy, hypothetical, composite and so on) still makes sense across all participating countries.</p>
+    <h2>Missing data and retention</h2>
+    <p>Retention patterns can differ between regions because of travel distance, work schedules or site experience. The SAP should name the primary method for missing data, the sensitivity analyses, and any region-specific checks. During the study, blinded data review can flag sites or countries where missed visits cluster, so that operational fixes happen early.</p>
+    <h2>Translated instruments</h2>
+    <p>Patient-reported outcomes, diaries and clinician scales used in Spanish or Portuguese should come from a documented linguistic validation process. Where enough data exist, measurement invariance can be checked by comparing item behavior across language versions. If this is not feasible, the limitation is stated in the SAP and the CSR.</p>
+    <h2>Statistical monitoring across sites</h2>
+    <p>Central statistical monitoring compares distributions of key variables across sites and countries, such as visit dates, vital signs or digit preference in blood pressure. Outlying patterns are reviewed with monitors rather than treated as proof of a problem. This fits the risk-based approach of ICH E6(R3).</p>
+    <h2>Deliverables a sponsor can expect</h2>
+    <ul class="check-list"><li>Regional section of the protocol and SAP, reviewed by the study statistician.</li><li>Randomization specification with region strata where justified.</li><li>Table shells that include regional subgroup outputs.</li><li>Blinded data review findings by site and country.</li><li>Final regional consistency outputs in CDISC ADaM datasets, ready for submission.</li></ul>
   </div>
 </section>
 
