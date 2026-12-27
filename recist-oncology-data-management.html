@@ -91,6 +91,22 @@
     <div class="table-wrap"><table class="compare"><thead><tr><th>Check</th><th>Logic</th></tr></thead><tbody><tr><td>Sum mismatch</td><td>Recorded sum differs from lesion total</td></tr><tr><td>Missing lesion</td><td>Target lesion not assessed at visit</td></tr><tr><td>Response conflict</td><td>PR recorded with new lesion</td></tr></tbody></table></div>
     <h2>Imaging logistics</h2>
     <p>Scans must be collected on schedule, de-identified and sent to the central reader. Tracking scan receipt and quality against the visit schedule prevents gaps in efficacy data.</p>
+    <h2>RECIST response rules that drive edit checks</h2>
+    <p>RECIST 1.1 defines response categories using changes in the sum of target lesion diameters and the status of non-target and new lesions. Data management uses these rules to build checks that compare recorded responses with lesion data.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Category (RECIST 1.1, summarized)</th><th>Target lesion rule</th><th>Data checks</th></tr></thead><tbody><tr><td>Complete response</td><td>Disappearance of all target lesions; pathological lymph nodes reduced to short axis below 10 mm</td><td>All target lesions recorded, nodes measured on short axis</td></tr><tr><td>Partial response</td><td>At least a 30 percent decrease in sum of diameters from baseline</td><td>Baseline sum available, percent change derived</td></tr><tr><td>Progressive disease</td><td>At least a 20 percent increase from the smallest sum on study, with an absolute increase of at least 5 mm, or new lesions</td><td>Nadir sum tracked across visits</td></tr><tr><td>Stable disease</td><td>Neither sufficient shrinkage nor sufficient increase</td><td>Derived from the above</td></tr></tbody></table></div>
+    <p>Confirm the exact criteria and version in the protocol.</p>
+    <h2>Tracking the nadir</h2>
+    <p>Progression is judged against the smallest sum recorded on study, not only against baseline. Derivations must keep track of the nadir at each visit. Errors in a single visit's sum can change the nadir and therefore later response calls.</p>
+    <h2>Confirmation of response</h2>
+    <p>Some protocols require confirmation of complete or partial response at a later assessment. Data management and programming need rules for which visits confirm a response and how unconfirmed responses are reported.</p>
+    <h2>Handling not evaluable assessments</h2>
+    <p>If some target lesions are not assessed at a visit, the overall response may be not evaluable unless progression is clear. Recording reasons for missing lesion assessments supports correct derivation and helps sites avoid gaps.</p>
+    <h2>Site versus central assessments</h2>
+    <p>When both investigator and central assessments exist, analysis plans state which is primary. Discrepancies, especially in progression dates, are reviewed. Large discordance rates may prompt additional site training.</p>
+    <h2>Multi-country imaging logistics</h2>
+    <p>Trials with sites in the US and Latin America need consistent imaging protocols, scan schedules and de-identification. Tracking scan receipt by site and visit allows quick follow-up on missing or poor-quality scans.</p>
+    <h2>Example derivation issue (illustrative)</h2>
+    <p>A site records partial response, but the derived percent change from baseline is only 22 percent. The data management check flags the mismatch; on review, one lesion measurement was entered incorrectly. After correction, the derived and recorded responses agree.</p>
   </div>
 </section>
 <section class="bg-light">
