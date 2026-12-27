@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clean Patient Tracking | InsightBio</title>
+  <meta name="description" content="How data management teams track which participants&#x27; data are fully cleaned, define clean status, measure progress toward database lock and focus effort where it matters." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/clean-patient-tracking-data-cleaning.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Clean Patient Tracking | InsightBio" />
+  <meta property="og:description" content="How data management teams track which participants&#x27; data are fully cleaned, define clean status, measure progress toward database lock and focus effort where it matters." />
+  <meta property="og:url" content="https://insightbio.ai/clean-patient-tracking-data-cleaning.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Clean Patient Tracking | InsightBio" />
+  <meta name="twitter:description" content="How data management teams track which participants&#x27; data are fully cleaned, define clean status, measure progress toward database lock and focus effort where it matters." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Clean Patient Tracking", "item": "https://insightbio.ai/clean-patient-tracking-data-cleaning.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Clean Patient Tracking", "description": "How data management teams track which participants' data are fully cleaned, define clean status, measure progress toward database lock and focus effort where it matters.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/clean-patient-tracking-data-cleaning.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Clean Patient Tracking</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Clean Patient Tracking</h1>
+  <p>Planning and measuring data cleaning toward lock.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Database lock happens only when every participant's data are complete, reviewed and query-free. Clean patient tracking makes this visible early, so teams can see which participants are clean, which are close and what is blocking the rest.</p>
+    <h2>Defining "clean"</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Criterion</th><th>Example</th></tr></thead><tbody><tr><td>All expected forms entered</td><td>No missing pages for completed visits</td></tr><tr><td>No open queries</td><td>All queries answered and closed</td></tr><tr><td>SDV complete where required</td><td>Per monitoring plan</td></tr><tr><td>Medical review done</td><td>Coding and listing review complete</td></tr><tr><td>External data reconciled</td><td>Lab, PK, ECG, IRT</td></tr><tr><td>Investigator signature</td><td>Casebook signed</td></tr></tbody></table></div>
+    <p>The data management plan defines the criteria. See <a href="data-management-plan-guide.html">data management plan</a>.</p>
+    <h2>Tracking</h2>
+    <p>A tracker lists each participant with status for each criterion, updated from EDC reports. Dashboards show percentage clean by site and over time.</p>
+    <h2>Rolling cleaning</h2>
+    <p>Cleaning continuously during the study, rather than in a rush before lock, shortens time from last visit to lock. Targets such as a percentage of participants clean within a set time after their last visit help.</p>
+    <h2>Prioritization</h2>
+    <p>Participants needed for interim analyses, DMC reviews or dose escalation decisions are cleaned first. See <a href="data-review-plan.html">data review plan</a>.</p>
+    <h2>Common blockers</h2>
+    <p>Unresolved queries at a few sites, late external data, missing signatures and coding questions often hold up lock.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="clinical-data-management.html">data management</a> team runs clean patient tracking for US sponsors across Latin America and the US. See <a href="database-lock-process.html">database lock</a>.</p>
+    <p>These points are general. Confirm criteria in your data management plan.</p>
+  <h2>Example tracker columns (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Participant</th><th>Forms complete</th><th>Open queries</th><th>SDV</th><th>Coding</th><th>External data</th><th>Signed</th><th>Clean</th></tr></thead><tbody><tr><td>101-001</td><td>Yes</td><td>0</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><td>101-002</td><td>Yes</td><td>2</td><td>Yes</td><td>Yes</td><td>Pending lab</td><td>No</td><td>No</td></tr></tbody></table></div>
+    <h2>Metrics</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Metric</th><th>Use</th></tr></thead><tbody><tr><td>Percentage clean overall</td><td>Lock readiness</td></tr><tr><td>Percentage clean within set days of last visit</td><td>Cleaning speed</td></tr><tr><td>Queries per participant outstanding</td><td>Site focus</td></tr><tr><td>Days to query resolution</td><td>Site performance</td></tr></tbody></table></div>
+    <h2>Communication with sites</h2>
+    <p>Site-specific lists of what remains for each participant help coordinators work efficiently, especially near lock.</p>
+    <h2>Soft lock</h2>
+    <p>Some teams soft lock participants once clean, preventing further changes without data management approval and reducing re-cleaning.</p>
+    <h2>Lock planning</h2>
+    <p>Working backward from the planned lock date sets cleaning milestones. See <a href="phase-1-planning-backward-timeline.html">backward planning</a>.</p>
+    <h2>Tools</h2>
+    <p>EDC reports, data warehouses and dashboards automate tracking, reducing manual spreadsheets.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="database-lock-process.html"><strong>Database lock</strong><span>From last visit to lock</span></a>
+      <a class="link-card" href="data-management-plan-guide.html"><strong>Data management plan guide</strong><span>Writing a DMP for Phase 2 and 3</span></a>
+      <a class="link-card" href="data-review-plan.html"><strong>Data review plan</strong><span>Who reviews which data, and when</span></a>
+      <a class="link-card" href="query-management-clinical-data.html"><strong>Query management</strong><span>Cleaning data</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="adverse-event-data-cleaning.html"><strong>Adverse Event Data Cleaning</strong><span>How adverse event data are collected and cleaned in EDC</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
