@@ -96,6 +96,17 @@
     <p>TRIPOD guidelines describe how to report model development and validation.</p>
     <h2>Machine learning models</h2>
     <p>Tuning hyperparameters requires nested cross-validation so tuning does not leak into validation.</p>
+    <h2>Comparing validation approaches</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Approach</th><th>How it works</th><th>Main drawback</th></tr></thead><tbody><tr><td>Split sample</td><td>Develop on one part, test on the rest</td><td>Wastes data and gives unstable estimates in small samples</td></tr><tr><td>K-fold cross-validation</td><td>Rotate which fold is held out</td><td>Results vary with fold assignment unless repeated</td></tr><tr><td>Bootstrap optimism correction</td><td>Refit in resamples, test on original data</td><td>Needs the full modeling process to be scripted</td></tr><tr><td>Temporal validation</td><td>Develop on early patients, test on later ones</td><td>Partly external, but needs enough later data</td></tr></tbody></table></div>
+    <p>Bootstrap optimism correction is often preferred for small and medium datasets because every observation is used for both development and validation.</p>
+    <h2>Why split-sample validation is often discouraged</h2>
+    <p>Randomly splitting a dataset produces two samples from the same population, so it tests little beyond chance variation while reducing the data available to build the model. With modest sample sizes, both the model and the validation estimate become less reliable.</p>
+    <h2>Validating survival models</h2>
+    <p>For time-to-event outcomes, discrimination is summarized with Harrell's C or time-dependent AUC, and calibration is checked at specific time points, such as predicted versus observed survival at two years. Censoring must be handled in both measures.</p>
+    <h2>Shrinkage after validation</h2>
+    <p>If the optimism-corrected calibration slope is below 1, coefficients can be shrunk toward zero by that factor so predictions are less extreme. Penalized regression achieves a similar effect during model fitting.</p>
+    <h2>Documenting validation for regulators and journals</h2>
+    <p>The SAP or analysis report should state the validation method, number of resamples or folds, which steps were repeated in each resample, and the performance measures reported, so results can be reproduced.</p>
   </div>
 </section>
 

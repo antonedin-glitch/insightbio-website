@@ -93,6 +93,16 @@
     <p>Varying window lengths and positions tests robustness. Case-time-control analysis checks for time trends.</p>
     <h2>Reporting</h2>
     <p>Report window definitions, discordant pair counts, odds ratios and confidence intervals.</p>
+    <h2>How self-controlled designs compare with classic designs</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Design</th><th>Comparison</th><th>Controls for</th></tr></thead><tbody><tr><td>Cohort</td><td>Exposed versus unexposed people</td><td>Measured confounders only</td></tr><tr><td>Case-control</td><td>Cases versus non-case controls</td><td>Measured confounders only</td></tr><tr><td>Case-crossover</td><td>Hazard window versus control windows in each case</td><td>Stable person-level factors</td></tr><tr><td>Self-controlled case series</td><td>Event rates in risk versus baseline periods</td><td>Stable person-level factors</td></tr></tbody></table></div>
+    <h2>Time-varying confounding</h2>
+    <p>Self-matching removes stable factors such as genetics and chronic conditions, but not factors that change between windows. For example, an acute illness can lead both to a new medication and to the outcome. Adjusting for time-varying covariates or choosing windows carefully reduces this bias.</p>
+    <h2>Measuring exposure in pharmacy and claims data</h2>
+    <p>Dispensing records show when a drug was supplied, not exactly when it was taken. Exposure windows are often derived from days' supply, with assumptions about adherence and grace periods. These assumptions should be pre-specified and tested in sensitivity analyses.</p>
+    <h2>Bidirectional designs</h2>
+    <p>Some studies place control windows both before and after the event to address time trends. This only works if the event does not change later exposure, which is often not true for serious events that lead to treatment changes.</p>
+    <h2>When to choose another design</h2>
+    <p>If the exposure is long-lasting, the outcome develops slowly, or exposure is strongly tied to the outcome's early symptoms, a cohort design or SCCS may answer the question better.</p>
   </div>
 </section>
 
