@@ -84,6 +84,19 @@
     <p>These points are general. Confirm timelines with your team.</p>
   <h2>Example start-up timeline (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Week</th><th>Activity</th></tr></thead><tbody><tr><td>1-2</td><td>Protocol review, CRF specs</td></tr><tr><td>3-5</td><td>Build and edit checks</td></tr><tr><td>6-7</td><td>UAT and fixes</td></tr><tr><td>8</td><td>Go-live and training</td></tr></tbody></table></div>
+    <h2>What drives the start-up timeline</h2>
+    <p>Start-up length depends less on the EDC system than on decisions. A final protocol, an agreed list of external data vendors and fast sponsor review of specifications shorten the timeline more than any technical shortcut.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Driver</th><th>Effect on timeline</th><th>How to manage</th></tr></thead><tbody><tr><td>Protocol stability</td><td>Changes after build cause rework</td><td>Lock the visit schedule and assessments before CRF design</td></tr><tr><td>Number of forms and checks</td><td>More forms, more build and testing</td><td>Collect only what the protocol needs</td></tr><tr><td>External data sources</td><td>Each needs a transfer agreement and test file</td><td>Identify vendors at kick-off</td></tr><tr><td>Review cycles</td><td>Slow approvals delay each step</td><td>Agree review times and named reviewers</td></tr><tr><td>Languages</td><td>Translations add steps</td><td>Start translation once labels are frozen</td></tr><tr><td>Randomization and IRT</td><td>Integration testing needed</td><td>Plan joint testing with the IRT vendor</td></tr></tbody></table></div>
+    <h2>Designing for the analysis</h2>
+    <p>Good start-up keeps the end in mind. When CRFs are designed with the SDTM structure and the statistical analysis plan in view, programming later is simpler and fewer derivations rely on free text. A statistician's review of the CRF specification catches missing variables, such as the time of an assessment needed for an endpoint window.</p>
+    <h2>Edit check strategy</h2>
+    <p>Not every possible check is worth programming. Checks on critical data, such as eligibility, dosing, primary endpoints and serious adverse events, give most of the value. Lower-priority checks can be handled by listings review. This keeps build time short and avoids flooding sites with queries on minor issues.</p>
+    <h2>User acceptance testing</h2>
+    <p>UAT confirms that the database works as specified. Testers follow scripts that enter both valid and invalid data, check that edit checks fire correctly, confirm visit and form logic, and verify user roles. Findings are logged, fixed and retested. Signed UAT records are kept in the TMF as evidence of validation.</p>
+    <h2>Site and user readiness</h2>
+    <p>Before go-live, site users need accounts, training and short guides in their language. Sponsor and CRO users need the right roles. A short practice environment helps coordinators learn the system without creating test data in production.</p>
+    <h2>Go-live checklist</h2>
+    <ul class="check-list"><li>Final CRF and edit check specifications approved.</li><li>UAT completed with all critical findings resolved.</li><li>Data management plan and completion guidelines approved.</li><li>Data transfer agreements signed with external vendors.</li><li>Users trained and accounts active.</li><li>Production database released and documented.</li></ul>
   </div>
 </section>
 
