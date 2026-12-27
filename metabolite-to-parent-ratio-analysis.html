@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Metabolite-to-Parent Ratio Analysis | InsightBio</title>
+  <meta name="description" content="How metabolite-to-parent exposure ratios are calculated on a molar basis, used for MIST assessments, DDI phenotyping and pharmacogenetic interpretation in Phase 1." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/metabolite-to-parent-ratio-analysis.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Metabolite-to-Parent Ratio Analysis | InsightBio" />
+  <meta property="og:description" content="How metabolite-to-parent exposure ratios are calculated on a molar basis, used for MIST assessments, DDI phenotyping and pharmacogenetic interpretation in Phase 1." />
+  <meta property="og:url" content="https://insightbio.ai/metabolite-to-parent-ratio-analysis.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Metabolite-to-Parent Ratio Analysis | InsightBio" />
+  <meta name="twitter:description" content="How metabolite-to-parent exposure ratios are calculated on a molar basis, used for MIST assessments, DDI phenotyping and pharmacogenetic interpretation in Phase 1." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Metabolite-to-Parent Ratio Analysis", "item": "https://insightbio.ai/metabolite-to-parent-ratio-analysis.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Metabolite-to-Parent Ratio Analysis", "description": "How metabolite-to-parent exposure ratios are calculated on a molar basis, used for MIST assessments, DDI phenotyping and pharmacogenetic interpretation in Phase 1.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/metabolite-to-parent-ratio-analysis.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Metabolite-to-Parent Ratio Analysis</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Metabolite-to-Parent Ratio Analysis</h1>
+  <p>Comparing metabolite and parent exposure.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Measuring metabolites alongside the parent drug shows how a drug is processed. The ratio of metabolite to parent exposure supports safety assessments of metabolites, interpretation of drug interactions and phenotype differences.</p>
+    <h2>Calculating the ratio</h2>
+    <p>Ratios should be calculated on a molar basis, because metabolites have different molecular weights:</p>
+    <p>Molar ratio = (AUC metabolite ÷ MW metabolite) ÷ (AUC parent ÷ MW parent)</p>
+    <h2>Uses</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Use</th><th>Question</th></tr></thead><tbody><tr><td>Metabolite safety (MIST)</td><td>Is a metabolite present at significant levels compared with total drug-related exposure?</td></tr><tr><td>DDI studies</td><td>Does an inhibitor change the ratio, confirming the pathway?</td></tr><tr><td>Pharmacogenetics</td><td>Do poor metabolizers have lower ratios?</td></tr><tr><td>Formulation</td><td>Does first-pass metabolism differ by route?</td></tr></tbody></table></div>
+    <h2>MIST context</h2>
+    <p>FDA and ICH guidance address human metabolites that exceed a threshold share of total drug-related exposure, commonly cited as 10% at steady state, and whether nonclinical species covered them. See <a href="active-metabolites-mist.html">active metabolites and MIST</a>.</p>
+    <h2>Assay considerations</h2>
+    <p>Metabolites need validated assays, and reference standards may not exist early in development. Semi-quantitative methods are sometimes used first.</p>
+    <h2>Statistical analysis</h2>
+    <p>Ratios are log-normally distributed in many cases. Geometric means and CVs summarize them, and comparisons between conditions use log-scale models. See <a href="drug-drug-interaction-studies.html">DDI studies</a>.</p>
+    <h2>Urine data</h2>
+    <p>Metabolite amounts in urine add information on elimination pathways. See <a href="urine-pk-collection.html">urine PK collection</a>.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our PK team calculates and analyzes metabolite ratios in Phase 1 studies at our unit in Panama.</p>
+    <p>These points are general. Confirm thresholds with current guidance.</p>
+  <h2>Worked example (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Analyte</th><th>AUC (ng·h/mL)</th><th>Molecular weight</th><th>AUC ÷ MW</th></tr></thead><tbody><tr><td>Parent</td><td>1,000</td><td>400</td><td>2.50</td></tr><tr><td>Metabolite</td><td>600</td><td>380</td><td>1.58</td></tr></tbody></table></div>
+    <p>Molar ratio = 1.58 ÷ 2.50 = 0.63.</p>
+    <h2>Mass versus molar ratios</h2>
+    <p>Mass ratios (600 ÷ 1,000 = 0.60 here) differ from molar ratios when molecular weights differ. Reports should state which is used.</p>
+    <h2>Multiple metabolites</h2>
+    <p>When several metabolites are measured, each ratio is reported, and total drug-related exposure may need radiolabeled data.</p>
+    <h2>Time dependence</h2>
+    <p>Ratios after single doses may differ from steady state, especially for metabolites with long half-lives.</p>
+    <h2>Individual variation</h2>
+    <p>Wide ranges in ratios may point to genetic or interaction effects worth investigating.</p>
+    <h2>Regulatory reporting</h2>
+    <p>Metabolite data appear in clinical pharmacology sections of submissions.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="active-metabolites-mist.html"><strong>Metabolites in safety testing</strong><span>MIST and the 10% rule</span></a>
+      <a class="link-card" href="drug-drug-interaction-studies.html"><strong>DDI studies</strong><span>CYP and transporter studies</span></a>
+      <a class="link-card" href="cyp-inhibition-and-induction.html"><strong>CYP inhibition and induction</strong><span>DDI basics</span></a>
+      <a class="link-card" href="urine-pk-collection.html"><strong>Urine PK collection</strong><span>Renal excretion data</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="complete-case-analysis-missing-covariates.html"><strong>Complete-Case Analysis and Missing Covariates</strong><span>When complete-case analysis is acceptable, why missing baseline</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
