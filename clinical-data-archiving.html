@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Clinical Data Archiving After Database Lock | InsightBio</title>
+  <title>Clinical Data Archiving and Retention After Lock | InsightBio</title>
   <meta name="description" content="Archiving trial data: what to archive, formats for long-term readability, site copies of eCRF data, retention periods, access control and decommissioning EDC." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://insightbio.ai/clinical-data-archiving.html" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="InsightBio" />
-  <meta property="og:title" content="Clinical Data Archiving After Database Lock | InsightBio" />
+  <meta property="og:title" content="Clinical Data Archiving and Retention After Lock | InsightBio" />
   <meta property="og:description" content="Archiving trial data: what to archive, formats for long-term readability, site copies of eCRF data, retention periods, access control and decommissioning EDC." />
   <meta property="og:url" content="https://insightbio.ai/clinical-data-archiving.html" />
   <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
@@ -18,7 +18,7 @@
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="es_PA" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Clinical Data Archiving After Database Lock | InsightBio" />
+  <meta name="twitter:title" content="Clinical Data Archiving and Retention After Lock | InsightBio" />
   <meta name="twitter:description" content="Archiving trial data: what to archive, formats for long-term readability, site copies of eCRF data, retention periods, access control and decommissioning EDC." />
   <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
   <meta name="theme-color" content="#02475A" />
@@ -84,6 +84,18 @@
     <p>These points are general. Confirm retention requirements with regulators and your quality team.</p>
   <h2>Example close-out sequence (illustrative)</h2>
     <ol class="steps"><li>Database lock and final outputs.</li><li>Site eCRF copies generated and delivered.</li><li>Final exports and audit trails archived.</li><li>EDC access changed to read-only, then removed.</li><li>Archive verified for completeness and readability.</li></ol>
+    <h2>Retention periods that drive the archive</h2>
+    <p>The archive must last as long as the longest retention period that applies to the study. These rules differ by jurisdiction, so sponsors often keep data until they decide in writing that destruction is allowed.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Source</th><th>Rule in brief</th></tr></thead><tbody><tr><td>FDA, 21 CFR 312.57 and 312.62</td><td>Records kept 2 years after marketing approval for the indication, or 2 years after the investigation is discontinued and FDA is notified</td></tr><tr><td>EU Clinical Trials Regulation</td><td>Trial master file archived at least 25 years after the end of the trial</td></tr><tr><td>ICH GCP</td><td>Essential documents retained per applicable requirements and sponsor instructions</td></tr><tr><td>Local law</td><td>Medical record and data protection laws may set other periods</td></tr></tbody></table></div>
+    <p>Because the approval date is unknown when a study ends, the archive should not assume a fixed end date.</p>
+    <h2>Trial master file and data archive together</h2>
+    <p>Inspectors often move between TMF documents and data, for example from a protocol deviation log to the affected records. Indexing the data archive to the TMF, with consistent study and version identifiers, makes retrieval quick.</p>
+    <h2>Migration and format checks</h2>
+    <p>Over a retention period of many years, storage media and software change. Periodic checks that files open, checksums match and audit trails remain readable protect the archive. Any migration should be documented as a certified copy process.</p>
+    <h2>Decommissioning the EDC</h2>
+    <p>Before an EDC is shut down, confirm that the final export, audit trail, metadata and site copies are complete and verified. A signed decommissioning checklist provides evidence that nothing was lost.</p>
+    <h2>Example (illustrative)</h2>
+    <p>Years after a Phase 1 study, an inspector asks for one participant's dosing records and query history. Because the archive includes the audit trail in a readable format and an index linked to the TMF, the records are produced the same day.</p>
   </div>
 </section>
 
