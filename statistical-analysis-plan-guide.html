@@ -84,6 +84,21 @@
     <div class="table-wrap"><table class="compare"><thead><tr><th>Version</th><th>Date</th><th>Change</th><th>Reason</th><th>Blinded?</th></tr></thead><tbody><tr><td>1.0</td><td>Before first participant</td><td>Initial</td><td></td><td>Yes</td></tr><tr><td>2.0</td><td>Mid-study</td><td>Added sensitivity analysis</td><td>FDA feedback</td><td>Yes</td></tr><tr><td>3.0</td><td>Before unblinding</td><td>Final derivations</td><td>Data review</td><td>Yes</td></tr></tbody></table></div>
     <h2>Blinded data review</h2>
     <p>A blinded review before lock can refine derivations and outlier handling without seeing treatment effects.</p>
+    <h2>From estimand to analysis</h2>
+    <p>ICH E9(R1) links each objective to an estimand, and the SAP turns each estimand into a specific analysis. Writing this chain down clearly avoids confusion between what the trial is meant to estimate and how it is analyzed.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Estimand attribute</th><th>SAP content</th><th>Example (illustrative)</th></tr></thead><tbody><tr><td>Population</td><td>Analysis set definition</td><td>All randomized participants</td></tr><tr><td>Variable</td><td>Endpoint derivation</td><td>Change from baseline at week 12</td></tr><tr><td>Intercurrent events</td><td>Strategy for each event</td><td>Rescue medication handled by treatment policy</td></tr><tr><td>Summary measure</td><td>Statistic reported</td><td>Difference in means with 95 percent CI</td></tr><tr><td>Main analysis</td><td>Model and covariates</td><td>Mixed model for repeated measures</td></tr><tr><td>Sensitivity analyses</td><td>Assumption checks</td><td>Tipping point analysis for missing data</td></tr></tbody></table></div>
+    <h2>Derivations and definitions</h2>
+    <p>Many SAP problems come from vague definitions. Visit windows, baseline definitions, handling of repeated measurements in a window, partial dates and rules for responder status should be written precisely enough that two programmers would derive the same values independently.</p>
+    <h2>Missing data</h2>
+    <p>The SAP describes how missing data are handled under the main estimand and which sensitivity analyses test the assumptions. Methods such as multiple imputation, reference-based imputation or tipping point analyses are chosen to match the intercurrent event strategy, not applied by default.</p>
+    <h2>Multiplicity</h2>
+    <p>When there are several primary or key secondary endpoints, doses or populations, the SAP describes how type I error is controlled. Hierarchical testing, gatekeeping and graphical approaches are common. The testing order should reflect what matters most for regulators and the label.</p>
+    <h2>Subgroups and exploratory analyses</h2>
+    <p>Subgroup analyses are usually pre-specified, with a note that they are exploratory unless powered and controlled for multiplicity. Forest plots with confidence intervals help readers judge consistency without overinterpreting individual subgroups.</p>
+    <h2>SAP and TLF shells</h2>
+    <p>TLF shells show the layout of each table, listing and figure. Reviewing shells with clinical, medical writing and regulatory colleagues before lock prevents last-minute changes and ensures outputs answer the questions the CSR needs.</p>
+    <h2>Reviewing the SAP</h2>
+    <p>A good review checks consistency with the protocol, clarity of derivations, feasibility of programming and alignment with any regulatory advice. Changes after unblinding are documented and clearly labeled as post hoc.</p>
   </div>
 </section>
 
