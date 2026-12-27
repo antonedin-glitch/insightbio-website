@@ -87,6 +87,21 @@
     <p>Labels differ; codes do not. Analysis programs never depend on label text.</p>
     <h2>Reports for sites</h2>
     <p>Site-facing reports, such as missing page lists, are more useful in the site's language. Sponsor reports stay in English.</p>
+    <h2>Planning the build</h2>
+    <p>A multilingual EDC build adds steps to the usual sequence. Planning them from the start avoids a late scramble when the first non-English site is ready to activate.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Step</th><th>What happens</th><th>Tip</th></tr></thead><tbody><tr><td>English master</td><td>Specification and eCRF finalized in English</td><td>Freeze labels before translating</td></tr><tr><td>Translation</td><td>Labels, help text and check messages translated</td><td>Use translators with clinical experience</td></tr><tr><td>Clinical review</td><td>Native-speaking clinician reviews terms</td><td>Check local medical wording</td></tr><tr><td>Build</td><td>Translations loaded into the EDC</td><td>Keep the same field codes in every language</td></tr><tr><td>UAT</td><td>Testers work in each language</td><td>Include site-language users</td></tr><tr><td>Release</td><td>Language versions go live together</td><td>Record versions in the TMF</td></tr></tbody></table></div>
+    <h2>Spanish varies by country</h2>
+    <p>Spanish is not identical across Latin America. Some medical and everyday terms differ between Mexico, Colombia, Argentina and other countries. A single neutral Latin American Spanish version usually works for eCRF labels, but reviewers from more than one country help catch wording that would confuse some sites. Portuguese for Brazil is a separate version.</p>
+    <h2>Handling protocol amendments</h2>
+    <p>When an amendment changes the eCRF, every language version must change too. A change log that lists each modified field, its English text and each translation keeps versions in step. UAT for the amendment should again include at least one tester per language.</p>
+    <h2>Dates, numbers and units</h2>
+    <p>Most of Latin America writes dates day first, and many countries use a comma as the decimal separator. The EDC should enforce one format for dates (for example, a date picker or a fixed day-month-year pattern with a three-letter month) and accept numbers in a way that cannot be misread. Edit checks on plausible ranges catch the errors that slip through, such as a weight entered in pounds instead of kilograms.</p>
+    <h2>Patient-facing content</h2>
+    <p>Some studies include patient diaries or ePRO questionnaires in the same system. These need linguistic validation rather than simple translation, because the wording affects how participants answer. Keep patient-facing translations under the same version control as the eCRF, and document the validation process.</p>
+    <h2>Audit trail and reports</h2>
+    <p>The audit trail should record changes the same way regardless of the user's language. Reason-for-change lists can be translated, but the stored values should be standard so that audit trail reviews in English are straightforward for the sponsor and for inspectors.</p>
+    <h2>Checklist before go-live</h2>
+    <ul class="check-list"><li>All language versions built from the same specification version.</li><li>UAT completed and signed for each language.</li><li>Edit check messages displayed correctly in each language.</li><li>Site user guides available in Spanish and Portuguese.</li><li>Help desk able to answer in the sites' languages.</li><li>Translation versions filed in the TMF.</li></ul>
   </div>
 </section>
 
