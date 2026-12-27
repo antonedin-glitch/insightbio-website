@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Publication Bias and Small-Study Effects | InsightBio</title>
+  <meta name="description" content="How funnel plots, Egger&#x27;s test and trim-and-fill assess publication bias and small-study effects in meta-analysis, and why trial registration matters more than any test." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/publication-bias-small-study-effects.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Publication Bias and Small-Study Effects | InsightBio" />
+  <meta property="og:description" content="How funnel plots, Egger&#x27;s test and trim-and-fill assess publication bias and small-study effects in meta-analysis, and why trial registration matters more than any test." />
+  <meta property="og:url" content="https://insightbio.ai/publication-bias-small-study-effects.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Publication Bias and Small-Study Effects | InsightBio" />
+  <meta name="twitter:description" content="How funnel plots, Egger&#x27;s test and trim-and-fill assess publication bias and small-study effects in meta-analysis, and why trial registration matters more than any test." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Publication Bias and Small-Study Effects", "item": "https://insightbio.ai/publication-bias-small-study-effects.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Publication Bias and Small-Study Effects", "description": "How funnel plots, Egger's test and trim-and-fill assess publication bias and small-study effects in meta-analysis, and why trial registration matters more than any test.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/publication-bias-small-study-effects.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Publication Bias and Small-Study Effects</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Publication Bias and Small-Study Effects</h1>
+  <p>Funnel plots, Egger's test and their limits.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Studies with positive results are more likely to be published, published faster and cited more. A meta-analysis of published studies can therefore overstate benefit. Small-study effects, where smaller studies show larger effects, are one sign of this problem, though not the only cause.</p>
+    <h3>Funnel plots</h3>
+    <p>A funnel plot shows each study's effect against its precision. Without bias, points form a symmetric inverted funnel around the pooled effect. Missing small studies on one side suggest possible publication bias.</p>
+    <h3>Statistical tests</h3>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Method</th><th>Idea</th><th>Caution</th></tr></thead><tbody><tr><td>Egger's regression test</td><td>Tests funnel asymmetry for continuous effects</td><td>Low power with few studies; inflated false positives for odds ratios</td></tr><tr><td>Peters' or Harbord's tests</td><td>Adapted for binary outcomes</td><td>Still need about 10 or more studies</td></tr><tr><td>Trim-and-fill</td><td>Imputes "missing" studies to restore symmetry</td><td>Assumes asymmetry is due to bias</td></tr><tr><td>Selection models</td><td>Model the probability of publication</td><td>Depend on assumptions</td></tr></tbody></table></div>
+    <p>Guidance commonly advises against asymmetry tests when fewer than about 10 studies are available.</p>
+    <h3>Other causes of asymmetry</h3>
+    <p>Small studies may differ genuinely: different populations, higher doses, lower quality or chance. Asymmetry is a warning sign, not proof of publication bias.</p>
+    <h3>Prevention beats detection</h3>
+    <p>Trial registration, results posting and searching registries and regulatory documents reduce dependence on published reports. Including unpublished data from registries and clinical study reports is the strongest protection. See <a href="clinicaltrials-gov-registration-phase-1.html">ClinicalTrials.gov registration</a>.</p>
+    <h3>For sponsors</h3>
+    <p>Sponsors' own development decisions may rely on published competitor data. Recognizing the possibility of inflated published effects helps set realistic assumptions for sample size.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team assesses evidence quality in literature-based analyses.</p>
+    <p>These points are general. Confirm methods with your statistician.</p>
+  <h2>Contour-enhanced funnel plots</h2>
+    <p>Adding contours of statistical significance to a funnel plot helps distinguish publication bias from other causes. If missing studies would fall in non-significant areas, publication bias is a more likely explanation. If they would fall in significant areas, other causes are more plausible.</p>
+    <h2>Outcome reporting bias</h2>
+    <p>Even when trials are published, some outcomes may be omitted or reported selectively. Comparing protocols and registry entries with publications reveals this. Outcome reporting bias can affect meta-analyses as much as missing studies.</p>
+    <h2>Sources of unpublished data</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Source</th><th>What it offers</th></tr></thead><tbody><tr><td>Trial registries</td><td>Existence of trials and sometimes summary results</td></tr><tr><td>Regulatory documents</td><td>Reviews and sometimes clinical study reports</td></tr><tr><td>Sponsor data-sharing platforms</td><td>Patient-level data on request</td></tr><tr><td>Conference abstracts</td><td>Early, sometimes incomplete results</td></tr></tbody></table></div>
+    <h2>Sensitivity analyses</h2>
+    <p>Analyses restricted to larger trials, or to trials at low risk of bias, show whether conclusions depend on small or weaker studies. Limit meta-analysis approaches estimate the effect expected in an infinitely large study.</p>
+    <h2>Reporting</h2>
+    <p>Systematic reviews should describe how publication bias was assessed, including searches of registries and grey literature, and present funnel plots when enough studies exist. Statements such as "no evidence of publication bias" should be avoided when tests had low power.</p>
+    <h2>Implications for drug development</h2>
+    <p>Overly optimistic assumptions about effect sizes, drawn from published literature, lead to underpowered trials. Discounting published effects or using prediction intervals helps set realistic expectations.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="meta-analysis-clinical-trials.html"><strong>Meta-analysis of clinical trials</strong><span>Combining evidence across studies</span></a>
+      <a class="link-card" href="heterogeneity-prediction-intervals-meta-analysis.html"><strong>Heterogeneity and prediction intervals in meta-analysis</strong><span>I-squared, tau and what to expect in a new study</span></a>
+      <a class="link-card" href="individual-participant-data-meta-analysis.html"><strong>Individual participant data meta-analysis</strong><span>Pooling patient-level data across trials</span></a>
+      <a class="link-card" href="probability-of-success-assurance.html"><strong>Probability of success and assurance</strong><span>Planning beyond fixed-effect power</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="immortal-time-bias.html"><strong>Immortal Time Bias</strong><span>How immortal time bias arises when follow-up starts before treatment</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
