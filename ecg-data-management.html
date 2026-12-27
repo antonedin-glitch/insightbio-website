@@ -89,6 +89,21 @@
     <p>Some studies record continuous 12-lead Holter ECGs and extract replicate ECGs at set timepoints. This allows retrospective extraction around PK samples and gives better quality data for concentration-QTc analysis.</p>
     <h2>Data volume</h2>
     <p>Phase 1 studies with frequent triplicate ECGs generate thousands of records. Automated reconciliation and programmed checks are essential.</p>
+    <h2>Planning ECG data with the core lab</h2>
+    <p>Cardiac safety vendors handle acquisition devices, reading and data transfers. Data management agrees the details before first participant so data flow smoothly into analysis.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Planning item</th><th>What to agree</th></tr></thead><tbody><tr><td>Schedule</td><td>Timepoints, replicates and allowed windows</td></tr><tr><td>Devices</td><td>Machine models, settings and time synchronization</td></tr><tr><td>Transfer specification</td><td>Variables, file format, frequency and identifiers</td></tr><tr><td>Alerts</td><td>Values that trigger notification to sites and sponsor</td></tr><tr><td>Reconciliation</td><td>Fields to match between EDC and vendor data</td></tr><tr><td>Blinding</td><td>Whether readers are blinded to treatment, time and participant</td></tr></tbody></table></div>
+    <h2>Time synchronization</h2>
+    <p>ECG machine clocks that differ from the site clock or EDC times cause mismatches with PK sampling and dosing. Checking device clocks at site initiation and periodically, and recording actual acquisition times, supports concentration-QTc analyses.</p>
+    <h2>Baseline definitions</h2>
+    <p>Baseline QTc is often the average of several pre-dose replicates, sometimes across more than one timepoint. The SAP defines which ECGs form baseline, and analysis datasets apply the rule consistently. In crossover studies, a baseline may be defined for each period.</p>
+    <h2>Handling poor-quality ECGs</h2>
+    <p>Some ECGs cannot be read reliably because of noise or lead problems. The core lab flags them, and data management tracks whether replacement recordings were obtained. Analysis plans state how unreadable ECGs are handled.</p>
+    <h2>Supporting concentration-QTc analyses</h2>
+    <p>Concentration-QTc modeling links each ECG with a time-matched plasma concentration. Data management ensures that ECG and PK records share participant, period and nominal time identifiers, and that actual times are available to check alignment.</p>
+    <h2>Categorical outlier analyses</h2>
+    <p>Safety tables usually summarize participants exceeding QTc thresholds or showing large increases from baseline, along with new morphological abnormalities. These derivations depend on clean baseline and post-dose data, so reconciliation before lock is important.</p>
+    <h2>Example issue (illustrative)</h2>
+    <p>Reconciliation finds central ECG records timed several minutes after the nominal timepoint at one site. The cause is an ECG machine clock set to a different time zone. The site corrects the setting, and actual times are used in analyses.</p>
   </div>
 </section>
 
