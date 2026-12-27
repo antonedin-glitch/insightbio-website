@@ -85,6 +85,21 @@
   <h2>Example concordance table (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Local \ Central</th><th>Positive</th><th>Negative</th></tr></thead><tbody><tr><td>Positive</td><td>85</td><td>7</td></tr><tr><td>Negative</td><td>5</td><td>103</td></tr></tbody></table></div>
     <p>Overall agreement is 188 of 200, or 94 percent.</p>
+    <h2>Planning biomarker data before first patient</h2>
+    <p>Biomarker data are often an afterthought in data plans, which leads to unmatched samples, missing results and late surprises at analysis. Listing every biomarker in the protocol with its purpose, sample type, timing, lab and expected data format at study start avoids most of these problems.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Biomarker purpose</th><th>Example</th><th>Data management priority</th></tr></thead><tbody><tr><td>Eligibility</td><td>Mutation or expression status</td><td>Result before randomization, documented source</td></tr><tr><td>Stratification</td><td>Biomarker-positive vs negative</td><td>Same value in EDC and IRT</td></tr><tr><td>Efficacy subgroup</td><td>Pre-specified biomarker subgroup</td><td>Complete results for analysis</td></tr><tr><td>Pharmacodynamic</td><td>Target engagement in tissue or blood</td><td>Timing relative to dose</td></tr><tr><td>Exploratory</td><td>Research panels</td><td>Linkage and consent tracking</td></tr></tbody></table></div>
+    <h2>Eligibility results and IRT</h2>
+    <p>When a biomarker decides eligibility or stratification, the value used must be the same in the EDC, the randomization system and the lab report. Mismatches lead to mis-stratification, which complicates the analysis. A reconciliation check before or soon after each randomization catches errors early.</p>
+    <h2>Assay and lab information</h2>
+    <p>Biomarker results depend on the assay. The database should record the assay or test name, version, lab, sample type and cut-off used, not just positive or negative. This matters for concordance analyses, for regulatory review of companion diagnostics, and when results from local labs are compared with a central assay.</p>
+    <h2>Longitudinal liquid biopsy data</h2>
+    <p>Circulating tumor DNA collected at several time points produces series of results per participant. The data plan defines how results are reported (for example, detected or not detected, variant allele fraction), how samples below limits are handled, and how time points are aligned with treatment cycles and tumor assessments.</p>
+    <h2>Linking biomarkers to outcomes</h2>
+    <p>Biomarker analyses need clean links to response, progression and survival data. Using consistent subject IDs, visit names and dates across the biomarker lab files and the clinical database, and agreeing these conventions in data transfer agreements, makes the final merge straightforward.</p>
+    <h2>Tissue availability and missing results</h2>
+    <p>Archival tissue may be insufficient, too old or fail quality checks. The reason for each missing biomarker result should be recorded in a standard way, because missingness can be related to patient characteristics. The statistician uses this information to judge whether biomarker subgroup results may be biased.</p>
+    <h2>Statistical considerations</h2>
+    <p>Pre-specifying biomarker subgroups, cut-offs and analysis methods in the SAP protects against data-driven findings. Exploratory biomarker analyses should be labeled as such, with appropriate caution about multiplicity.</p>
   </div>
 </section>
 
