@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Data Review Apps (R Shiny) | InsightBio</title>
+  <meta name="description" content="How interactive apps built with R Shiny or similar tools support clinical data review, safety monitoring and exploratory analysis, with validation, access control and blinding considerations." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/interactive-data-review-apps-shiny.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Interactive Data Review Apps (R Shiny) | InsightBio" />
+  <meta property="og:description" content="How interactive apps built with R Shiny or similar tools support clinical data review, safety monitoring and exploratory analysis, with validation, access control and blinding considerations." />
+  <meta property="og:url" content="https://insightbio.ai/interactive-data-review-apps-shiny.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Interactive Data Review Apps (R Shiny) | InsightBio" />
+  <meta name="twitter:description" content="How interactive apps built with R Shiny or similar tools support clinical data review, safety monitoring and exploratory analysis, with validation, access control and blinding considerations." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Interactive Data Review Apps", "item": "https://insightbio.ai/interactive-data-review-apps-shiny.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Interactive Data Review Apps", "description": "How interactive apps built with R Shiny or similar tools support clinical data review, safety monitoring and exploratory analysis, with validation, access control and blinding considerations.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/interactive-data-review-apps-shiny.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Interactive Data Review Apps</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Interactive Data Review Apps</h1>
+  <p>R Shiny and similar tools for clinical data.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Static listings make reviewers scroll through pages of data. Interactive apps let them filter, drill down and plot in seconds. R Shiny is a common framework for such apps in clinical data teams, alongside commercial visualization platforms.</p>
+    <h2>Common use cases</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Use</th><th>Example</th></tr></thead><tbody><tr><td>Medical and safety review</td><td>Adverse events by participant with drill-down to labs and conmeds</td></tr><tr><td>Data cleaning</td><td>Flag outliers, visit window issues and missing data</td></tr><tr><td>Cohort review in Phase 1</td><td>Rapid PK and safety summaries between dose levels</td></tr><tr><td>Exploratory analysis</td><td>Subgroup plots and trajectory views</td></tr></tbody></table></div>
+    <h2>Benefits</h2>
+    <p>Faster review, fewer ad hoc programming requests and consistent displays across studies. See <a href="clinical-data-visualization-review.html">clinical data visualization</a>.</p>
+    <h2>Validation expectations</h2>
+    <p>Apps used for decisions should follow a risk-based validation approach: specifications, testing of key calculations and version control. Apps used only for exploration may need lighter controls. See <a href="validating-open-source-r-packages.html">validating open-source R packages</a>.</p>
+    <h2>Access control and blinding</h2>
+    <p>Apps must respect blinding: blinded reviewers should not see treatment-revealing data. Role-based access and separate deployments for unblinded teams are common.</p>
+    <h2>Data refresh</h2>
+    <p>Document the data source and refresh time on every screen so reviewers know what they are looking at.</p>
+    <h2>Relationship to formal outputs</h2>
+    <p>Apps complement, not replace, validated TLFs for submissions. See <a href="statistical-programming-sas-r.html">statistical programming in SAS and R</a>.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="clinical-data-management.html">data management</a> and biostatistics teams build review apps for sponsors.</p>
+    <p>These points are general. Confirm validation and access rules with your quality team.</p>
+  <h2>App design checklist (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Feature</th><th>Why</th></tr></thead><tbody><tr><td>Data cut date on every screen</td><td>Reviewers know data currency</td></tr><tr><td>Participant drill-down</td><td>From summary to individual profile</td></tr><tr><td>Export of filtered listings</td><td>Supports query writing</td></tr><tr><td>Audit of app version</td><td>Reproducibility</td></tr><tr><td>Role-based access</td><td>Protects blinding and privacy</td></tr></tbody></table></div>
+    <h2>Performance</h2>
+    <p>Precomputing summaries keeps apps responsive with large datasets.</p>
+    <h2>Hosting</h2>
+    <p>Apps run on validated servers with controlled access, not personal laptops.</p>
+    <h2>Change control</h2>
+    <p>Updates follow versioning and testing before release to reviewers.</p>
+    <h2>User training</h2>
+    <p>Short training sessions help reviewers use filters correctly.</p>
+    <h2>Feedback loop</h2>
+    <p>Reviewer feedback drives improvements across studies.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="clinical-data-visualization-review.html"><strong>Visual data review</strong><span>Charts that find data issues faster</span></a>
+      <a class="link-card" href="validating-open-source-r-packages.html"><strong>Validating open-source R packages</strong><span>Risk-based qualification for regulatory analyses</span></a>
+      <a class="link-card" href="statistical-programming-sas-r.html"><strong>Statistical programming: SAS and R</strong><span>Validated programming for submissions</span></a>
+      <a class="link-card" href="patient-profiles-safety-review.html"><strong>Patient profiles</strong><span>One view per participant</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="central-pathology-review-data.html"><strong>Central Pathology Review Data</strong><span>How central pathology review works in trials, from glass slides</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
