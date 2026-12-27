@@ -1346,4 +1346,10 @@
   <url><loc>https://insightbio.ai/contamination-between-trial-arms.html</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
   <url><loc>https://insightbio.ai/complier-average-causal-effect.html</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
   <url><loc>https://insightbio.ai/randomization-errors-handling.html</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://insightbio.ai/missing-data-mechanisms-mcar-mar-mnar.html</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://insightbio.ai/choosing-summary-statistics.html</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://insightbio.ai/trimmed-means-winsorization-robust-regression.html</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://insightbio.ai/coefficient-of-variation-arithmetic-geometric.html</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://insightbio.ai/confidence-prediction-tolerance-intervals.html</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
+  <url><loc>https://insightbio.ai/reference-interval-estimation.html</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
 </urlset>
