@@ -85,6 +85,21 @@
   <h2>Example result (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Outcome at week 48</th><th>New regimen</th><th>Control</th></tr></thead><tbody><tr><td>HIV-1 RNA below 50</td><td>90%</td><td>89%</td></tr><tr><td>Virologic failure</td><td>3%</td><td>4%</td></tr><tr><td>No data in window</td><td>7%</td><td>7%</td></tr><tr><td>Difference (95% CI)</td><td>1.0% (-3.8% to 5.8%)</td><td></td></tr></tbody></table></div>
     <p>The lower bound above -10 percent supports non-inferiority under a 10 percent margin.</p>
+    <h2>Planning the snapshot analysis</h2>
+    <p>The snapshot algorithm classifies each participant at a key week using viral load values in a defined analysis window and the reason for any discontinuation. Programming it correctly requires clean visit dates, viral load results with their collection dates, and well-documented reasons for stopping treatment.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Data element</th><th>Why it matters</th><th>Common issue</th></tr></thead><tbody><tr><td>Viral load collection date</td><td>Decides whether a value falls in the window</td><td>Using lab report date instead of collection date</td></tr><tr><td>Discontinuation date</td><td>Places the event relative to the window</td><td>Missing or inconsistent dates</td></tr><tr><td>Discontinuation reason</td><td>Separates virologic failure from other reasons</td><td>Vague reasons such as "other"</td></tr><tr><td>Last on-treatment value</td><td>Determines status at discontinuation</td><td>Values after treatment stop mixed in</td></tr><tr><td>Unscheduled visits</td><td>May provide the only value in the window</td><td>Not mapped to analysis windows</td></tr></tbody></table></div>
+    <h2>Non-inferiority margins and assay sensitivity</h2>
+    <p>Non-inferiority margins are justified from the effect of the active control in historical trials, preserving a share of that effect. Regulators also expect the trial to be conducted so that a real difference could have been detected, which means good adherence, low loss to follow-up and accurate classification of outcomes. Sloppy conduct tends to make arms look similar and can bias towards non-inferiority.</p>
+    <h2>Analysis populations</h2>
+    <p>Snapshot analyses usually use all randomized participants who received study drug. Per-protocol analyses provide supporting evidence, which matters in non-inferiority trials because poor adherence can mask differences. Both populations and the rules for exclusion are defined in the SAP.</p>
+    <h2>Virologic failure and resistance</h2>
+    <p>Participants who meet protocol-defined virologic failure criteria usually have confirmatory testing and resistance testing. The data plan defines how these results are stored and linked to the participant's treatment history. Resistance outcomes are summarized by arm and are often of strong regulatory interest.</p>
+    <h2>Long-acting regimens</h2>
+    <p>Long-acting injectable regimens add data on injection timing, injection site reactions and oral lead-in or bridging periods. Delayed injections and their effect on drug levels and outcomes are tracked. Visit windows for injections are often tighter than for oral drug visits, so window checks matter.</p>
+    <h2>Prevention trials</h2>
+    <p>Pre-exposure prophylaxis trials compare HIV incidence between arms. Incidence is analyzed as events per person-years of follow-up. Accurate HIV testing dates, adherence measures and follow-up time are key data elements.</p>
+    <h2>Diverse populations and regional sites</h2>
+    <p>HIV trials often include sites in Latin America, with diverse participants and experienced investigators. Laboratory standardization, often through a central lab for viral load and resistance testing, helps ensure consistent results across countries.</p>
   </div>
 </section>
 
