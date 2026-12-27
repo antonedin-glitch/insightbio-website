@@ -95,6 +95,16 @@
     <p>Power depends on the expected proportion of discordant patients, not just overall response rates. Pilot data on concordance help planning; if most patients respond the same way to both treatments, many more patients are needed.</p>
     <h2>Reporting</h2>
     <p>Report the full table of outcome patterns by sequence, the test used, the treatment odds ratio with confidence interval and how period was handled.</p>
+    <h2>Summary table by sequence (illustrative)</h2>
+    <p>Using the worked example above, the discordant patients can be laid out by sequence. This table is the core input for the Mainland-Gart test.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Sequence</th><th>Success only in period 1</th><th>Success only in period 2</th></tr></thead><tbody><tr><td>A then B</td><td>10 (success on A)</td><td>2 (success on B)</td></tr><tr><td>B then A</td><td>3 (success on B)</td><td>9 (success on A)</td></tr></tbody></table></div>
+    <p>Concordant patients are counted separately and reported, even though they do not contribute to the treatment comparison.</p>
+    <h2>Planning sample size from discordant pairs (illustrative)</h2>
+    <p>Suppose 30% of patients are expected to have different outcomes in the two periods, and among those, two thirds are expected to favor treatment A. With a two-sided 5% significance level and 80% power, a McNemar-type calculation needs about 69 discordant patients. With 30% discordant, that means about 228 patients in total. If the discordant share is lower, the total rises sharply.</p>
+    <h2>Missing period data</h2>
+    <p>Patients who complete only one period give no within-patient comparison for a binary outcome in a simple analysis. Mixed models can use their data under missing at random assumptions, but the main protection is good retention and adequate dropout allowance in planning.</p>
+    <h2>Data management points</h2>
+    <p>The CRF should record each period's outcome with assessment dates and treatment received, so programmers can build the outcome patterns correctly. Checks that the treatment sequence matches the randomization list prevent misclassified pairs.</p>
   </div>
 </section>
 
