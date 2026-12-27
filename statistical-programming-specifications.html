@@ -94,6 +94,21 @@
     <div class="table-wrap"><table class="compare"><thead><tr><th>Problem</th><th>Effect</th></tr></thead><tbody><tr><td>Missing handling of partial dates</td><td>Inconsistent derivations</td></tr><tr><td>Undefined rounding</td><td>Discrepancies in validation</td></tr><tr><td>Unclear population flags</td><td>Wrong denominators</td></tr></tbody></table></div>
     <h2>Maintenance</h2>
     <p>Specs should be updated when the SAP changes, and outputs rerun from the updated specs.</p>
+    <h2>Specification workflow from SAP to outputs</h2>
+    <p>Specifications sit between the SAP and the programs. A clear workflow keeps them aligned as documents change.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Stage</th><th>Activity</th><th>Owner</th></tr></thead><tbody><tr><td>SAP draft</td><td>Analyses and derivations described</td><td>Statistician</td></tr><tr><td>Spec drafting</td><td>Datasets, variables and TLF shells defined</td><td>Lead programmer with statistician</td></tr><tr><td>Spec review</td><td>Consistency with SAP and data</td><td>Statistician, second programmer</td></tr><tr><td>Programming</td><td>Programs written from specs</td><td>Programmers</td></tr><tr><td>Validation</td><td>Independent programming or review from the same specs</td><td>Validation programmer</td></tr><tr><td>Updates</td><td>Spec changes after SAP or data changes</td><td>Lead programmer, logged</td></tr></tbody></table></div>
+    <h2>Specs that support independent validation</h2>
+    <p>Double programming only works if both programmers read the same unambiguous specification. When validation finds differences, the cause is often a spec that allowed two reasonable interpretations. Fixing the spec, not only the program, prevents the same issue later.</p>
+    <h2>Handling data-driven decisions</h2>
+    <p>Some derivation details, such as how to handle unexpected unit values or unscheduled visits, become clear only after data arrive. These decisions should be made blinded where possible, documented in the spec with dates and, if they affect analyses, reflected in the SAP or a data review record.</p>
+    <h2>Parameter-level specifications</h2>
+    <p>Analysis datasets with many parameters, such as laboratory or questionnaire data, need parameter-level specs: which records feed each parameter, units, baseline rules and derived parameters such as totals or subscales. A table per parameter group keeps this manageable.</p>
+    <h2>Metadata-driven programming</h2>
+    <p>When specs are structured and machine-readable, programs can read metadata directly to create variable attributes, labels and controlled terms, and Define-XML can be generated from the same source. This reduces mismatches between specs, datasets and submission documentation.</p>
+    <h2>Specs across a program</h2>
+    <p>Using consistent variable names and derivations across studies in a program simplifies integrated analyses. Study-specific deviations from program standards are marked so they are visible when pooling.</p>
+    <h2>Example ambiguity (illustrative)</h2>
+    <p>A spec says baseline is the last value before first dose. For participants with a value on the same day as dosing but no time recorded, two programmers make different choices. The spec is updated to state how same-day values without times are handled, and both programs are aligned.</p>
   </div>
 </section>
 
