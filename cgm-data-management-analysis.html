@@ -86,6 +86,21 @@
     <div class="table-wrap"><table class="compare"><thead><tr><th>Metric</th><th>Treatment</th><th>Control</th></tr></thead><tbody><tr><td>Time in range 70-180 mg/dL</td><td>68%</td><td>58%</td></tr><tr><td>Time below 70 mg/dL</td><td>2.5%</td><td>3.0%</td></tr><tr><td>Coefficient of variation</td><td>33%</td><td>36%</td></tr></tbody></table></div>
     <h2>Device updates</h2>
     <p>Software updates to CGM platforms can change data exports. Monitor transfer formats throughout the study.</p>
+    <h2>Planning CGM in the protocol</h2>
+    <p>CGM endpoints are only as good as the rules written before the study starts. The protocol and SAP should define which device is used, whether readings are blinded or visible to participants, the wear periods that count for each endpoint, the minimum data needed, and how sensor changes and gaps are handled.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Decision</th><th>Options</th><th>Points to consider</th></tr></thead><tbody><tr><td>Blinded or real-time</td><td>Blinded (masked) or visible readings</td><td>Visible readings change participant behavior</td></tr><tr><td>Wear periods</td><td>Continuous, or set windows before key visits</td><td>Burden versus data needed for the endpoint</td></tr><tr><td>Sufficiency rule</td><td>Minimum percent of possible readings in a window</td><td>Commonly around 70 percent in consensus reports</td></tr><tr><td>Event definitions</td><td>Hypoglycemia by level and duration</td><td>Align with international consensus where possible</td></tr><tr><td>Calibration</td><td>Factory calibrated or fingerstick calibration</td><td>Affects data handling</td></tr></tbody></table></div>
+    <h2>International consensus metrics</h2>
+    <p>An international consensus on time in range, published in 2019, describes standard CGM metrics and targets, including time in range of 70 to 180 mg/dL and time below 70 and below 54 mg/dL. Using these definitions makes results comparable with other studies and easier for reviewers to interpret. Trials may add study-specific metrics, but standard ones should usually be included.</p>
+    <h2>From device to dataset</h2>
+    <p>CGM data usually come from the device manufacturer's platform as exports or transfers. The data plan covers participant and device identifiers, time stamps and time zones, sensor start and end, and how duplicates or overlapping sensors are handled. Each transfer is checked for completeness against the expected wear periods.</p>
+    <h2>Time zones and daylight saving</h2>
+    <p>Glucose patterns are often analyzed by time of day, for example overnight periods. Device clocks, time zone settings and daylight saving changes must be handled consistently, particularly in studies with participants in different countries.</p>
+    <h2>Deriving metrics</h2>
+    <p>Programs calculate each metric per participant and window from the raw readings, following the SAP definitions. Derivation programs are validated, for example by double programming or comparison with the device platform's own reports on a sample. Any differences are investigated before results are used.</p>
+    <h2>Missing data and sensor issues</h2>
+    <p>Sensors fall off, fail early or lose connection. Windows that do not meet the sufficiency rule are treated as missing for that metric. The SAP describes how these missing windows are handled in the analysis and which sensitivity analyses are run.</p>
+    <h2>Statistical analysis</h2>
+    <p>Time in range and similar metrics are percentages that may have skewed distributions. Analysis models, transformations and summary statistics should be chosen with this in mind. Hypoglycemia event rates are count data and are often analyzed with methods suited to counts and varying exposure time.</p>
   </div>
 </section>
 
