@@ -70,9 +70,11 @@
     <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
     <p class="lead">The two-sample t-test compares means and assumes approximately normal data or large samples. The Wilcoxon rank-sum test (Mann-Whitney U) compares distributions using ranks and is robust to outliers and skewness. Paired data need the paired t-test or the Wilcoxon signed-rank test.</p>
     <h2>Choosing (illustrative guide)</h2>
-    <div class="table-wrap"><table class="compare"><thead><tr><th>Data</th><th>Unpaired</th><th>Paired</th></tr></thead><tbody><tr><td>Roughly normal or large sample</td><td>Two-sample t-test (Welch)</td><td>Paired t-test</td></tr><tr><td>Skewed, small sample, outliers</td><td>Wilcoxon rank-sum</td><td>Wilcoxon signed-rank</td></tr><tr><td>Need covariate adjustment</td><td>ANCOVA</td><td>Mixed model</td></tr></tbody></table></div>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Data</th><th>Unpaired</th><th>Paired</th></tr></thead><tbody><tr><td>Roughly normal or large sample</td><td>Two-sample t-test (Welch)</td><td>Paired t-test</td></tr><tr><td>Skewed, small sample, outliers</td><td>Wilcoxon rank-sum</td><td>Wilcoxon signed-rank if paired differences are roughly symmetric; otherwise sign test</td></tr><tr><td>Need covariate adjustment</td><td>ANCOVA</td><td>Mixed model</td></tr></tbody></table></div>
     <h2>Worked example (illustrative)</h2>
     <p>Two groups of 20 with means 5.0 and 3.0 and a common SD of 2.0: standard error = 2.0 x sqrt(2/20), about 0.63; t is about 3.16 on 38 degrees of freedom, p about 0.003.</p>
+    <h2>Paired data: look at the differences</h2>
+    <p>For paired tests, what matters is the distribution of the within-pair differences, not of the raw values. The signed-rank test's usual interpretation as a test of location assumes those differences are roughly symmetric. With clearly asymmetric differences, the sign test or a bootstrap interval for the mean or median difference is safer.</p>
     <h2>Welch's correction</h2>
     <p>When group variances may differ, Welch's t-test does not assume equal variances and is a safe default.</p>
     <h2>What Wilcoxon estimates</h2>
