@@ -90,6 +90,21 @@
     <h2>Dry runs</h2>
     <p>Running programs on blinded data before lock finds problems early and shortens the time from lock to topline results.</p>
     <p>For statistical programming support on your study, see our <a href="biostatistics-cro.html">biostatistics CRO services</a>.</p>
+    <h2>Choosing between SAS and R</h2>
+    <p>Both languages can produce submission-quality outputs. The choice usually depends on team skills, existing macro libraries, validation infrastructure and sponsor preference rather than on regulatory requirements.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Consideration</th><th>SAS</th><th>R</th></tr></thead><tbody><tr><td>Industry history</td><td>Long-established in submissions</td><td>Growing use, with public submission pilots</td></tr><tr><td>Validation approach</td><td>Validated installation, established practices</td><td>Package qualification and controlled environments</td></tr><tr><td>Graphics</td><td>Capable, with specific procedures</td><td>Flexible, with many packages</td></tr><tr><td>Cost</td><td>Commercial licenses</td><td>Open source, with support costs for validation</td></tr><tr><td>Reproducibility tools</td><td>Program logs and version control</td><td>Environment snapshots and version control</td></tr></tbody></table></div>
+    <h2>Validating R packages</h2>
+    <p>Because R relies on many packages, sponsors assess package risk: who maintains it, how widely it is used, how it is tested and whether its documentation is adequate. Industry groups have published frameworks for this. Locking package versions for each study supports reproducibility.</p>
+    <h2>Programming specifications</h2>
+    <p>Good specifications describe each dataset variable, derivation and TLF in enough detail that independent programmers would produce the same result. Specifications come from the SAP and are updated under version control when the SAP changes.</p>
+    <h2>Handling SAP changes</h2>
+    <p>When the SAP changes, programmers update specifications and programs, re-run validation and document the change. Tracking which outputs are affected avoids missing a change in one table that appears elsewhere.</p>
+    <h2>Quality checks beyond double programming</h2>
+    <p>Additional checks include log reviews for warnings and notes, cross-checks of counts between tables, and consistency checks between datasets and outputs. Automated checks catch many issues before human review.</p>
+    <h2>Mixed-language environments</h2>
+    <p>Some teams use SAS for datasets and R for graphics or specific analyses. Clear documentation of which language produced which output, and validation in each environment, keeps the package coherent for reviewers.</p>
+    <h2>Example workflow (illustrative)</h2>
+    <p>Programmers build ADaM datasets in SAS using a standard macro library. Efficacy figures are produced in R using locked package versions. Key efficacy tables are double programmed, one version in each language, and differences are resolved before the final run.</p>
   </div>
 </section>
 <section class="bg-light">

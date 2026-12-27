@@ -91,6 +91,21 @@
     <p>Limits on total blood drawn mean some samples are missed. The database should distinguish missed for volume reasons from other missing data.</p>
     <h2>Caregiver diaries</h2>
     <p>ePRO devices for caregivers need language versions and training. Data must show who completed each entry.</p>
+    <h2>Planning pediatric data collection</h2>
+    <p>Pediatric studies often span several age groups, each with different assessments, sampling limits and consent rules. Mapping these differences before database build prevents complex fixes later.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Age-related factor</th><th>Data management implication</th></tr></thead><tbody><tr><td>Different assessments by age</td><td>Forms or fields shown only for relevant age groups</td></tr><tr><td>Blood volume limits</td><td>Sampling schedules that vary by weight, with tracking of missed samples</td></tr><tr><td>Formulations</td><td>Dose recorded in the units of the formulation used</td></tr><tr><td>Consent and assent</td><td>Different forms by age, tracked per participant</td></tr><tr><td>Reporter of outcomes</td><td>Child, caregiver or clinician, recorded per assessment</td></tr></tbody></table></div>
+    <h2>Age-group cohorts</h2>
+    <p>Many pediatric programs enroll older children first, then younger age groups after safety and PK review. The database must support cohort assignment by age at enrollment, and data cuts by age group for review committees.</p>
+    <h2>Dosing accuracy</h2>
+    <p>Weight-based dosing means that errors in recorded weight or units directly affect dose checks. Edit checks compare weight with previous visits and age-appropriate ranges, and flag doses outside the protocol range for the recorded weight.</p>
+    <h2>Developmental and growth data</h2>
+    <p>Long-term pediatric studies may collect developmental milestones and growth over time. Consistent measurement methods, documented growth standards and derivation of z-scores in analysis datasets support analyses of long-term safety.</p>
+    <h2>Extrapolation support</h2>
+    <p>Pediatric programs often rely partly on extrapolation from adult data. PK, PD and safety data from pediatric studies then need to be comparable with adult datasets, with aligned variable definitions and units.</p>
+    <h2>Pediatric sites in Latin America</h2>
+    <p>Studies including pediatric sites in Latin America need local-language assent forms, caregiver diaries in Spanish or Portuguese and attention to how age-based consent rules apply in each country. Data management tracks the consent version used for each participant.</p>
+    <h2>Example check (illustrative)</h2>
+    <p>A recorded weight at visit 3 is much lower than at visits 1 and 2 for the same child. An edit check flags the value. The site confirms an entry error in units, corrects it and the dose check is re-evaluated.</p>
   </div>
 </section>
 
