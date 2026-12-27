@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Graphical Multiple Testing and Gatekeeping | InsightBio</title>
+  <meta name="description" content="Graphical approaches to multiple testing explained: gatekeeping, fixed sequence, alpha splitting and recycling, examples and what to pre-specify for FDA." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/graphical-multiple-testing-procedures.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Graphical Multiple Testing and Gatekeeping | InsightBio" />
+  <meta property="og:description" content="Graphical approaches to multiple testing explained: gatekeeping, fixed sequence, alpha splitting and recycling, examples and what to pre-specify for FDA." />
+  <meta property="og:url" content="https://insightbio.ai/graphical-multiple-testing-procedures.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Graphical Multiple Testing and Gatekeeping | InsightBio" />
+  <meta name="twitter:description" content="Graphical approaches to multiple testing explained: gatekeeping, fixed sequence, alpha splitting and recycling, examples and what to pre-specify for FDA." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Graphical Multiple Testing and Gatekeeping", "item": "https://insightbio.ai/graphical-multiple-testing-procedures.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Graphical Multiple Testing and Gatekeeping", "description": "Graphical approaches to multiple testing explained: gatekeeping, fixed sequence, alpha splitting and recycling, examples and what to pre-specify for FDA.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/graphical-multiple-testing-procedures.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Graphical Multiple Testing and Gatekeeping</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Graphical Multiple Testing and Gatekeeping</h1>
+  <p>Controlling error across many hypotheses, visually.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Trials often test several hypotheses: multiple doses, endpoints or populations. Without control, the chance of at least one false positive grows. Gatekeeping and graphical procedures control the familywise error rate while letting alpha flow from successful hypotheses to others. FDA's guidance on multiple endpoints discusses these approaches.</p>
+    <h2>Common strategies</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Strategy</th><th>How it works (illustrative)</th></tr></thead><tbody><tr><td>Fixed sequence</td><td>Test in order; stop at first failure</td></tr><tr><td>Bonferroni split</td><td>Divide alpha among hypotheses</td></tr><tr><td>Holm</td><td>Step-down Bonferroni; more powerful</td></tr><tr><td>Gatekeeping</td><td>Primary family must succeed before secondary family is tested</td></tr><tr><td>Graphical</td><td>Nodes hold alpha; edges show how alpha passes on after success</td></tr></tbody></table></div>
+    <h2>Graphical approach</h2>
+    <p>Each hypothesis is a node with an initial share of alpha. Arrows with weights show where alpha moves if a hypothesis is rejected. The graph makes the strategy easy to review and communicate. Many classic procedures can be represented as graphs.</p>
+    <h2>Example (illustrative)</h2>
+    <p>Two doses (high, low) and two endpoints (primary, key secondary). Alpha is split between the high-dose and low-dose primary tests. If a dose's primary test succeeds, its alpha passes to that dose's secondary. If both tests for one dose succeed, remaining alpha can pass to the other dose.</p>
+    <h2>Pre-specification</h2>
+    <p>The graph, weights and testing order must be fixed in the SAP before unblinding. Changing them after seeing results invalidates error control.</p>
+    <h2>Practical tips</h2>
+    <ul class="check-list"><li>Put the most important and most likely to succeed hypotheses first.</li><li>Simulate power for each hypothesis under realistic scenarios.</li><li>Keep the graph understandable; complex graphs confuse reviewers.</li></ul>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics CRO</a> team designs and simulates testing strategies. See <a href="multiplicity-clinical-trials.html">multiplicity</a>.</p>
+    <p>These points are general. Confirm testing strategies with regulators and your study team.</p>
+  <h2>Example testing table (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Hypothesis</th><th>Initial alpha</th><th>Passes to on success</th></tr></thead><tbody><tr><td>H1: high dose, primary</td><td>0.0125</td><td>H3 (100%)</td></tr><tr><td>H2: low dose, primary</td><td>0.0125</td><td>H4 (100%)</td></tr><tr><td>H3: high dose, secondary</td><td>0</td><td>H2 (100%)</td></tr><tr><td>H4: low dose, secondary</td><td>0</td><td>H1 (100%)</td></tr></tbody></table></div>
+    <p>One-sided total alpha 0.025. Weights and alpha values are illustrative and must be chosen for each study.</p>
+    <h2>Software</h2>
+    <p>Validated software implements graphical procedures and computes adjusted p-values. Programs and outputs should show which hypotheses were rejected at each step.</p>
+    <h2>Communication</h2>
+    <p>Including the graph in the protocol and SAP helps ethics committees, DMCs and regulators understand the strategy quickly.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="multiplicity-clinical-trials.html"><strong>Multiplicity in clinical trials</strong><span>Controlling false positives</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="adaptive-designs-phase-2-3.html"><strong>Adaptive designs in Phase 2 and 3</strong><span>Options, FDA expectations, operations</span></a>
+      <a class="link-card" href="oncology-trial-statistics.html"><strong>Statistics for oncology trials</strong><span>PFS, OS, ORR and more</span></a>
+      <a class="link-card" href="composite-endpoints-clinical-trials.html"><strong>Composite endpoints</strong><span>Combining outcomes</span></a>
+      <a class="link-card" href="multiple-sclerosis-phase-1.html"><strong>Multiple Sclerosis Phase 1 Trials</strong><span>How to plan Phase 1 for multiple sclerosis drugs</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
