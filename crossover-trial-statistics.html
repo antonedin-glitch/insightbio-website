@@ -93,6 +93,21 @@
     <ul class="check-list"><li>Conditions that change over time, such as acute illness.</li><li>Treatments with permanent or very long effects.</li><li>Endpoints such as death or cure.</li><li>Long half-lives that make washout impractical.</li></ul>
     <h2>Reporting</h2>
     <p>Report results by period and sequence as well as the overall treatment estimate, so readers can see period effects and any unexpected patterns.</p>
+    <h2>Design choices and what they allow</h2>
+    <p>Different crossover designs answer different questions. Choosing the design depends on the number of treatments, expected variability and concerns about carryover.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Design</th><th>Periods</th><th>What it allows</th></tr></thead><tbody><tr><td>2x2 (AB/BA)</td><td>2</td><td>Efficient comparison of two treatments</td></tr><tr><td>Williams design</td><td>Equal to number of treatments</td><td>Balance for first-order carryover with three or more treatments</td></tr><tr><td>Partial replicate</td><td>3</td><td>Estimate within-participant variability of the reference</td></tr><tr><td>Full replicate</td><td>4</td><td>Estimate within-participant variability of both treatments</td></tr><tr><td>Extra-period design</td><td>3 or more</td><td>Some ability to estimate carryover</td></tr></tbody></table></div>
+    <h2>Washout planning</h2>
+    <p>The washout should be long enough for drug and effects to disappear, often based on several half-lives of the drug and any active metabolites. For PD endpoints, the time for effects to return to baseline may be longer than PK suggests. Pre-dose measurements in each period help confirm adequate washout.</p>
+    <h2>Within-participant variability</h2>
+    <p>The efficiency of a crossover comes from comparing treatments within the same person. The within-participant coefficient of variation drives sample size. Estimates from earlier studies with similar designs and populations are the most reliable inputs.</p>
+    <h2>Binary and time-to-event outcomes</h2>
+    <p>Crossover designs work best with continuous outcomes measured at the end of each period. Binary outcomes can be analyzed with methods that account for pairing, such as conditional logistic models or McNemar-type approaches. Time-to-event outcomes are rarely suitable because events may not reset between periods.</p>
+    <h2>Period-specific baselines</h2>
+    <p>When baselines are measured in each period, analyses can adjust for period baseline. This may improve precision but must be pre-specified. In some situations, adjusting for period baselines can introduce bias if carryover affects them.</p>
+    <h2>Dropouts</h2>
+    <p>Participants who drop out after period 1 provide limited information about the within-participant comparison. Mixed models can include them under missing-at-random assumptions, but sensitivity analyses using completers only help assess robustness.</p>
+    <h2>Example (illustrative)</h2>
+    <p>A three-treatment PD study uses a Williams design with six sequences. The mixed model includes treatment, period and sequence as fixed effects and participant as random. Pairwise treatment comparisons are adjusted for multiplicity as specified in the SAP.</p>
   </div>
 </section>
 
