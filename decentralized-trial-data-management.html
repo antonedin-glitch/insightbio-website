@@ -84,6 +84,21 @@
     <p>These points are general. Confirm decentralized designs with FDA and your team.</p>
   <h2>Example data flow checklist (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Check</th><th>Frequency</th></tr></thead><tbody><tr><td>ePRO compliance report</td><td>Weekly</td></tr><tr><td>Home visit source review</td><td>Per visit</td></tr><tr><td>Local lab unit check</td><td>Per transfer</td></tr><tr><td>Wearable transfer reconciliation</td><td>Monthly</td></tr></tbody></table></div>
+    <h2>Why decentralized data need extra planning</h2>
+    <p>In a site-based trial, most data pass through one coordinator who knows the protocol. In a decentralized or hybrid trial, data are created by participants, home nurses, local labs, devices and remote investigators, often in different systems. Each handoff is a point where data can be delayed, duplicated or lost. Data management has to design these handoffs on purpose rather than discover them during cleaning.</p>
+    <h2>Building the data flow map</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Question</th><th>Example answer</th><th>Why it matters</th></tr></thead><tbody><tr><td>Where is the data point created?</td><td>ePRO app on participant's phone</td><td>Defines the system of record</td></tr><tr><td>Who can change it?</td><td>Participant only, within a time window</td><td>Audit trail and ALCOA+</td></tr><tr><td>How does it reach the database?</td><td>Nightly transfer to EDC</td><td>Sets reconciliation timing</td></tr><tr><td>What identifies it?</td><td>Subject ID, visit, date and time</td><td>Prevents mismatches</td></tr><tr><td>Who reviews it and when?</td><td>Site within days; data manager weekly</td><td>Oversight evidence</td></tr></tbody></table></div>
+    <p>A diagram built from these answers, attached to the data management plan, becomes the shared reference for the sponsor, vendors and sites.</p>
+    <h2>Source data and the system of record</h2>
+    <p>For each data type, the plan should say which system holds the source. For ePRO, the app vendor's database is usually the source, and the EDC holds a copy. For home nursing, the nurse's visit record is the source. Being clear about this avoids duplicate entry and helps inspectors verify data.</p>
+    <h2>Timing and visit windows</h2>
+    <p>Remote activities can happen at any hour and may fall outside visit windows. Time stamps, including time zone, need to be captured so that windows can be checked correctly. This matters for participants and staff in different time zones, which is common in US and Latin American studies.</p>
+    <h2>Device and app data</h2>
+    <p>Wearables and apps can produce large volumes of data. The study should decide in advance which derived values go into the analysis, how raw data are stored, how device changes or failures are recorded, and how compliance (for example, hours of wear per day) is measured. Validation of the transfer, not just the device, is part of the plan.</p>
+    <h2>Identity and participant support</h2>
+    <p>When participants enter data themselves, identity checks, account set-up and support lines matter. Lost phones, new numbers and app updates create gaps. A help line in the participant's language and a clear process for re-provisioning devices keep data flowing.</p>
+    <h2>Reconciliation routines</h2>
+    <p>Each external source is reconciled against EDC visit records on a regular schedule: expected entries versus received, matching identifiers and dates, and flags for duplicates. Findings are sent to the responsible party, whether the site, the vendor or the participant support team.</p>
   </div>
 </section>
 
