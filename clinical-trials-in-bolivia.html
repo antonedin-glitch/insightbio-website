@@ -101,6 +101,15 @@
     <p>Many participants speak Quechua or Aymara as a first language. Consent may need translation, oral explanation by trained staff and witnesses where participants cannot read. Ethics committees will review these processes.</p>
     <h2>Common pitfalls</h2>
     <ul class="check-list"><li>Using sea-level reference ranges at altitude.</li><li>Underestimating shipping time to US labs.</li><li>Assuming one city represents the whole country.</li></ul>
+    <h2>Handling altitude in the database</h2>
+    <p>Because Bolivian sites can sit at very different altitudes, the data system should know where each measurement was taken. This avoids false safety flags and misleading pooled summaries.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Data item</th><th>Why altitude matters</th><th>Practical handling</th></tr></thead><tbody><tr><td>Hemoglobin and hematocrit</td><td>Higher values are normal at altitude</td><td>Site-specific reference ranges in the EDC and lab data</td></tr><tr><td>Oxygen saturation</td><td>Lower resting values at altitude</td><td>Eligibility and alert limits set per site</td></tr><tr><td>Heart rate and blood pressure</td><td>Can differ with altitude and acclimatization</td><td>Record site altitude as a site attribute</td></tr><tr><td>Exercise and lung function tests</td><td>Results depend on ambient oxygen</td><td>Analyze by site or adjust for altitude</td></tr></tbody></table></div>
+    <h2>Site-level reference ranges</h2>
+    <p>Each laboratory's reference ranges, and the altitude of the site, should be stored with the lab data. Edit checks and medical review then compare values against the right ranges, rather than flagging normal highland results as abnormal.</p>
+    <h2>Pooling highland and lowland data</h2>
+    <p>When a study includes La Paz or El Alto alongside Santa Cruz or sites in other countries, the SAP can pre-specify altitude group as a covariate or subgroup for endpoints that altitude affects. This keeps the main analysis interpretable and shows whether effects are consistent.</p>
+    <h2>Example (illustrative)</h2>
+    <p>A study enrolls in Santa Cruz and La Paz. Without site-specific ranges, many La Paz hemoglobin values would be flagged high. Loading each lab's ranges into the database before first patient in prevents hundreds of unnecessary queries.</p>
   </div>
 </section>
 <section class="bg-light">
