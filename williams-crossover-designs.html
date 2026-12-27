@@ -85,6 +85,18 @@
     <p>These points are general. Confirm design choices with FDA.</p>
   <h2>Replicate and partial replicate options</h2>
     <p>Highly variable drugs may need replicate crossover designs, where the reference is given twice, to estimate within-subject variability. These are different from Williams designs but often compared when planning bioequivalence studies.</p>
+    <h2>Comparing crossover layouts</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Design</th><th>Sequences</th><th>Balance property</th></tr></thead><tbody><tr><td>Simple two-period (AB/BA)</td><td>2</td><td>Each treatment in each period</td></tr><tr><td>Latin square</td><td>As many as treatments</td><td>Each treatment once per period and per sequence</td></tr><tr><td>Williams design, even number of treatments</td><td>One Latin square</td><td>Each treatment follows every other treatment equally often</td></tr><tr><td>Williams design, odd number of treatments</td><td>Two Latin squares</td><td>Same first-order balance needs twice as many sequences</td></tr><tr><td>Replicate designs</td><td>Varies</td><td>Repeated treatments to estimate within-subject variability</td></tr></tbody></table></div>
+    <h2>What balance does and does not protect against</h2>
+    <p>Williams designs are balanced for first-order carryover, meaning the effect of the treatment in the period just before. This lets the model estimate carryover separately from treatment effects if needed. They do not balance higher-order carryover, so adequate washout remains the main protection.</p>
+    <h2>Sample size and allocation</h2>
+    <p>Participants are usually allocated equally to sequences so that balance holds. Sample size depends on within-subject variability and the number of comparisons. Planning extra participants for dropouts helps, because uneven dropout across sequences reduces balance.</p>
+    <h2>Modeling</h2>
+    <p>A typical analysis uses a mixed model with fixed effects for sequence, period and treatment, and participant as a random effect. Including a carryover term is a design choice that should be pre-specified, since it can reduce precision for treatment comparisons.</p>
+    <h2>Data management for multi-period studies</h2>
+    <p>Each period has its own dosing, sampling and safety data. The EDC should clearly record period, sequence and treatment for every visit, and reconciliation with the randomization schedule confirms that participants received treatments in the assigned order.</p>
+    <h2>Example (illustrative)</h2>
+    <p>A three-treatment study uses a Williams design with six sequences, because the number of treatments is odd. Twelve participants per sequence give balance for first-order carryover, and the analysis model is pre-specified in the statistical analysis plan.</p>
   </div>
 </section>
 

@@ -85,6 +85,17 @@
   <h2>Example (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Analysis</th><th>Hazard ratio (95% CI)</th></tr></thead><tbody><tr><td>ITT</td><td>0.85 (0.68 to 1.06)</td></tr><tr><td>RPSFT adjusted</td><td>0.70 (0.52 to 0.95)</td></tr><tr><td>IPCW adjusted</td><td>0.73 (0.55 to 0.98)</td></tr></tbody></table></div>
     <p>Adjusted estimates suggest a larger effect, but rely on assumptions that should be discussed.</p>
+    <h2>Comparing common approaches</h2>
+    <p>Each method answers a slightly different question and depends on assumptions that cannot be fully tested from the data.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Method</th><th>Basic idea</th><th>Key assumption</th></tr></thead><tbody><tr><td>Censoring at switch</td><td>Stop follow-up when a patient switches</td><td>Switching is unrelated to prognosis, rarely plausible</td></tr><tr><td>Excluding switchers</td><td>Remove patients who switched</td><td>Same problem, plus loss of randomization</td></tr><tr><td>RPSFT model</td><td>Estimate how treatment changes survival time</td><td>Treatment effect is the same whenever it is received</td></tr><tr><td>IPCW</td><td>Censor at switch and reweight remaining patients</td><td>All factors driving switching and outcome are measured</td></tr><tr><td>Two-stage methods</td><td>Estimate effect of switching after a secondary baseline</td><td>Switching happens near a defined event, such as progression</td></tr></tbody></table></div>
+    <h2>Choosing a method</h2>
+    <p>The choice depends on how and when switching happened. RPSFT keeps randomization but assumes a common treatment effect. IPCW needs rich time-varying data on prognostic factors. Two-stage methods fit when switching mostly occurs at progression. Sensitivity analyses with more than one method show how robust conclusions are.</p>
+    <h2>Planning before database lock</h2>
+    <p>Adjustment methods should be pre-specified in the statistical analysis plan, including the variables used for IPCW and the handling of recensoring for RPSFT. Planning after seeing results weakens credibility with regulators and health technology assessment bodies.</p>
+    <h2>Data collection for adjustment</h2>
+    <p>The CRF should capture the date and reason for switching, disease status at switching, and prognostic factors over time. Missing time-varying data limits IPCW, so data management should track these fields closely.</p>
+    <h2>Interpreting adjusted results</h2>
+    <p>Adjusted estimates describe what survival might have been without switching under the method's assumptions. They complement, but do not replace, the intention-to-treat analysis, which remains the primary randomized comparison in most trials.</p>
   </div>
 </section>
 

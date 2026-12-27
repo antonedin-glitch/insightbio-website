@@ -82,6 +82,19 @@
     <p>These points are general. Confirm methods with your microbiome experts.</p>
   <h2>Sample handling checklist (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Step</th><th>Requirement</th></tr></thead><tbody><tr><td>Collection</td><td>Kit with stabilizer or immediate freezing</td></tr><tr><td>Shipping</td><td>Frozen, temperature logged</td></tr><tr><td>Storage</td><td>-80 C, freeze-thaw cycles recorded</td></tr></tbody></table></div>
+    <h2>Common microbiome endpoints</h2>
+    <p>Microbiome studies can report many outcomes. The protocol and statistical analysis plan should name which ones are primary and which are exploratory.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Endpoint type</th><th>Examples</th><th>Typical considerations</th></tr></thead><tbody><tr><td>Alpha diversity</td><td>Richness, Shannon index</td><td>Sensitive to sequencing depth</td></tr><tr><td>Beta diversity</td><td>Bray-Curtis, UniFrac distances</td><td>Usually tested with permutation methods</td></tr><tr><td>Relative abundance</td><td>Abundance of selected taxa</td><td>Compositional data, many zeros</td></tr><tr><td>Functional profiles</td><td>Predicted or measured gene pathways</td><td>Depends on sequencing method</td></tr><tr><td>Engraftment</td><td>Donor strain detection after microbiome therapy</td><td>Needs donor and baseline samples</td></tr><tr><td>Metabolites</td><td>Short-chain fatty acids, bile acids</td><td>Separate assay and data flow</td></tr></tbody></table></div>
+    <h2>Compositional data and zeros</h2>
+    <p>Sequencing gives relative, not absolute, abundance. An increase in one taxon makes others look lower even if they did not change. Methods designed for compositional data, such as log-ratio transformations, help, and the handling of zero counts should be pre-specified because results can depend on it.</p>
+    <h2>Multiplicity and exploratory findings</h2>
+    <p>Testing hundreds of taxa produces false positives by chance. Analyses should control the false discovery rate and label taxon-level findings as exploratory unless a specific hypothesis was pre-specified.</p>
+    <h2>Linking microbiome and clinical data</h2>
+    <p>Microbiome results are often analyzed together with clinical outcomes, diet, antibiotic use and concomitant medicines. Collecting these variables consistently in the EDC is essential, since antibiotics in particular can change the microbiome strongly.</p>
+    <h2>Reproducibility of bioinformatics pipelines</h2>
+    <p>Results depend on pipeline choices such as reference databases, filtering thresholds and software versions. Recording the pipeline version and parameters for each analysis lets results be reproduced and explained to regulators or journal reviewers.</p>
+    <h2>Example (illustrative)</h2>
+    <p>A study plans Shannon diversity at week 8 as a key secondary endpoint. Samples are rarefied or depth-adjusted as pre-specified, antibiotic use is captured as a covariate, and taxon-level differences are reported with false discovery rate control as exploratory results.</p>
   </div>
 </section>
 
