@@ -98,6 +98,21 @@
     <p>Tables should show the number of non-missing values used for each statistic.</p>
     <h2>Figures</h2>
     <p>Box plots show median, IQR and outliers together.</p>
+    <h2>Matching statistics to variable type</h2>
+    <p>Choosing summary statistics is easier when the variable type and expected distribution are known in advance. A simple guide helps SAP authors and programmers stay consistent across tables.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Variable type</th><th>Typical summary</th><th>Notes</th></tr></thead><tbody><tr><td>Continuous, symmetric</td><td>n, mean, SD, median, min, max</td><td>Showing both mean and median helps readers judge shape</td></tr><tr><td>Continuous, skewed</td><td>n, median, quartiles, min, max</td><td>Mean may also be shown for completeness</td></tr><tr><td>PK concentrations and parameters</td><td>n, geometric mean, geometric CV, arithmetic mean, SD</td><td>Tmax summarized by median and range</td></tr><tr><td>Counts of events</td><td>n, mean, or event rates per exposure time</td><td>Exposure-adjusted rates when follow-up differs</td></tr><tr><td>Categorical</td><td>n and percentage</td><td>State the denominator</td></tr><tr><td>Time to event</td><td>Kaplan-Meier median and quartiles</td><td>Not simple means of observed times</td></tr></tbody></table></div>
+    <h2>Why both mean and median are often shown</h2>
+    <p>Showing both allows readers to see skewness at a glance. If the mean is much larger than the median, a few high values are pulling it up. This helps interpret results without needing a plot for every variable.</p>
+    <h2>Change from baseline</h2>
+    <p>For change from baseline, summaries should be based on participants with both baseline and post-baseline values. Tables often show baseline, post-baseline and change, each with its own n, so readers understand how many contributed to each statistic.</p>
+    <h2>Percent change pitfalls</h2>
+    <p>Percent change from baseline can be unstable when baseline values are close to zero, producing extreme percentages. Absolute change or ratios on the log scale may be more informative for such variables.</p>
+    <h2>Geometric CV</h2>
+    <p>For log-normal data, the geometric coefficient of variation is calculated from the standard deviation of log values, not from the arithmetic SD and mean. SAPs should state the formula so programmers use the same method.</p>
+    <h2>Precision and rounding</h2>
+    <p>A common convention reports means and medians with one more decimal than the raw data and SDs with two more, but conventions vary. What matters is consistency and pre-specification.</p>
+    <h2>Example (illustrative)</h2>
+    <p>A biomarker has many values near the lower limit and a few very high values. The SAP specifies median and quartiles as the main summaries, with the mean shown for completeness, and analyses on the log scale, so tables are not dominated by a few extreme results.</p>
   </div>
 </section>
 
