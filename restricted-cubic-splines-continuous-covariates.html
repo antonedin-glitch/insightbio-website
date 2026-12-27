@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restricted Cubic Splines for Continuous Covariates | InsightBio</title>
+  <meta name="description" content="How restricted cubic splines model non-linear effects of age, dose, baseline values or exposure, how knots are placed, and how to report spline results clearly." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/restricted-cubic-splines-continuous-covariates.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Restricted Cubic Splines for Continuous Covariates | InsightBio" />
+  <meta property="og:description" content="How restricted cubic splines model non-linear effects of age, dose, baseline values or exposure, how knots are placed, and how to report spline results clearly." />
+  <meta property="og:url" content="https://insightbio.ai/restricted-cubic-splines-continuous-covariates.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Restricted Cubic Splines for Continuous Covariates | InsightBio" />
+  <meta name="twitter:description" content="How restricted cubic splines model non-linear effects of age, dose, baseline values or exposure, how knots are placed, and how to report spline results clearly." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Restricted Cubic Splines for Continuous Covariates", "item": "https://insightbio.ai/restricted-cubic-splines-continuous-covariates.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Restricted Cubic Splines for Continuous Covariates", "description": "How restricted cubic splines model non-linear effects of age, dose, baseline values or exposure, how knots are placed, and how to report spline results clearly.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/restricted-cubic-splines-continuous-covariates.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Restricted Cubic Splines for Continuous Covariates</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Restricted Cubic Splines for Continuous Covariates</h1>
+  <p>Modeling non-linear effects without cutting.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Many relationships in clinical data are not straight lines: risk may rise slowly at low exposure and steeply at high exposure. Restricted cubic splines let a regression model follow a smooth curve while staying stable at the extremes of the data.</p>
+    <h2>What a spline is</h2>
+    <p>A cubic spline joins cubic polynomial pieces at points called knots, so the curve is smooth where pieces meet. A restricted (natural) cubic spline forces the curve to be linear beyond the outer knots, where data are sparse and polynomials tend to swing wildly.</p>
+    <h2>Knots and degrees of freedom</h2>
+    <p>With k knots, a restricted cubic spline uses k minus 1 parameters. Three to five knots are usually enough. A common convention places knots at fixed percentiles of the covariate: for three knots, the 10th, 50th and 90th; for four, the 5th, 35th, 65th and 95th; for five, the 5th, 27.5th, 50th, 72.5th and 95th. Knot positions matter less than the number of knots.</p>
+    <h2>Why not cut into categories</h2>
+    <p>Splitting a continuous variable into groups loses information, assumes risk jumps at arbitrary cut points and is flat within each group. See <a href="dichotomizing-continuous-variables.html">dichotomizing continuous variables</a>. Splines keep the full information and let the data show the shape.</p>
+    <h2>Testing non-linearity</h2>
+    <p>The spline terms beyond the linear one can be tested jointly. A non-significant test does not prove linearity, but a clear curve with a significant test supports keeping the spline.</p>
+    <h2>Reporting</h2>
+    <p>Coefficients of spline terms are not interpretable on their own. Report a plot of the estimated effect against the covariate with a confidence band, and effects at chosen values (for example the odds ratio at age 70 versus age 50).</p>
+    <h2>Use in confirmatory trials</h2>
+    <p>Pre-specify any spline for covariate adjustment in the SAP, including number of knots and how positions are chosen, to avoid data-driven choices. See <a href="covariate-adjustment-clinical-trials.html">covariate adjustment</a>.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team models non-linear covariate and exposure effects in R and SAS.</p>
+    <p>These points are general. Confirm methods in your SAP.</p>
+  <h2>Choosing the number of knots</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Knots</th><th>Parameters used</th><th>Typical use</th></tr></thead><tbody><tr><td>3</td><td>2</td><td>Small samples, simple curvature</td></tr><tr><td>4</td><td>3</td><td>A common default for moderate samples</td></tr><tr><td>5</td><td>4</td><td>Large samples or more complex shapes</td></tr></tbody></table></div>
+    <p>More knots allow more wiggle but cost degrees of freedom and risk overfitting. With few events, even three knots may be too many for several covariates at once.</p>
+    <h2>Example uses in clinical research</h2>
+    <ul class="check-list"><li><strong>Exposure-response:</strong> modeling how response changes with drug concentration without assuming linearity. See <a href="exposure-response-analysis.html">exposure-response analysis</a>.</li><li><strong>Baseline severity:</strong> adjusting for a baseline score whose relation to outcome flattens at the extremes.</li><li><strong>Age effects:</strong> risks that rise faster in older patients.</li><li><strong>Treatment-by-covariate interaction:</strong> a spline for a biomarker interacting with treatment shows how benefit varies across the biomarker range.</li></ul>
+    <h2>Alternatives</h2>
+    <p>Fractional polynomials choose powers of the covariate from a pre-defined set; they work well for monotone shapes. Penalized splines and generalized additive models choose smoothness from the data. All of these avoid arbitrary cut points.</p>
+    <h2>Practical checks</h2>
+    <p>Plot the fitted curve with the data distribution (a rug plot or histogram) underneath, so readers can see where the curve is supported by data and where it extrapolates. Check that results do not change much with small changes in knot positions.</p>
+    <h2>Communicating to non-statisticians</h2>
+    <p>A single clear figure, with the reference value marked and effects reported at a few clinically meaningful values, usually communicates better than any table of spline coefficients.</p>
+    <h2>Software</h2>
+    <p>Splines are available in standard tools, for example the rms and splines packages in R and the EFFECT statement in several SAS procedures. Programming should be validated like any other analysis.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="dichotomizing-continuous-variables.html"><strong>Dichotomizing continuous variables</strong><span>The cost of cut-points</span></a>
+      <a class="link-card" href="covariate-adjustment-clinical-trials.html"><strong>Covariate adjustment</strong><span>ANCOVA and FDA guidance</span></a>
+      <a class="link-card" href="exposure-response-analysis.html"><strong>Exposure-response</strong><span>Linking PK to effect</span></a>
+      <a class="link-card" href="binary-endpoints-logistic-regression.html"><strong>Binary endpoints</strong><span>Response rates and logistic regression</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="hidradenitis-suppurativa-trial-endpoints.html"><strong>Hidradenitis Suppurativa Trial Endpoints</strong><span>Endpoints in hidradenitis suppurativa trials</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
