@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waterfall Plots for Tumor Response | InsightBio</title>
+  <meta name="description" content="How waterfall plots show each patient&#x27;s best percentage change in tumor size, how to derive the values from RECIST data and what to watch for when reading them." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/waterfall-plots-tumor-response.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Waterfall Plots for Tumor Response | InsightBio" />
+  <meta property="og:description" content="How waterfall plots show each patient&#x27;s best percentage change in tumor size, how to derive the values from RECIST data and what to watch for when reading them." />
+  <meta property="og:url" content="https://insightbio.ai/waterfall-plots-tumor-response.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Waterfall Plots for Tumor Response | InsightBio" />
+  <meta name="twitter:description" content="How waterfall plots show each patient&#x27;s best percentage change in tumor size, how to derive the values from RECIST data and what to watch for when reading them." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Waterfall Plots for Tumor Response", "item": "https://insightbio.ai/waterfall-plots-tumor-response.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Waterfall Plots for Tumor Response", "description": "How waterfall plots show each patient's best percentage change in tumor size, how to derive the values from RECIST data and what to watch for when reading them.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/waterfall-plots-tumor-response.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Waterfall Plots for Tumor Response</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Waterfall Plots for Tumor Response</h1>
+  <p>Showing best percentage change per patient.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">A waterfall plot shows one vertical bar per patient, sorted from largest increase to largest decrease in tumor size. It gives an immediate picture of how many patients had shrinkage and how deep it was, and is a staple of early oncology reports.</p>
+    <h2>Deriving the values</h2>
+    <p>For each patient, the best percentage change from baseline in the sum of target lesion diameters is calculated across post-baseline assessments. Under RECIST 1.1, a decrease of at least 30% meets the size criterion for partial response, and an increase of at least 20% with an absolute increase of at least 5 mm meets the target-lesion criterion for progression. Reference lines at −30% and +20% are commonly drawn. See <a href="recist-oncology-data-management.html">RECIST data management</a>.</p>
+    <h2>Coloring and annotation</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Element</th><th>Typical use</th></tr></thead><tbody><tr><td>Bar color</td><td>Best overall response (CR, PR, SD, PD) or dose level</td></tr><tr><td>Markers</td><td>Ongoing treatment, biomarker status</td></tr><tr><td>Reference lines</td><td>−30% and +20%</td></tr></tbody></table></div>
+    <h2>Cautions</h2>
+    <p>The bar reflects target lesions only; a patient can show shrinkage in target lesions yet have progression because of new lesions or non-target progression. Bars should be colored by overall response to avoid misreading. Patients without post-baseline measurements are often excluded, which should be stated with numbers.</p>
+    <h2>Capping values</h2>
+    <p>Very large increases are sometimes capped (for example at +100%) for readability, with a footnote.</p>
+    <h2>In dose escalation</h2>
+    <p>Waterfall plots by dose cohort help spot early activity signals in Phase 1, though small numbers limit conclusions.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team produces oncology figures from RECIST data. See <a href="objective-response-rate-analysis.html">objective response rate analysis</a>.</p>
+    <p>These points are general. Confirm conventions in your SAP.</p>
+  <h2>Worked example (illustrative)</h2>
+    <p>A patient's baseline sum of target lesion diameters is 80 mm. Later assessments show 64 mm and 52 mm. The best percentage change is (52 − 80) / 80 = −35%, meeting the size criterion for partial response if confirmed and if non-target and new lesion findings agree.</p>
+    <h2>Missing and unevaluable assessments</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Situation</th><th>Handling</th></tr></thead><tbody><tr><td>No post-baseline target measurements</td><td>Excluded from plot, counted in footnote</td></tr><tr><td>Lesion not measurable at a visit</td><td>Visit may be not evaluable</td></tr><tr><td>Lymph nodes</td><td>Short axis used under RECIST 1.1</td></tr></tbody></table></div>
+    <h2>Variants</h2>
+    <p>Waterfall plots can show best change in biomarkers such as PSA or circulating tumor DNA, with appropriate reference lines.</p>
+    <h2>Pairing with other figures</h2>
+    <p>Swimmer plots add duration; spider plots show change over time. Together they tell the response story. See <a href="swimmer-and-spider-plots.html">swimmer and spider plots</a>.</p>
+    <h2>Data source</h2>
+    <p>Values come from ADaM tumor datasets with derived percentage change, traceable to SDTM tumor results.</p>
+    <h2>Review use</h2>
+    <p>Medical monitors use interim waterfall plots to discuss activity at dose escalation meetings, alongside safety data.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="recist-oncology-data-management.html"><strong>RECIST data management</strong><span>Tumor assessments in the database</span></a>
+      <a class="link-card" href="objective-response-rate-analysis.html"><strong>Objective response rate analysis</strong><span>ORR and duration of response</span></a>
+      <a class="link-card" href="clinical-data-visualization-review.html"><strong>Visual data review</strong><span>Charts that find data issues faster</span></a>
+      <a class="link-card" href="tables-listings-figures-tlf.html"><strong>Tables, listings and figures</strong><span>TLFs for Phase 1 reports</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="csr-redaction-public-disclosure.html"><strong>CSR Redaction and Public Disclosure</strong><span>How clinical study reports are anonymized and redacted for public</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
