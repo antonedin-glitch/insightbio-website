@@ -88,6 +88,21 @@
     <p>SDTM and ADaM structures should be designed so new arms fit without restructuring. Consistent variable naming across arms simplifies pooled analyses.</p>
     <h2>Documentation</h2>
     <p>Keep a living data management plan with an appendix per arm, so the history of database changes is clear for each arm.</p>
+    <h2>Governance of database changes</h2>
+    <p>Platform trials change often, so data governance matters as much as technical design. Each new arm, closed arm or amendment goes through a defined process before release.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Change</th><th>Data management steps</th><th>Key risk to avoid</th></tr></thead><tbody><tr><td>New arm added</td><td>New modules, edit checks, IRT update, UAT</td><td>Disrupting ongoing arms</td></tr><tr><td>Arm closed for futility</td><td>Stop randomization, keep follow-up forms active</td><td>Losing follow-up data</td></tr><tr><td>Arm graduates</td><td>Data cut, analysis datasets for that arm</td><td>Unclear cutoff dates</td></tr><tr><td>Control changes</td><td>Track which control applies by date</td><td>Wrong comparisons</td></tr><tr><td>New country joins</td><td>Arm availability by site, translations</td><td>Randomizing to unapproved arms</td></tr></tbody></table></div>
+    <h2>Concurrent control handling</h2>
+    <p>Many platform analyses compare an arm only with control participants randomized during the same period. The database must make this easy: randomization date, eligibility for each arm at the time of randomization and the list of arms open at that moment should all be recorded or derivable.</p>
+    <h2>Randomization complexity</h2>
+    <p>Allocation ratios may change as arms open and close, and some participants may be eligible for only some arms. IRT specifications should define these rules clearly, and data management should reconcile IRT data with EDC regularly.</p>
+    <h2>Continuous cleaning</h2>
+    <p>Because decisions happen often, data cannot wait until the end to be cleaned. Rolling review of critical data for each arm, with clear status flags, lets statisticians know which data are ready for each analysis.</p>
+    <h2>Analysis datasets by arm</h2>
+    <p>Analysis datasets are often prepared per arm comparison, while sharing core structures. Version control of datasets and programs per decision point allows decisions to be reproduced later.</p>
+    <h2>Blinding and access control</h2>
+    <p>Different arms may be analyzed at different times. Access controls protect unblinded results so that teams running ongoing arms are not influenced by results from other arms.</p>
+    <h2>Example timeline (illustrative)</h2>
+    <p>A platform opens with two arms and control. Months later a third arm is added through an amendment; data management builds and tests its modules while the first two continue. An interim analysis then closes one arm for futility; its participants continue in follow-up, and the database keeps their forms active until completion.</p>
   </div>
 </section>
 
