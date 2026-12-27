@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Model Selection With AIC and BIC | InsightBio</title>
+  <meta name="description" content="How AIC and BIC compare statistical models, how to interpret differences, why they differ, and how model selection is used in popPK, dose-response and prediction work." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/model-selection-aic-bic.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Model Selection With AIC and BIC | InsightBio" />
+  <meta property="og:description" content="How AIC and BIC compare statistical models, how to interpret differences, why they differ, and how model selection is used in popPK, dose-response and prediction work." />
+  <meta property="og:url" content="https://insightbio.ai/model-selection-aic-bic.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Model Selection With AIC and BIC | InsightBio" />
+  <meta name="twitter:description" content="How AIC and BIC compare statistical models, how to interpret differences, why they differ, and how model selection is used in popPK, dose-response and prediction work." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Model Selection With AIC and BIC", "item": "https://insightbio.ai/model-selection-aic-bic.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Model Selection With AIC and BIC", "description": "How AIC and BIC compare statistical models, how to interpret differences, why they differ, and how model selection is used in popPK, dose-response and prediction work.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/model-selection-aic-bic.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Model Selection With AIC and BIC</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Model Selection With AIC and BIC</h1>
+  <p>Comparing models fairly.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">When several models could describe the data, information criteria balance goodness of fit against complexity. The Akaike information criterion (AIC) and Bayesian information criterion (BIC) are the most common. Lower values indicate a preferred model.</p>
+    <h2>Definitions</h2>
+    <p>AIC = 2k minus 2 times the log-likelihood, where k is the number of estimated parameters. BIC = k times ln(n) minus 2 times the log-likelihood, where n is the sample size. BIC penalizes extra parameters more heavily once n is 8 or more, since ln(n) then exceeds 2.</p>
+    <h2>Interpreting differences</h2>
+    <p>Only differences between models fitted to the same data matter. Commonly cited guidance for AIC: differences up to about 2 suggest substantial support for both models, differences of about 4 to 7 considerably less support for the worse model, and above 10 essentially none.</p>
+    <h2>AIC versus BIC</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Feature</th><th>AIC</th><th>BIC</th></tr></thead><tbody><tr><td>Goal</td><td>Best predictive model</td><td>Most probable true model among candidates</td></tr><tr><td>Penalty</td><td>2 per parameter</td><td>ln(n) per parameter</td></tr><tr><td>Tendency</td><td>Larger models</td><td>Smaller models in large samples</td></tr></tbody></table></div>
+    <h2>Where they are used</h2>
+    <ul class="check-list"><li>Population PK model building, comparing structural and covariate models. See <a href="population-pk-modeling.html">population PK</a>.</li><li>Choosing parametric survival distributions for extrapolation. See <a href="parametric-survival-models.html">parametric survival models</a>.</li><li>Selecting dose-response models in MCP-Mod.</li><li>Comparing covariance structures in mixed models.</li></ul>
+    <h2>Cautions</h2>
+    <p>Information criteria compare candidate models; they do not show that any model fits well. Visual checks, residuals and predictive checks remain essential. Comparisons require the same data and the same outcome scale; transformations of the outcome change the likelihood.</p>
+    <h2>Model averaging</h2>
+    <p>Instead of choosing one model, results can be averaged with weights based on AIC or BIC, reflecting model uncertainty.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team selects and checks models across PK, survival and efficacy analyses.</p>
+    <p>These points are general. Confirm methods with your statistician.</p>
+  <h2>Example (illustrative)</h2>
+    <p>Three candidate parametric survival models fitted to the same data give log-likelihoods of -520.0 (exponential, 1 parameter), -512.0 (Weibull, 2 parameters) and -511.5 (log-normal, 2 parameters). AIC values are 1042.0, 1028.0 and 1027.0. The exponential is clearly worse. The log-normal has the lowest AIC, but the difference from Weibull is only 1, so both fit similarly; plausibility of long-term extrapolation should decide between them.</p>
+    <h2>Nested versus non-nested models</h2>
+    <p>For nested models, likelihood ratio tests are an alternative. AIC and BIC can also compare non-nested models, such as Weibull versus log-normal, where likelihood ratio tests do not apply directly.</p>
+    <h2>Small samples</h2>
+    <p>A corrected AIC (AICc) adds an extra penalty when the sample size is small relative to the number of parameters, reducing the tendency to choose overly complex models.</p>
+    <h2>Mixed models and REML</h2>
+    <p>Models fitted by restricted maximum likelihood can be compared with information criteria only if they have the same fixed effects. To compare fixed effects, use maximum likelihood fits.</p>
+    <h2>Stepwise use</h2>
+    <p>Information criteria are sometimes used to guide stepwise covariate selection, for example in popPK. As with any data-driven selection, the final model may be optimistic; validation checks such as bootstrap and visual predictive checks help. See <a href="model-diagnostics-vpc-gof.html">VPC and goodness of fit</a>.</p>
+    <h2>Reporting</h2>
+    <p>Report all candidate models, their parameters, log-likelihoods and information criteria, not only the selected model.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="population-pk-modeling.html"><strong>Population PK</strong><span>Modeling basics</span></a>
+      <a class="link-card" href="parametric-survival-models.html"><strong>Parametric survival models</strong><span>Exponential, Weibull and related distributions</span></a>
+      <a class="link-card" href="mcp-mod-dose-response.html"><strong>MCP-Mod dose-response</strong><span>Choosing doses for Phase 3</span></a>
+      <a class="link-card" href="model-diagnostics-vpc-gof.html"><strong>Model diagnostics: GOF plots and VPC</strong><span>Checking whether a PK model fits</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="adaptive-dose-selection-drop-the-loser.html"><strong>Adaptive Dose Selection (Drop-the-Loser)</strong><span>How drop-the-loser and other adaptive dose selection designs choose</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>

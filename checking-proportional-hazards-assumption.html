@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checking the Proportional Hazards Assumption | InsightBio</title>
+  <meta name="description" content="How to check proportional hazards in Cox models with Schoenfeld residuals, log-minus-log plots and time interactions, and what to do when the assumption fails." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/checking-proportional-hazards-assumption.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Checking the Proportional Hazards Assumption | InsightBio" />
+  <meta property="og:description" content="How to check proportional hazards in Cox models with Schoenfeld residuals, log-minus-log plots and time interactions, and what to do when the assumption fails." />
+  <meta property="og:url" content="https://insightbio.ai/checking-proportional-hazards-assumption.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Checking the Proportional Hazards Assumption | InsightBio" />
+  <meta name="twitter:description" content="How to check proportional hazards in Cox models with Schoenfeld residuals, log-minus-log plots and time interactions, and what to do when the assumption fails." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Checking the Proportional Hazards Assumption", "item": "https://insightbio.ai/checking-proportional-hazards-assumption.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Checking the Proportional Hazards Assumption", "description": "How to check proportional hazards in Cox models with Schoenfeld residuals, log-minus-log plots and time interactions, and what to do when the assumption fails.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/checking-proportional-hazards-assumption.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Checking the Proportional Hazards Assumption</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Checking the Proportional Hazards Assumption</h1>
+  <p>Schoenfeld residuals, log-log plots and what to do next.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">The Cox model assumes that the hazard ratio between groups is constant over time. When this fails, a single hazard ratio averages a changing effect and can mislead. Checking the assumption is a standard part of survival analysis.</p>
+    <ol class="steps"><li><strong>Kaplan-Meier curves:</strong> crossing or converging curves suggest non-proportional hazards.</li><li><strong>Log-minus-log plots:</strong> plot log(-log(survival)) against log time; roughly parallel curves support proportional hazards.</li><li><strong>Scaled Schoenfeld residuals:</strong> plotted against time, a flat trend supports the assumption; a formal test checks the slope.</li><li><strong>Time interaction:</strong> add treatment times a function of time to the model; a significant term suggests non-proportionality.</li></ol>
+    <h2>Interpreting tests</h2>
+    <p>Formal tests have low power in small trials and can flag trivial departures in large ones. Graphical checks and clinical reasoning matter as much as p-values. A test result should not by itself drive a change in the primary analysis.</p>
+    <h2>If the assumption fails</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Option</th><th>Description</th></tr></thead><tbody><tr><td>Report time-varying hazard ratios</td><td>Piecewise hazard ratios by interval. See <a href="piecewise-exponential-survival-models.html">piecewise exponential models</a></td></tr><tr><td>Use RMST</td><td>Restricted mean survival time difference. See <a href="restricted-mean-survival-time.html">RMST</a></td></tr><tr><td>Milestone survival</td><td>Survival at fixed times</td></tr><tr><td>Stratify</td><td>For a covariate (not treatment) that violates the assumption</td></tr><tr><td>Weighted tests</td><td>Emphasize early or late differences</td></tr></tbody></table></div>
+    <h2>Pre-specification</h2>
+    <p>Because non-proportional hazards are common in immuno-oncology and some other areas, SAPs increasingly pre-specify supportive analyses for this case. See <a href="immuno-oncology-delayed-effects.html">immuno-oncology delayed effects</a>.</p>
+    <h2>Interpreting the average hazard ratio</h2>
+    <p>Under non-proportional hazards, the Cox estimate is a weighted average of time-varying hazard ratios, with weights depending on follow-up and censoring. It is still a valid test of no difference but harder to interpret as an effect size.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team checks model assumptions and plans robust survival analyses. See <a href="cox-proportional-hazards-model.html">Cox model</a>.</p>
+    <p>These points are general. Confirm methods in your SAP.</p>
+  <h2>Example interpretation (illustrative)</h2>
+    <p>A Cox model for treatment gives a hazard ratio of 0.75. The scaled Schoenfeld residual plot shows the treatment effect near 1 in the first three months and declining afterwards, and a time interaction term is significant. This pattern suggests a delayed effect. Reporting the overall hazard ratio alone would understate the later benefit and overstate the early one.</p>
+    <h2>Covariates</h2>
+    <p>Proportional hazards applies to every covariate in the model, not only treatment. A covariate violating the assumption can be handled by stratification, which allows separate baseline hazards for its levels while still estimating a common treatment effect.</p>
+    <h2>Graphical tools compared</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Tool</th><th>Strength</th><th>Weakness</th></tr></thead><tbody><tr><td>Kaplan-Meier curves</td><td>Intuitive</td><td>Hard to judge proportionality by eye</td></tr><tr><td>Log-minus-log plots</td><td>Direct visual test for categorical variables</td><td>Needs categories; noisy with small groups</td></tr><tr><td>Schoenfeld residuals</td><td>Works for continuous covariates, shows how effect changes</td><td>Requires smoothing choices</td></tr><tr><td>Observed vs predicted survival</td><td>Shows practical impact</td><td>Less specific</td></tr></tbody></table></div>
+    <h2>Influence of censoring</h2>
+    <p>Heavy late censoring makes estimates of late effects imprecise. Apparent changes in the hazard ratio at late times may be noise. Confidence bands around smoothed residuals help judge this.</p>
+    <h2>Software</h2>
+    <p>The cox.zph function in R and the ASSESS statement or time-dependent covariates in SAS PROC PHREG implement these checks.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="cox-proportional-hazards-model.html"><strong>Cox proportional hazards model</strong><span>Hazard ratios and their assumptions</span></a>
+      <a class="link-card" href="non-proportional-hazards-tests.html"><strong>Tests for non-proportional hazards</strong><span>Weighted log-rank, MaxCombo and alternatives</span></a>
+      <a class="link-card" href="restricted-mean-survival-time.html"><strong>Restricted mean survival time</strong><span>An alternative to hazard ratios</span></a>
+      <a class="link-card" href="piecewise-exponential-survival-models.html"><strong>Piecewise exponential survival models</strong><span>Hazards that change over time, step by step</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="qt-correction-formulas.html"><strong>QT Correction Formulas</strong><span>Why the QT interval is corrected for heart rate, how Bazett</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
