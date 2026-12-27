@@ -85,6 +85,24 @@
     <p>Actual timing depends on the protocol's follow-up period and the drug's half-life.</p>
     <h2>Audit trail</h2>
     <p>All changes in the eCRF are captured with user, date and reason, supporting FDA review of foreign data.</p>
+    <h2>Why Phase 1 data management is different</h2>
+    <p>In later phases, data cleaning can run on a weekly or monthly rhythm. In a first-in-human or ascending dose study, the next cohort cannot be dosed until the safety review committee has seen clean data from the current one. Every day spent waiting for queries to close is a day added to the study. That is why Phase 1 data management is planned around the dose escalation schedule, not the other way around.</p>
+    <h2>Building the database for escalation</h2>
+    <p>The eCRF for a SAD or MAD study is built so that data needed for the escalation decision are captured and checked first:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Data type</th><th>Typical design choice</th><th>Reason</th></tr></thead><tbody><tr><td>Adverse events</td><td>Captured daily with onset time and relation to dose</td><td>Core of the safety review</td></tr><tr><td>Vital signs and ECGs</td><td>Time-matched to dosing and PK samples</td><td>Supports exposure-response review</td></tr><tr><td>Safety labs</td><td>Loaded from the lab with reference ranges</td><td>Flags out-of-range values quickly</td></tr><tr><td>Dosing records</td><td>Actual dose and time</td><td>Links all other data to exposure</td></tr><tr><td>PK sample times</td><td>Actual vs nominal time</td><td>Needed for PK analysis</td></tr></tbody></table></div>
+    <p>Edit checks focus on these fields so that problems surface on the day data are entered.</p>
+    <h2>The safety review package</h2>
+    <p>Before each escalation meeting, the data team produces a package agreed in the protocol or the safety review committee charter. It usually contains subject listings of adverse events, laboratory values with flags, vital signs and ECG intervals with changes from baseline, and preliminary PK if available. The package is produced from cleaned, locked-for-review data so that the committee is looking at the same numbers the final analysis will use.</p>
+    <h2>Working next to the clinical unit</h2>
+    <p>When data managers work in the same organization as the clinic, questions about a missing time point or an unclear entry can be answered the same day by the staff who were at the bedside. This reduces the number of formal queries and shortens the time from last dosing day to the data cut.</p>
+    <h2>PK data handling</h2>
+    <p>Plasma and urine samples are tracked from collection through processing, storage and shipment to the bioanalytical lab. When concentrations return, they are reconciled against the sample log: every expected sample has a result or a documented reason (missed, haemolysed, not analyzed). Actual sampling times, not nominal ones, go into the noncompartmental analysis.</p>
+    <h2>Bilingual source, English deliverables</h2>
+    <p>In Panama, source documents and site notes are usually in Spanish. The eCRF, the data management plan, edit check specifications, listings and all datasets are produced in English. Medical terms are coded with MedDRA and WHODrug so that safety data align with US expectations.</p>
+    <h2>Standards for FDA submission</h2>
+    <p>Data from a Panama Phase 1 study can support a US IND or NDA when the study follows GCP and the data can be validated, in line with 21 CFR 312.120. Delivering SDTM and ADaM datasets, define.xml and a reviewer's guide from the start avoids a costly conversion later in the program.</p>
+    <h2>Typical deliverables</h2>
+    <ul class="check-list"><li>Data management plan and eCRF completion guidelines.</li><li>Edit check specifications and user acceptance testing records.</li><li>Cohort safety review packages for each escalation step.</li><li>Reconciled PK sample and concentration data.</li><li>Final clean database, CDISC datasets and data management report.</li></ul>
   </div>
 </section>
 
