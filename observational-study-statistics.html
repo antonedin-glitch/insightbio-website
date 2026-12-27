@@ -82,6 +82,20 @@
     <p>These points are general. Confirm analysis plans with your team.</p>
   <h2>Example target trial elements (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Element</th><th>Specification</th></tr></thead><tbody><tr><td>Eligibility</td><td>As a trial would define</td></tr><tr><td>Treatment strategies</td><td>Initiate drug A vs drug B</td></tr><tr><td>Time zero</td><td>Treatment initiation</td></tr><tr><td>Outcome</td><td>Hospitalization within 1 year</td></tr><tr><td>Analysis</td><td>Weighted comparison with censoring rules</td></tr></tbody></table></div>
+    <h2>Starting with the question</h2>
+    <p>Good observational analyses start with a precise question: which population, which treatment strategies are compared, which outcome, over what time, and what effect measure. Writing this down in the form of a target trial, as in the example above, makes hidden design choices visible before any outcome data are analyzed.</p>
+    <h2>Common biases and how designs address them</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Bias</th><th>What happens</th><th>Design or analysis response</th></tr></thead><tbody><tr><td>Confounding by indication</td><td>Sicker patients receive one treatment more often</td><td>Adjust for measured confounders; active comparator design</td></tr><tr><td>Immortal time bias</td><td>Follow-up time before treatment counted as treated</td><td>Align time zero with treatment start</td></tr><tr><td>Prevalent user bias</td><td>Long-term users differ from new users</td><td>New-user design</td></tr><tr><td>Selection bias</td><td>Who enters the data source is related to outcome</td><td>Careful eligibility; sensitivity analyses</td></tr><tr><td>Misclassification</td><td>Exposure or outcome recorded wrongly</td><td>Validated definitions; sensitivity analyses</td></tr></tbody></table></div>
+    <h2>Choosing an adjustment method</h2>
+    <p>Propensity score methods (matching, weighting or stratification) and outcome regression are both common. Propensity scores make balance easy to check and report, which helps reviewers. Weighting methods need checks for extreme weights. Doubly robust methods combine both approaches. The choice should be pre-specified, with balance diagnostics shown in the report.</p>
+    <h2>Missing data in real-world sources</h2>
+    <p>Electronic records and registries often have missing values that are not random, such as lab tests done only when a doctor is concerned. Multiple imputation can help when assumptions are reasonable, but the analysis should include sensitivity analyses and an honest description of what is missing and why.</p>
+    <h2>Assessing unmeasured confounding</h2>
+    <p>No adjustment removes confounders that were not measured. Quantitative bias analysis, E-values, negative control outcomes and comparisons with trial results where available help readers judge how robust a finding is. Presenting these results openly increases credibility.</p>
+    <h2>Reporting</h2>
+    <p>Reporting guidelines such as STROBE for observational studies, and RECORD for studies using routinely collected data, list what readers need to judge a study. Following them, and making the protocol and SAP available, supports regulatory and journal review.</p>
+    <h2>Regional data sources</h2>
+    <p>When observational data come from Latin American health systems, coding practices, data completeness and linkage options can differ from US claims or EHR databases. Early feasibility checks of the data source, including how key variables are recorded, save time later.</p>
   </div>
 </section>
 
