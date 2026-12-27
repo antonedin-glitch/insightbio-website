@@ -70,7 +70,7 @@
     <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
     <p class="lead">The median survival time is the time at which the Kaplan-Meier curve first reaches or drops below 50%. It is the most reported summary of time-to-event data, but its confidence interval and its limits are often misunderstood.</p>
     <h2>Reading the median</h2>
-    <p>The median is the smallest time where estimated survival is at or below 0.5. If the curve never drops to 0.5, because fewer than half the participants had events, the median is not estimable (NE).</p>
+    <p>The median is the smallest time where estimated survival is at or below 0.5. If the estimated curve never reaches 0.5 during follow-up, the median is not estimable (NE). This depends on the curve itself, not on the raw share of participants with events: with censoring, the curve can reach 0.5 even when fewer than half of participants had an event.</p>
     <h2>Confidence intervals</h2>
     <p>A common method (Brookmeyer and Crowley) finds the times where the confidence interval for survival includes 0.5. The interval for survival can use different transformations, such as log-log or plain, and software defaults differ. The SAP should name the method. See <a href="kaplan-meier-log-rank-test.html">Kaplan-Meier and log-rank</a>.</p>
     <h2>Not estimable limits</h2>

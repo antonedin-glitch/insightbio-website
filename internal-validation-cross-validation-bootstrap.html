@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Internal Validation: Cross-Validation and Bootstrap | InsightBio</title>
+  <meta name="description" content="How internal validation estimates the optimism of prediction models using cross-validation and bootstrap, why apparent performance misleads and how to report corrected metrics." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/internal-validation-cross-validation-bootstrap.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Internal Validation: Cross-Validation and Bootstrap | InsightBio" />
+  <meta property="og:description" content="How internal validation estimates the optimism of prediction models using cross-validation and bootstrap, why apparent performance misleads and how to report corrected metrics." />
+  <meta property="og:url" content="https://insightbio.ai/internal-validation-cross-validation-bootstrap.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Internal Validation: Cross-Validation and Bootstrap | InsightBio" />
+  <meta name="twitter:description" content="How internal validation estimates the optimism of prediction models using cross-validation and bootstrap, why apparent performance misleads and how to report corrected metrics." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Internal Validation of Prediction Models", "item": "https://insightbio.ai/internal-validation-cross-validation-bootstrap.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Internal Validation of Prediction Models", "description": "How internal validation estimates the optimism of prediction models using cross-validation and bootstrap, why apparent performance misleads and how to report corrected metrics.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/internal-validation-cross-validation-bootstrap.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Internal Validation of Prediction Models</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Internal Validation of Prediction Models</h1>
+  <p>Cross-validation, bootstrap and optimism.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">A prediction model always looks best on the data used to build it. Internal validation estimates how much of that apparent performance is optimism, using only the development data, before any external validation is possible.</p>
+    <h2>Apparent versus validated performance</h2>
+    <p>Apparent performance, such as a C-statistic computed on the development data, is biased upward, more so with small samples and many candidate predictors. Internal validation corrects this.</p>
+    <h2>Methods</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Method</th><th>How it works</th><th>Notes</th></tr></thead><tbody><tr><td>Split sample</td><td>Develop on part, test on the rest</td><td>Wastes data; unstable in small samples</td></tr><tr><td>k-fold cross-validation</td><td>Repeatedly hold out one of k folds</td><td>Repeat with different splits for stability</td></tr><tr><td>Bootstrap optimism correction</td><td>Refit on bootstrap samples, test on original</td><td>Uses all data; recommended by many methodologists</td></tr></tbody></table></div>
+    <h2>Repeating the whole process</h2>
+    <p>Every modeling step, including variable selection and tuning, must be repeated inside each fold or bootstrap sample. Otherwise optimism is underestimated. See <a href="penalized-regression-lasso-ridge.html">penalized regression</a>.</p>
+    <h2>What to report</h2>
+    <p>Report apparent performance, optimism-corrected discrimination and calibration slope. A calibration slope below 1 suggests overfitting and can be used to shrink coefficients. See <a href="calibration-discrimination-prediction-models.html">calibration and discrimination</a>.</p>
+    <h2>Use in trials</h2>
+    <p>Prognostic models built from trial data for enrichment or covariate adjustment need the same care. See <a href="clinical-prediction-model-development.html">clinical prediction model development</a>.</p>
+    <h2>External validation</h2>
+    <p>Internal validation does not replace testing in new data from other settings, which shows whether a model transports.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team develops and validates prediction models from trial and real-world data.</p>
+    <p>These points are general. Confirm methods with your statistician.</p>
+  <h2>Example optimism correction (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Metric</th><th>Apparent</th><th>Average optimism</th><th>Corrected</th></tr></thead><tbody><tr><td>C-statistic</td><td>0.80</td><td>0.04</td><td>0.76</td></tr><tr><td>Calibration slope</td><td>1.00</td><td>0.12</td><td>0.88</td></tr></tbody></table></div>
+    <h2>Number of bootstrap samples</h2>
+    <p>Several hundred bootstrap samples are commonly used for stable optimism estimates.</p>
+    <h2>Repeated cross-validation</h2>
+    <p>Repeating 10-fold cross-validation many times reduces variation from random fold assignment.</p>
+    <h2>Small samples</h2>
+    <p>When events are few, optimism can be large. Penalized methods and simpler models help.</p>
+    <h2>Reporting guidelines</h2>
+    <p>TRIPOD guidelines describe how to report model development and validation.</p>
+    <h2>Machine learning models</h2>
+    <p>Tuning hyperparameters requires nested cross-validation so tuning does not leak into validation.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="clinical-prediction-model-development.html"><strong>Developing clinical prediction models</strong><span>From candidate predictors to a usable risk score</span></a>
+      <a class="link-card" href="calibration-discrimination-prediction-models.html"><strong>Calibration and discrimination of prediction models</strong><span>C-statistic, calibration slope and plots</span></a>
+      <a class="link-card" href="bootstrap-confidence-intervals.html"><strong>Bootstrap confidence intervals</strong><span>Resampling for uncertainty</span></a>
+      <a class="link-card" href="penalized-regression-lasso-ridge.html"><strong>Penalized regression: LASSO, ridge and elastic net</strong><span>Shrinking coefficients to avoid overfitting</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="generalized-additive-models.html"><strong>Generalized Additive Models</strong><span>How generalized additive models (GAMs) estimate smooth nonlinear</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
