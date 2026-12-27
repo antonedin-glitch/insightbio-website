@@ -86,6 +86,21 @@
     <p>A composite severity score sums regional scores weighted by body region. Programs recompute totals from region-level inputs; differences from site totals above rounding generate queries.</p>
     <h2>Diaries</h2>
     <p>Daily itch scores are often averaged weekly. Define the minimum number of days needed for a valid weekly average.</p>
+    <h2>Building the CRF around the scoring system</h2>
+    <p>Composite skin scores are calculated from several inputs, usually severity ratings for signs in each body region and the area affected. The CRF should collect each input separately, not only the total. This allows the total to be derived by program, checked against any site-calculated value, and recalculated if a component is corrected.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Element</th><th>CRF design</th><th>Data check</th></tr></thead><tbody><tr><td>Regional sign ratings</td><td>One field per sign and region</td><td>Values within the allowed range</td></tr><tr><td>Area involvement</td><td>Score or percent per region</td><td>Consistent with BSA if both collected</td></tr><tr><td>Total score</td><td>Derived, optionally also site-entered</td><td>Recalculated and compared</td></tr><tr><td>Global assessment</td><td>Single ordinal item</td><td>Plausible with composite score</td></tr><tr><td>Assessor</td><td>Rater ID per assessment</td><td>Same rater where protocol requires</td></tr></tbody></table></div>
+    <h2>Rater consistency</h2>
+    <p>Skin scores depend on the assessor. Protocols often ask that the same rater assess a participant at each visit where possible. Capturing the rater ID lets the data team check this and lets statisticians look at rater effects. Rater training with photographic examples, in the rater's language, improves agreement.</p>
+    <h2>Photography workflows</h2>
+    <p>Standardized photographs support assessments and sometimes serve as an endpoint for central reading. Image management covers capture settings, file naming, secure upload, de-identification (for example, cropping faces where not needed), linkage to visits and quality review. Images and metadata are kept in a system that preserves the audit trail.</p>
+    <h2>Patient-reported itch and quality of life</h2>
+    <p>Itch is often a key outcome. Daily numeric rating scales in an electronic diary give detailed data but require rules for weekly averages, minimum compliance and handling of missing days. Quality of life questionnaires such as dermatology-specific instruments need validated translations for each language used.</p>
+    <h2>Responder endpoints and missing data</h2>
+    <p>Many primary endpoints are responder thresholds, for example a defined percentage improvement in a composite score or a global assessment of clear or almost clear. Missing data handling for responder endpoints, such as treating missing as non-response, must be pre-specified. The data team supports this by ensuring the reason for any missing assessment is recorded.</p>
+    <h2>Skin of color and diverse populations</h2>
+    <p>Some severity signs, such as redness, can look different on darker skin. Training materials and photographic references that include diverse skin types help raters assess consistently. Multi-country studies including Latin American sites can contribute to more diverse trial populations.</p>
+    <h2>Data review focus</h2>
+    <p>Useful checks include composite score recalculation, consistency between global assessment and composite scores, diary compliance by participant, and visit timing against windows. These checks run throughout the study rather than only before lock.</p>
   </div>
 </section>
 
