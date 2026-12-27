@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>eDiary Data Derivations | InsightBio</title>
+  <meta name="description" content="How statisticians turn daily eDiary entries into weekly averages, responder status and event counts, with rules for missing days, diary compliance and analysis windows." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/ediary-data-derivations.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="eDiary Data Derivations | InsightBio" />
+  <meta property="og:description" content="How statisticians turn daily eDiary entries into weekly averages, responder status and event counts, with rules for missing days, diary compliance and analysis windows." />
+  <meta property="og:url" content="https://insightbio.ai/ediary-data-derivations.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="eDiary Data Derivations | InsightBio" />
+  <meta name="twitter:description" content="How statisticians turn daily eDiary entries into weekly averages, responder status and event counts, with rules for missing days, diary compliance and analysis windows." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "eDiary Data Derivations", "item": "https://insightbio.ai/ediary-data-derivations.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "eDiary Data Derivations", "description": "How statisticians turn daily eDiary entries into weekly averages, responder status and event counts, with rules for missing days, diary compliance and analysis windows.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/ediary-data-derivations.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>eDiary Data Derivations</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>eDiary Data Derivations</h1>
+  <p>Turning daily entries into analysis endpoints.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Daily diaries produce many data points per participant: symptom scores, event counts, rescue use. Endpoints are rarely the raw entries. They are weekly means, counts per period or responder flags, and each derivation needs rules for missing days.</p>
+    <h2>Common derivations</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Endpoint</th><th>Derivation</th></tr></thead><tbody><tr><td>Weekly mean score</td><td>Average of available daily scores in the week</td></tr><tr><td>Event rate</td><td>Events divided by diary days, scaled to a standard period</td></tr><tr><td>Symptom-free days</td><td>Count of days with a score of zero</td></tr><tr><td>Responder</td><td>Weekly mean improvement over a threshold</td></tr></tbody></table></div>
+    <h2>Missing diary days</h2>
+    <p>A weekly mean from two days is less reliable than one from seven. SAPs often require a minimum number of completed days, such as four of seven, before computing a weekly value; otherwise the week is missing. Event rates use diary days as the denominator so missing days do not count as zero events.</p>
+    <h2>Diary compliance</h2>
+    <p>Compliance is completed diary days divided by expected diary days. Low compliance is reported and may trigger site follow-up during the study. See <a href="ecoa-data-management.html">eCOA data management</a>.</p>
+    <h2>Baseline period</h2>
+    <p>Baseline is often the average of a run-in week. Minimum completion rules apply there too, and may be eligibility criteria. See <a href="run-in-periods-clinical-trials.html">run-in periods</a>.</p>
+    <h2>Time windows</h2>
+    <p>Diary days are assigned to study weeks by study day, not calendar week. Late entries outside the allowed recall window may be rejected by the device. See <a href="recall-period-pro-instruments.html">recall periods</a>.</p>
+    <h2>Datasets</h2>
+    <p>Derivations live in ADaM, often a questionnaire-style dataset with a parameter per weekly endpoint. See <a href="adam-questionnaire-pro-datasets.html">ADaM questionnaire datasets</a>.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team specifies diary derivations in the SAP and ADaM specifications.</p>
+    <p>These points are general. Confirm rules in your SAP.</p>
+  <h2>Example weekly derivation (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Week</th><th>Days completed</th><th>Rule (at least 4 of 7)</th><th>Weekly mean</th></tr></thead><tbody><tr><td>1</td><td>7</td><td>Met</td><td>Calculated</td></tr><tr><td>2</td><td>5</td><td>Met</td><td>Calculated</td></tr><tr><td>3</td><td>3</td><td>Not met</td><td>Missing</td></tr><tr><td>4</td><td>6</td><td>Met</td><td>Calculated</td></tr></tbody></table></div>
+    <p>Over 28 days, 23 completed days gives 82.1% diary compliance.</p>
+    <h2>Device time zones</h2>
+    <p>Entries record local time. Travel across time zones can create duplicate or missing days that need rules.</p>
+    <h2>Duplicate entries</h2>
+    <p>Devices usually prevent duplicates, but data transfers should still be checked.</p>
+    <h2>Event-driven entries</h2>
+    <p>Seizure or migraine diaries record events as they occur, plus daily "no events" confirmation to distinguish zero from missing.</p>
+    <h2>Sensitivity analyses</h2>
+    <p>Alternative completion thresholds test whether results depend on the rule chosen.</p>
+    <h2>Imputation</h2>
+    <p>Missing weekly values may be handled by mixed models or multiple imputation, defined in the SAP.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="epro-ediaries-phase-1.html"><strong>ePRO and eDiaries</strong><span>Electronic participant reporting</span></a>
+      <a class="link-card" href="ecoa-data-management.html"><strong>eCOA data management</strong><span>ePRO, ClinRO and diaries in the database</span></a>
+      <a class="link-card" href="adam-questionnaire-pro-datasets.html"><strong>ADaM for questionnaires and PROs</strong><span>Scoring and derived PRO parameters</span></a>
+      <a class="link-card" href="recall-period-pro-instruments.html"><strong>Recall periods in PRO instruments</strong><span>How far back patients are asked to remember</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="paper-crf-double-data-entry.html"><strong>Paper CRFs and Double Data Entry</strong><span>How paper case report forms are still handled in some studies</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>

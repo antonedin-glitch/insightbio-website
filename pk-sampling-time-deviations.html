@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PK Sampling Time Deviations | InsightBio</title>
+  <meta name="description" content="How Phase 1 units record actual PK sampling times, define allowed windows, flag deviations from nominal times and why NCA should use actual times." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/pk-sampling-time-deviations.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="PK Sampling Time Deviations | InsightBio" />
+  <meta property="og:description" content="How Phase 1 units record actual PK sampling times, define allowed windows, flag deviations from nominal times and why NCA should use actual times." />
+  <meta property="og:url" content="https://insightbio.ai/pk-sampling-time-deviations.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PK Sampling Time Deviations | InsightBio" />
+  <meta name="twitter:description" content="How Phase 1 units record actual PK sampling times, define allowed windows, flag deviations from nominal times and why NCA should use actual times." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "PK Sampling Time Deviations", "item": "https://insightbio.ai/pk-sampling-time-deviations.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "PK Sampling Time Deviations", "description": "How Phase 1 units record actual PK sampling times, define allowed windows, flag deviations from nominal times and why NCA should use actual times.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/pk-sampling-time-deviations.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>PK Sampling Time Deviations</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>PK Sampling Time Deviations</h1>
+  <p>Actual versus nominal times in PK data.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Every PK sample has a nominal time from the protocol and an actual time when blood was drawn. The gap between them matters most early after dosing, when concentrations change quickly. Accurate times and clear deviation rules protect the PK results.</p>
+    <h2>Nominal and actual times</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td>Nominal time</td><td>Planned time relative to dose, such as 2 hours</td></tr><tr><td>Actual time</td><td>Clock time of the draw minus clock time of the dose</td></tr><tr><td>Deviation</td><td>Actual minus nominal</td></tr><tr><td>Window</td><td>Allowed deviation defined in the protocol or lab manual</td></tr></tbody></table></div>
+    <h2>Typical windows</h2>
+    <p>Windows are usually tighter for early samples and wider later, for example a few minutes around samples in the first hour and longer windows for 24-hour or later samples. Exact windows are study-specific and should be in the protocol or a sampling plan. See <a href="pk-sampling-schedule-design.html">PK sampling schedule design</a>.</p>
+    <h2>Using actual times in NCA</h2>
+    <p>Non-compartmental analysis should use actual elapsed times, so a late sample does not distort AUC or Tmax. Nominal times are used for summary tables of concentrations by time point. See <a href="non-compartmental-analysis-nca.html">NCA</a>.</p>
+    <h2>Recording accurately</h2>
+    <p>Units use synchronized clocks and record times at the moment of the draw, often in eSource. Pre-dose samples need the time relative to the dose as well. Dose time accuracy matters as much as sample time.</p>
+    <h2>Deviation reporting</h2>
+    <p>Draws outside the window are listed and may be reported as protocol deviations if the protocol says so. Major deviations may lead to exclusion of a concentration from summary statistics, but not usually from NCA when the actual time is known. See <a href="protocol-deviation-classification-reporting.html">protocol deviations</a>.</p>
+    <h2>Data transfer</h2>
+    <p>Actual times flow from the clinic to the bioanalytical lab and PK team. Reconciliation checks that each concentration has a matching sample time. See <a href="pk-data-transfer-specifications.html">PK data transfer specifications</a>.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our Phase 1 unit in Panama and our <a href="clinical-data-management.html">data management</a> team capture and reconcile PK times for analysis-ready datasets. See <a href="adam-pk-nca-datasets.html">ADaM PK datasets</a>.</p>
+    <p>These points are general. Confirm windows in your protocol.</p>
+  <h2>Example deviation listing (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Participant</th><th>Nominal</th><th>Actual</th><th>Deviation</th><th>Within window?</th></tr></thead><tbody><tr><td>001</td><td>0.5 h</td><td>0.55 h</td><td>+3 min</td><td>Yes</td></tr><tr><td>002</td><td>2 h</td><td>2.2 h</td><td>+12 min (10%)</td><td>Depends on window</td></tr><tr><td>003</td><td>24 h</td><td>23.5 h</td><td>-30 min</td><td>Yes, if window is ±1 h</td></tr></tbody></table></div>
+    <h2>Percent versus absolute windows</h2>
+    <p>Some protocols use percentage windows, such as 10% of nominal time; others use fixed minutes. Percentage windows tighten automatically for early samples.</p>
+    <h2>Missed samples</h2>
+    <p>Missed samples are recorded as not done with a reason, not left blank, so the PK team knows the gap is real.</p>
+    <h2>Pre-dose samples</h2>
+    <p>Pre-dose samples must be drawn before dosing; samples drawn after the dose are flagged and handled per the SAP.</p>
+    <h2>Population PK</h2>
+    <p>Population PK models always use actual times and can include samples outside windows.</p>
+    <h2>Training</h2>
+    <p>Time recording errors drop with training and real-time eSource checks.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="pk-sampling-schedule-design.html"><strong>PK sampling schedules</strong><span>Designing time points</span></a>
+      <a class="link-card" href="non-compartmental-analysis-nca.html"><strong>Non-compartmental analysis</strong><span>Standard PK method</span></a>
+      <a class="link-card" href="adam-pk-nca-datasets.html"><strong>ADaM datasets for PK NCA</strong><span>ADNCA and ADPP for PK analysis</span></a>
+      <a class="link-card" href="pk-data-transfer-specifications.html"><strong>Data transfer specs</strong><span>External data</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="mean-residence-time.html"><strong>Mean Residence Time (MRT)</strong><span>Mean residence time explained</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
