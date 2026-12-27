@@ -94,6 +94,17 @@
     <p>Efficient macros matter for large datasets and frequent reruns, especially in integrated summaries.</p>
     <h2>Open-source options</h2>
     <p>Open-source R packages for clinical reporting exist and can be qualified for use alongside or instead of in-house libraries.</p>
+    <h2>Building a library step by step</h2>
+    <p>Teams often build libraries gradually, starting with the outputs that appear in almost every study.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Stage</th><th>Focus</th></tr></thead><tbody><tr><td>Start</td><td>Demographics, disposition and adverse event tables</td></tr><tr><td>Expand</td><td>Laboratory summaries, shift tables, vital signs and ECG</td></tr><tr><td>Efficacy</td><td>Common models and figures, such as MMRM and Kaplan-Meier</td></tr><tr><td>Automation</td><td>Metadata-driven shells and batch production of outputs</td></tr><tr><td>Maintenance</td><td>Regression tests, version releases and retirement of old versions</td></tr></tbody></table></div>
+    <h2>Aligning macros with standards</h2>
+    <p>Macros work best when input datasets follow consistent standards, such as CDISC ADaM structures. Studies that deviate from standards need extra effort, so aligning data standards and macro design reduces work across studies.</p>
+    <h2>Validation of macro outputs in each study</h2>
+    <p>Even validated macros need study-level checks. Independent programming or review of key outputs confirms that parameters were set correctly and the macro behaves as expected with study data.</p>
+    <h2>Sharing libraries across teams</h2>
+    <p>Teams in different locations, such as the US and Latin America, can share one library through version control, with clear release notes and training so that everyone uses the same version.</p>
+    <h2>Example (illustrative)</h2>
+    <p>A new study needs a lab shift table. The programmer uses the library macro with study parameters, a validation programmer reproduces the table independently, and both match on the first comparison because the input dataset follows the standard structure.</p>
   </div>
 </section>
 
