@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sample Size for Crossover Trials | InsightBio</title>
+  <meta name="description" content="How within-subject variability drives sample size in two-period crossover trials, with a worked comparison to a parallel design and points on period effects and dropout." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/sample-size-crossover-trials.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Sample Size for Crossover Trials | InsightBio" />
+  <meta property="og:description" content="How within-subject variability drives sample size in two-period crossover trials, with a worked comparison to a parallel design and points on period effects and dropout." />
+  <meta property="og:url" content="https://insightbio.ai/sample-size-crossover-trials.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sample Size for Crossover Trials | InsightBio" />
+  <meta name="twitter:description" content="How within-subject variability drives sample size in two-period crossover trials, with a worked comparison to a parallel design and points on period effects and dropout." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Sample Size for Crossover Trials", "item": "https://insightbio.ai/sample-size-crossover-trials.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Sample Size for Crossover Trials", "description": "How within-subject variability drives sample size in two-period crossover trials, with a worked comparison to a parallel design and points on period effects and dropout.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/sample-size-crossover-trials.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Sample Size for Crossover Trials</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Sample Size for Crossover Trials</h1>
+  <p>Within-subject variability drives the numbers.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">In a crossover trial each patient receives both treatments, so treatment comparisons are made within patients. Between-patient variability cancels out, and sample size depends on within-subject variability. When patients differ much more from each other than from themselves over time, crossover designs need far fewer patients.</p>
+    <h2>Worked example (illustrative)</h2>
+    <p>The total SD of an outcome is 10, of which the within-subject SD is 5. The difference to detect is 4 units, with two-sided 5% significance and 80% power, using normal approximations.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Design</th><th>Approximate patients</th></tr></thead><tbody><tr><td>Parallel group</td><td>about 99 per group, 198 total</td></tr><tr><td>Two-period crossover</td><td>about 25, rounded to 26 for balanced sequences</td></tr></tbody></table></div>
+    <p>Small-sample t-distribution corrections add a few patients to the crossover estimate. The gain is large here because within-subject variance (25) is a third of the total variance (100).</p>
+    <h2>Where to get within-subject variability</h2>
+    <p>Earlier crossover studies, replicate designs or repeated measures in earlier trials provide within-subject SD estimates. For PK endpoints, intra-subject CV from previous studies is used. See <a href="pk-variability-intra-inter-subject.html">PK variability</a>.</p>
+    <h2>Assumptions</h2>
+    <p>The calculation assumes no carryover, a stable condition across periods and adequate washout. Period effects are handled in the analysis model and have little effect on sample size in balanced designs. See <a href="washout-period-crossover-studies.html">washout periods</a>.</p>
+    <h2>Dropout</h2>
+    <p>A patient who drops out after period 1 contributes no within-patient comparison in a simple analysis, so dropout inflation is especially important in crossovers.</p>
+    <h2>When crossover is not suitable</h2>
+    <p>Curative treatments, unstable diseases and long-acting drugs make crossovers impractical. See <a href="crossover-vs-parallel-design.html">crossover vs parallel design</a>.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team plans crossover studies. See <a href="crossover-trial-statistics.html">crossover statistics</a>.</p>
+    <p>These points are general. Confirm calculations with your statistician.</p>
+  <h2>Relation between variances</h2>
+    <p>Total variance equals between-subject variance plus within-subject variance. In the example, between-subject variance is 75 and within-subject 25. The higher the share of between-subject variance, the bigger the crossover advantage. If within-subject variance were close to total variance, a crossover would offer little benefit and add complexity.</p>
+    <h2>Formula outline</h2>
+    <p>For a 2x2 crossover analyzed with a t-test on within-patient differences (adjusting for period), the variance of the treatment estimate is 2 times within-subject variance divided by total patients. Total sample size is then about (z for alpha plus z for power) squared, times 2 times within-subject variance, divided by the difference squared.</p>
+    <h2>Higher-order designs</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Design</th><th>Typical use</th></tr></thead><tbody><tr><td>2x2 (AB/BA)</td><td>Two treatments</td></tr><tr><td>Williams design</td><td>Three or more treatments, balanced for first-order carryover</td></tr><tr><td>Replicate designs (ABAB)</td><td>Estimate within-subject variance per treatment, highly variable drugs</td></tr></tbody></table></div>
+    <p>See <a href="williams-crossover-designs.html">Williams designs</a>.</p>
+    <h2>Bioequivalence</h2>
+    <p>BE studies use crossover designs and sample size based on intra-subject CV and the 80% to 125% limits. Two-stage designs can update the CV estimate. See <a href="two-stage-adaptive-bioequivalence.html">two-stage BE</a>.</p>
+    <h2>Practical notes</h2>
+    <p>Round up to a multiple of the number of sequences so each sequence has equal numbers. Add dropouts and consider extra participants for safety cohorts if relevant.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="crossover-vs-parallel-design.html"><strong>Crossover vs parallel</strong><span>Choosing a design</span></a>
+      <a class="link-card" href="crossover-trial-statistics.html"><strong>Crossover trial statistics</strong><span>Period, sequence and carryover</span></a>
+      <a class="link-card" href="washout-period-crossover-studies.html"><strong>Washout period</strong><span>Crossover design basics</span></a>
+      <a class="link-card" href="dropout-inflation-sample-size.html"><strong>Adjusting sample size for dropout</strong><span>Why dividing beats multiplying</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="sample-size-non-inferiority-equivalence.html"><strong>Sample Size for Non-Inferiority and Equivalence</strong><span>How non-inferiority and equivalence margins, one-sided alpha</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
