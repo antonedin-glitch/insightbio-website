@@ -69,10 +69,10 @@
   <div class="section-inner narrow prose">
     <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
     <p class="lead">Ordinal scales such as the modified Rankin Scale or WHO clinical status categories are common. Analyzing all categories with a proportional odds model usually needs fewer participants than collapsing to a binary outcome.</p>
-    <ol class="steps"><li><strong>Effect measure:</strong> a common odds ratio across cut-points.</li><li><strong>Inputs:</strong> expected proportion in each category (averaged over arms), the odds ratio, α and power.</li><li><strong>Formula (Whitehead):</strong> total N = 6(zα + zβ)² / [(ln OR)² × (1 − Σ p̄ᵢ³)].</li><li><strong>Key term:</strong> 1 − Σ p̄ᵢ³ grows as participants spread over more categories.</li></ol>
+    <ol class="steps"><li><strong>Effect measure:</strong> a common odds ratio across cut-points.</li><li><strong>Inputs:</strong> expected proportion in each category (averaged over arms), the odds ratio, α and power.</li><li><strong>Formula (Whitehead):</strong> with equal allocation, total N = 12(zα + zβ)² / [(ln OR)² × (1 − Σ p̄ᵢ³)], which is 6(zα + zβ)² / [...] per arm.</li><li><strong>Key term:</strong> 1 − Σ p̄ᵢ³ grows as participants spread over more categories.</li></ol>
     <h2>Worked example (illustrative)</h2>
     <p>Odds ratio 2, two-sided α 0.05, 80% power, equal allocation:</p>
-    <div class="table-wrap"><table class="compare"><thead><tr><th>Outcome categories</th><th>1 − Σ p̄ᵢ³</th><th>Total N</th></tr></thead><tbody><tr><td>4 equal categories (25% each)</td><td>0.9375</td><td>105</td></tr><tr><td>Dichotomized (50% each)</td><td>0.75</td><td>131</td></tr></tbody></table></div>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Outcome categories</th><th>1 − Σ p̄ᵢ³</th><th>Per arm</th><th>Total N</th></tr></thead><tbody><tr><td>4 equal categories (25% each)</td><td>0.9375</td><td>105</td><td>210</td></tr><tr><td>Dichotomized (50% each)</td><td>0.75</td><td>131</td><td>262</td></tr></tbody></table></div>
     <p>Using four categories instead of two cuts the sample size by about 20% for the same odds ratio.</p>
     <h2>The proportional odds assumption</h2>
     <p>The formula assumes the treatment effect is the same across cut-points. If the effect is concentrated at one end of the scale, power can differ from the calculation. Simulation helps when the assumption is doubtful. See <a href="ordinal-endpoints-clinical-trials.html">ordinal endpoints</a>.</p>
