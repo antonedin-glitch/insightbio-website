@@ -76,7 +76,7 @@
     <h2>Zeros and values below quantification</h2>
     <p>Logs of zero are undefined. Options include a pre-specified small constant, treating values as censored, or alternative models. Each choice should be justified. See <a href="lloq-and-blq-handling.html">LLOQ and BLQ handling</a>.</p>
     <h2>Percent change</h2>
-    <p>Log-scale analysis of percent change from baseline can be more stable than analyzing raw percent changes, which are skewed.</p>
+    <p>For strictly positive measurements, analyzing the log of the follow-up to baseline ratio, which equals log(1 + percent change / 100), is often more stable than analyzing raw percent changes, which are skewed. Do not take the log of the percent change itself: it is undefined when the change is zero or negative.</p>
     <h2>When not to transform</h2>
     <p>If the clinical question is about arithmetic means, such as total cost, transformation answers a different question. Robust methods or bootstrap may fit better.</p>
     <h2>How InsightBio can help</h2>
@@ -102,7 +102,7 @@
       <a class="link-card" href="quantile-regression-clinical-trials.html"><strong>Quantile regression in clinical trials</strong><span>Effects beyond the mean</span></a>
       <a class="link-card" href="lloq-and-blq-handling.html"><strong>LLOQ and BLQ values</strong><span>Low concentrations in PK</span></a>
       <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
-      <a class="link-card" href="cdisc-send-nonclinical-data.html"><strong>CDISC SEND for Nonclinical Data</strong><span>What CDISC SEND is, which nonclinical studies FDA expects in SEND</span></a>
+      <a class="link-card" href="nih-data-sharing-clinical-trials.html"><strong>NIH Data Sharing for Clinical Trials</strong><span>Data management and sharing plans for NIH-funded clinical research</span></a>
     </div>
   </div>
 </section>
