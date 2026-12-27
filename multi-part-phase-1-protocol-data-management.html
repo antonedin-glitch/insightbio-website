@@ -95,6 +95,21 @@
     <p>Each part may produce interim reports for decisions on starting the next part.</p>
     <h2>Database lock</h2>
     <p>Some programs lock parts separately; others lock at study end. The DMP states the approach.</p>
+    <h2>Planning the database for adaptive Phase 1 protocols</h2>
+    <p>Multi-part Phase 1 protocols often allow dose levels, cohort sizes or schedules to change based on emerging data. The database must support this flexibility while keeping data consistent.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Protocol feature</th><th>Database consideration</th></tr></thead><tbody><tr><td>Dose levels decided during the study</td><td>Dose recorded as data, not hard-coded in form labels</td></tr><tr><td>Optional cohorts</td><td>Cohort structures that can be activated when needed</td></tr><tr><td>Flexible PK schedules</td><td>Timepoints configurable by cohort</td></tr><tr><td>Different populations by part</td><td>Eligibility forms that vary by part</td></tr><tr><td>Interim decisions between parts</td><td>Data cut and review workflows for each decision</td></tr></tbody></table></div>
+    <h2>Safety review committee data packages</h2>
+    <p>Each escalation decision relies on a data package: adverse events, labs, vital signs, ECGs and often preliminary PK. Data management prepares these packages on a defined timeline, with clear statements about which data are cleaned and which are preliminary.</p>
+    <h2>Preliminary PK for escalation</h2>
+    <p>Some protocols require preliminary PK before escalation. This needs fast sample shipment, bioanalysis and data transfer. Data management coordinates transfer timing and reconciles sample IDs and times so PK results are reliable enough for decisions.</p>
+    <h2>Patient cohorts within healthy volunteer protocols</h2>
+    <p>Some FIH protocols include a patient cohort after healthy volunteer parts. Patient cohorts may need additional disease-specific forms, concomitant medication detail and different lab panels, all added without disrupting earlier parts.</p>
+    <h2>Consistent coding and standards across parts</h2>
+    <p>Using the same coding dictionaries, unit conventions and controlled terminology across all parts simplifies pooled safety analyses and later integration with Phase 2 data.</p>
+    <h2>Running multi-part studies in Panama</h2>
+    <p>InsightBio's Phase I unit in Panama runs SAD, MAD and food effect parts under one protocol, with data management close to the clinical team. Short communication lines help deliver safety review packages quickly after each cohort.</p>
+    <h2>Example timeline (illustrative)</h2>
+    <p>After the last participant in a SAD cohort completes follow-up, data management closes key safety queries within a few days, preliminary PK arrives from the lab, and the safety review committee meets to decide on the next dose level.</p>
   </div>
 </section>
 
