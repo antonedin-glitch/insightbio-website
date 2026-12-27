@@ -87,6 +87,21 @@
     <div class="table-wrap"><table class="compare"><thead><tr><th>Sample</th><th>Condition</th><th>Max transit</th><th>Shipping days</th></tr></thead><tbody><tr><td>Safety chemistry</td><td>Ambient</td><td>48 hours</td><td>Monday to Wednesday</td></tr><tr><td>PK plasma</td><td>Frozen, dry ice</td><td>72 hours</td><td>Batched monthly</td></tr><tr><td>Biomarker serum</td><td>-70 °C</td><td>72 hours</td><td>Batched</td></tr></tbody></table></div>
     <h2>Reconciliation</h2>
     <p>Sample manifests, lab receipt logs and EDC collection dates should match. Unmatched samples are queried with sites before database lock.</p>
+    <h2>Planning lab logistics at feasibility</h2>
+    <p>Lab logistics are easier to fix before the protocol is final than after the first site opens. At feasibility, ask each site how far it is from the nearest courier hub, whether it has a calibrated freezer at the needed temperature with alarm monitoring, whether a centrifuge is available at the visit location, and how many hours a sample typically waits before pickup. Answers to these questions often decide whether a test should go to the central lab or stay local.</p>
+    <h2>Packaging and transport categories</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Sample type</th><th>Usual transport category</th><th>Notes</th></tr></thead><tbody><tr><td>Routine blood and urine for diagnosis or monitoring</td><td>UN3373, Biological Substance, Category B</td><td>Triple packaging under IATA instructions</td></tr><tr><td>Frozen plasma for PK or biomarkers</td><td>UN3373 with dry ice (UN1845)</td><td>Dry ice quantity declared; vent packaging</td></tr><tr><td>Samples with minimal likelihood of pathogens</td><td>Exempt human specimen</td><td>Still triple packaged and labeled</td></tr><tr><td>Infectious substances, Category A</td><td>UN2814</td><td>Rare in typical trials; special training needed</td></tr></tbody></table></div>
+    <p>Staff who pack and ship samples need training that matches the category they handle. The courier and the central lab usually provide kits and instructions; sites should keep training records in the site file.</p>
+    <h2>Lab kits and supplies</h2>
+    <p>Central labs supply visit-specific kits with tubes, labels and requisition forms. Kit expiry dates, storage space at the site and resupply lead times all need tracking, especially at sites far from the capital city. A simple kit inventory log, reviewed by the monitor, prevents missed samples because a kit expired or ran out.</p>
+    <h2>Lab data transfers</h2>
+    <p>Central lab results usually reach the study database through a scheduled electronic transfer. A data transfer agreement defines the file format, variables, units, reference ranges, frequency and how corrections are sent. Before the first transfer, the data team tests the file with dummy data and checks that every visit and sample ID maps correctly to the EDC.</p>
+    <h2>Local lab data</h2>
+    <p>When safety tests stay local, the eCRF must capture the result, the unit and the site's reference range for each analyte. Reference ranges change when labs change methods, so the data team asks sites to report updates and stores ranges with effective dates. Conversion to standard units happens in the analysis datasets, not by asking sites to convert by hand.</p>
+    <h2>Handling lost or damaged samples</h2>
+    <p>Some samples will arrive thawed, hemolyzed or not at all. The protocol and the lab manual should say what happens then: whether a repeat draw is allowed, within what window, and how the missing value is documented. The data team records the reason for each missing result so the statistician can handle it correctly.</p>
+    <h2>Example reconciliation checks (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Check</th><th>Compares</th><th>Action if mismatch</th></tr></thead><tbody><tr><td>Sample received</td><td>EDC collection record vs lab receipt log</td><td>Query site and lab</td></tr><tr><td>Collection date and time</td><td>EDC vs requisition form</td><td>Correct at source</td></tr><tr><td>Subject ID</td><td>Label vs EDC vs lab file</td><td>Urgent query, possible sample hold</td></tr><tr><td>Result present</td><td>Lab file vs expected visits</td><td>Follow up with lab</td></tr></tbody></table></div>
   </div>
 </section>
 
