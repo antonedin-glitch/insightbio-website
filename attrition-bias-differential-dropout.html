@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attrition Bias and Differential Dropout | InsightBio</title>
+  <meta name="description" content="How participants leaving a trial at different rates or for different reasons by arm can bias results, how to detect it and which analyses and design steps reduce its impact." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://insightbio.ai/attrition-bias-differential-dropout.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="InsightBio" />
+  <meta property="og:title" content="Attrition Bias and Differential Dropout | InsightBio" />
+  <meta property="og:description" content="How participants leaving a trial at different rates or for different reasons by arm can bias results, how to detect it and which analyses and design steps reduce its impact." />
+  <meta property="og:url" content="https://insightbio.ai/attrition-bias-differential-dropout.html" />
+  <meta property="og:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_PA" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Attrition Bias and Differential Dropout | InsightBio" />
+  <meta name="twitter:description" content="How participants leaving a trial at different rates or for different reasons by arm can bias results, how to detect it and which analyses and design steps reduce its impact." />
+  <meta name="twitter:image" content="https://insightbio.ai/img/og-image.png" />
+  <meta name="theme-color" content="#02475A" />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">{"@type": ["Organization", "MedicalOrganization"], "@id": "https://insightbio.ai/#org", "name": "INSIGHTBIO, S.A.", "alternateName": "InsightBio", "url": "https://insightbio.ai/", "logo": "https://insightbio.ai/img/favicon.svg", "image": "https://insightbio.ai/img/og-image.png", "description": "Phase I CRO and SMO in Panama running first-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "address": {"@type": "PostalAddress", "streetAddress": "Calle San Gabriel, Edif. P.H. Wanders & Yoo, Apt. 10F, Urb. San Francisco", "addressLocality": "Panama City", "addressCountry": "PA"}, "areaServed": [{"@type": "Country", "name": "United States"}, {"@type": "Place", "name": "Worldwide"}], "knowsAbout": ["Phase I clinical trials", "First-in-human studies", "SAD/MAD studies", "Bioequivalence studies", "Pharmacokinetics", "ICH GCP", "Clinical data management", "Biostatistics", "Medical writing"], "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": "info@insightbio.ai", "telephone": "+507 6883-4137", "availableLanguage": ["English", "Spanish"], "areaServed": ["US", "Worldwide"]}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://insightbio.ai/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://insightbio.ai/insights.html"}, {"@type": "ListItem", "position": 3, "name": "Attrition Bias and Differential Dropout", "item": "https://insightbio.ai/attrition-bias-differential-dropout.html"}], "@context": "https://schema.org"}</script>
+  <script type="application/ld+json">{"@type": "Article", "headline": "Attrition Bias and Differential Dropout", "description": "How participants leaving a trial at different rates or for different reasons by arm can bias results, how to detect it and which analyses and design steps reduce its impact.", "author": {"@id": "https://insightbio.ai/#org"}, "publisher": {"@id": "https://insightbio.ai/#org"}, "datePublished": "2026-12-17", "dateModified": "2026-12-20", "mainEntityOfPage": "https://insightbio.ai/attrition-bias-differential-dropout.html", "image": "https://insightbio.ai/img/og-image.png", "inLanguage": "en", "@context": "https://schema.org"}</script>
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <a href="./" class="nav-logo" aria-label="InsightBio home">
+    <div class="logo-mark" aria-hidden="true">IB</div>
+    <div>
+      <div class="logo-text">Insight<span>Bio</span></div>
+      <div class="logo-sub">Phase I Unit · Panama</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="services.html" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="phase-1-trials-for-us-sponsors.html" data-en="US Sponsors" data-es="Patrocinadores EE. UU.">US Sponsors</a></li>
+    <li><a href="clinical-trials-in-panama.html" data-en="Why Panama" data-es="Por qué Panamá">Why Panama</a></li>
+    <li><a href="insights.html" class="active" aria-current="page" data-en="Insights" data-es="Artículos">Insights</a></li>
+    <li><a href="about.html" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="faq.html" data-en="FAQ" data-es="Preguntas">FAQ</a></li>
+    <li><a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:0.5rem;">
+    <div class="lang-toggle">
+      <button data-lang="en" class="active">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+    <button class="nav-burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="./">Home</a> <span aria-hidden="true">›</span> <a href="insights.html">Insights</a> <span aria-hidden="true">›</span> <span>Attrition Bias and Differential Dropout</span></nav>
+  <span class="section-label">Insights</span>
+  <h1>Attrition Bias and Differential Dropout</h1>
+  <p>Differential dropout and its effect on results.</p>
+</header>
+<section>
+  <div class="section-inner narrow prose">
+    <p class="small article-meta">By the INSIGHTBIO clinical team · Updated December 2026</p>
+    <p class="lead">Randomization balances groups at the start. If participants then leave at different rates or for different reasons in each arm, the people who remain are no longer comparable. This is attrition bias.</p>
+    <h2>How it arises</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Pattern</th><th>Possible bias</th></tr></thead><tbody><tr><td>More dropouts for lack of efficacy on placebo</td><td>Remaining placebo group looks better than it is</td></tr><tr><td>More dropouts for adverse events on active drug</td><td>Remaining active group looks more tolerant</td></tr><tr><td>Similar rates, different reasons</td><td>Bias still possible</td></tr></tbody></table></div>
+    <h2>Detecting it</h2>
+    <p>Compare dropout rates, timing and reasons by arm, and compare baseline characteristics of completers and dropouts. Kaplan-Meier plots of time to discontinuation by arm show timing differences. See <a href="participant-disposition-consort-diagram.html">participant disposition</a>.</p>
+    <h2>Analysis approaches</h2>
+    <p>Analyses should follow the estimand. Treatment policy estimands keep collecting data after discontinuation, which limits attrition bias. Missing data methods with sensitivity analyses, such as reference-based imputation and tipping point analyses, test robustness. See <a href="reference-based-imputation.html">reference-based imputation</a> and <a href="tipping-point-analysis.html">tipping point analysis</a>.</p>
+    <h2>Completer analyses</h2>
+    <p>Analyzing only completers is most vulnerable to attrition bias and is generally a supportive analysis at best.</p>
+    <h2>Design steps</h2>
+    <p>Retention strategies, continued follow-up after treatment stops and collecting reasons for discontinuation all reduce the problem. See <a href="preventing-missing-data-trials.html">preventing missing data</a>.</p>
+    <h2>How InsightBio can help</h2>
+    <p>Our <a href="biostatistics-cro.html">biostatistics</a> team plans and analyzes dropout patterns and sensitivity analyses.</p>
+    <p>These points are general. Confirm approaches in your SAP.</p>
+  <h2>Example disposition (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Reason for discontinuation</th><th>Active (n=150)</th><th>Placebo (n=150)</th></tr></thead><tbody><tr><td>Adverse event</td><td>12</td><td>4</td></tr><tr><td>Lack of efficacy</td><td>3</td><td>20</td></tr><tr><td>Withdrawal by participant</td><td>5</td><td>6</td></tr><tr><td>Total discontinued</td><td>20 (13%)</td><td>30 (20%)</td></tr></tbody></table></div>
+    <p>Different reasons across arms suggest missing outcomes are related to treatment response and tolerability.</p>
+    <h2>Retrieved dropouts</h2>
+    <p>Participants who stop treatment but continue visits provide outcomes that reduce attrition bias.</p>
+    <h2>Pattern-mixture models</h2>
+    <p>These models allow outcomes of dropouts to differ systematically from completers.</p>
+    <h2>Reporting</h2>
+    <p>CONSORT diagrams and dropout reason tables by arm are standard.</p>
+    <h2>Monitoring</h2>
+    <p>Blinded monitoring of overall dropout rates during the trial allows corrective actions.</p>
+    <h2>Sample size</h2>
+    <p>Dropout assumptions in sample size planning should reflect realistic rates.</p>
+  </div>
+</section>
+
+<section>
+  <div class="section-inner">
+    <div class="section-header"><span class="section-label">Keep Reading</span><h2>Related Guides</h2></div>
+    <div class="link-grid">
+      <a class="link-card" href="retrieved-dropout-imputation.html"><strong>Retrieved dropout imputation</strong><span>Using off-treatment data to impute missing outcomes</span></a>
+      <a class="link-card" href="reference-based-imputation.html"><strong>Reference-based imputation</strong><span>Jump to reference and copy reference</span></a>
+      <a class="link-card" href="tipping-point-analysis.html"><strong>Tipping point analysis</strong><span>How robust are results to missing data?</span></a>
+      <a class="link-card" href="participant-disposition-consort-diagram.html"><strong>Participant disposition and CONSORT diagrams</strong><span>Tracking every participant</span></a>
+      <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
+      <a class="link-card" href="recall-bias-observational-studies.html"><strong>Recall Bias</strong><span>How people with a disease may remember past exposures differently</span></a>
+    </div>
+  </div>
+</section>
+<section class="cta-section">
+  <div class="section-inner">
+    <span class="section-label" data-en="Get Started" data-es="Comenzar">Get Started</span>
+    <h2 data-en="Talk to Our Phase I Team" data-es="Hable con nuestro equipo de fase I">Talk to Our Phase I Team</h2>
+    <p data-en="Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days." data-es="Envíe su sinopsis o sus preguntas. Respondemos en un día hábil y entregamos la evaluación de factibilidad en 5 días hábiles.">Send your synopsis or questions. We reply within one business day and deliver a feasibility assessment within 5 business days.</p>
+    <a href="contact.html" class="btn btn-accent" data-en="Request a Feasibility Assessment" data-es="Solicitar evaluación de factibilidad">Request a Feasibility Assessment</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="margin-bottom:0.75rem;font-weight:800;color:var(--white);font-size:1rem;">Insight<span style="color:var(--accent)">Bio</span></div>
+      <p data-en="Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors." data-es="CRO y SMO Fase I en Panamá. Estudios de primera administración en humanos, SAD/MAD, PK/PD y bioequivalencia para patrocinadores farmacéuticos y biotecnológicos de EE. UU. y del mundo.">Phase I CRO &amp; SMO in Panama. First-in-human, SAD/MAD, PK/PD and bioequivalence studies for US and international pharmaceutical and biotech sponsors.</p>
+    </div>
+    <div>
+      <h4 data-en="Services" data-es="Servicios">Services</h4>
+      <ul>
+        <li><a href="first-in-human-trials.html" data-en="First-in-Human &amp; SAD/MAD" data-es="Primera vez en humanos y SAD/MAD">First-in-Human &amp; SAD/MAD</a></li>
+        <li><a href="bioequivalence-studies.html" data-en="Bioequivalence &amp; PK Studies" data-es="Bioequivalencia y estudios PK">Bioequivalence &amp; PK Studies</a></li>
+        <li><a href="smo-site-management.html" data-en="SMO Site Management" data-es="Gestión de Sitios SMO">SMO Site Management</a></li>
+        <li><a href="clinical-data-management.html" data-en="Data Management &amp; Biostatistics" data-es="Gestión de Datos y Bioestadística">Data Management &amp; Biostatistics</a></li>
+        <li><a href="regulatory-affairs.html" data-en="Regulatory Affairs" data-es="Asuntos Regulatorios">Regulatory Affairs</a></li>
+        <li><a href="medical-writing.html" data-en="Medical Writing" data-es="Redacción Médica">Medical Writing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Resources" data-es="Recursos">Resources</h4>
+      <ul>
+        <li><a href="phase-1-trials-for-us-sponsors.html" data-en="Guide for US Sponsors" data-es="Guía para patrocinadores de EE. UU.">Guide for US Sponsors</a></li>
+        <li><a href="clinical-trials-in-panama.html" data-en="Clinical Trials in Panama" data-es="Ensayos clínicos en Panamá">Clinical Trials in Panama</a></li>
+        <li><a href="insights.html" data-en="Insights &amp; Guides" data-es="Artículos y guías">Insights &amp; Guides</a></li>
+        <li><a href="phase-1-glossary.html" data-en="Phase I Glossary" data-es="Glosario fase I">Phase I Glossary</a></li>
+        <li><a href="faq.html" data-en="FAQ" data-es="Preguntas frecuentes">FAQ</a></li>
+        <li><a href="about.html" data-en="About Us" data-es="Sobre Nosotros">About Us</a></li>
+        <li><a href="contact.html" data-en="Request Feasibility" data-es="Solicitar factibilidad">Request Feasibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span data-en="© 2026 INSIGHTBIO, S.A. All rights reserved." data-es="© 2026 INSIGHTBIO, S.A. Todos los derechos reservados.">© 2026 INSIGHTBIO, S.A. All rights reserved.</span>
+    <span data-en="Republic of Panama • Folio Mercantil 155784529" data-es="República de Panamá • Folio Mercantil 155784529">Republic of Panama • Folio Mercantil 155784529</span>
+  </div>
+</footer>
+
+<script src="js/lang.js"></script>
+</body>
+</html>
