@@ -97,6 +97,16 @@
     <p>Patient-reported outcomes in oncology trials suffer from missing data as participants progress or stop treatment. Analysis plans should define how missing data are handled and avoid overinterpreting completers-only results.</p>
     <h2>Biomarker-defined populations</h2>
     <p>Many oncology trials enroll or analyze biomarker-positive populations. Testing in both biomarker-positive and overall populations needs multiplicity control, often with hierarchical or alpha-splitting strategies. See <a href="multiplicity-clinical-trials.html">multiplicity</a>.</p>
+    <h2>Statistical choices by trial phase</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Phase</th><th>Typical question</th><th>Common statistical approach</th></tr></thead><tbody><tr><td>Phase 1 dose escalation</td><td>Which doses are tolerable</td><td>Rule-based or model-based designs such as BOIN or BLRM</td></tr><tr><td>Phase 1 expansion</td><td>Early activity in selected tumors</td><td>Response rates with confidence intervals</td></tr><tr><td>Phase 2 single-arm</td><td>Is activity promising enough</td><td>Simon two-stage or Bayesian monitoring</td></tr><tr><td>Randomized phase 2</td><td>Signal against control</td><td>PFS hazard ratio with relaxed error rates</td></tr><tr><td>Phase 3</td><td>Confirm clinical benefit</td><td>OS or PFS with group sequential monitoring</td></tr></tbody></table></div>
+    <h2>Estimands for oncology endpoints</h2>
+    <p>Intercurrent events such as new anticancer therapy, treatment discontinuation and crossover affect how PFS and OS are interpreted. The ICH E9(R1) framework asks the team to state how each event is handled, for example censoring at new therapy versus counting events regardless. These choices should match the censoring rules in the SAP.</p>
+    <h2>Multiple endpoints and populations</h2>
+    <p>Oncology trials often test PFS and OS, sometimes in a biomarker subgroup and the overall population. Graphical or hierarchical testing procedures keep the overall type I error under control and should be agreed early, ideally discussed with FDA before the protocol is final.</p>
+    <h2>Data quality for tumor assessments</h2>
+    <p>Missing or late scans can shift PFS dates. Data management should track assessment windows, flag missed scans and reconcile investigator and central review data, since discrepancies affect both the primary analysis and sensitivity analyses.</p>
+    <h2>Example (illustrative)</h2>
+    <p>A randomized phase 2 study uses PFS with a one-sided alpha of 0.10 to decide whether to start phase 3. The SAP pre-specifies censoring at new anticancer therapy for the primary analysis and an event-regardless sensitivity analysis, so the go decision is not driven by one censoring rule.</p>
   </div>
 </section>
 
