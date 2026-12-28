@@ -86,6 +86,16 @@
     <div class="table-wrap"><table class="compare"><thead><tr><th>Field</th><th>Content</th></tr></thead><tbody><tr><td>AETERM_ORIG</td><td>Dolor abdominal intenso</td></tr><tr><td>AETERM</td><td>Severe abdominal pain</td></tr><tr><td>AEDECOD</td><td>Abdominal pain</td></tr></tbody></table></div>
     <h2>Character sets</h2>
     <p>Accented characters must be preserved correctly through exports and transformations.</p>
+    <h2>Where free text appears in Latin American studies</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Source</th><th>Typical content</th><th>Planning point</th></tr></thead><tbody><tr><td>Adverse event verbatims</td><td>Symptoms in local wording</td><td>Coded with MedDRA; translation kept for review</td></tr><tr><td>Medical history</td><td>Diagnoses and procedures</td><td>Coded; free text minimized in CRF design</td></tr><tr><td>Concomitant medications</td><td>Local brand names</td><td>WHODrug coding with local product lists</td></tr><tr><td>Other, specify fields</td><td>Answers not in the list</td><td>Review regularly and add common answers as options</td></tr><tr><td>Comments</td><td>Site notes</td><td>Usually not submitted; avoid clinical data in comments</td></tr></tbody></table></div>
+    <h2>Workflow for translating free text</h2>
+    <p>A common workflow exports new free-text entries regularly, sends them to a medical translator, loads translations back into dedicated fields and has a reviewer check a sample. Tracking each entry's status prevents untranslated text at database lock.</p>
+    <h2>Medical coding and translation together</h2>
+    <p>Coders often work directly from Spanish or Portuguese verbatims when they know the language. A shared glossary for local terms keeps coding consistent across coders, sites and countries.</p>
+    <h2>Reviewer and inspector needs</h2>
+    <p>FDA reviewers and inspectors may need to compare translated data with source documents. Keeping original text, translation and coding linked in the datasets supports that review.</p>
+    <h2>Example (illustrative)</h2>
+    <p>A site enters "dolor de cabeza fuerte" as an AE term. The translation field holds "severe headache", MedDRA coding gives the preferred term headache, and severity is captured in its own field rather than inferred from text.</p>
   </div>
 </section>
 
