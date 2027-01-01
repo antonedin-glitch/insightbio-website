@@ -89,6 +89,16 @@
     <p>For binary outcomes, delta can shift the log odds of response for dropouts, achieving the same sensitivity logic.</p>
     <h2>Interpretation</h2>
     <p>Discuss whether the tipping delta is clinically plausible. A tipping point far beyond plausible worsening supports robustness.</p>
+    <h2>Step-by-step implementation</h2>
+    <ol class="steps"><li>Impute missing values under missing at random, usually with multiple imputation based on a regression of the outcome on baseline and earlier visits.</li><li>Add delta to imputed values for the chosen arm and pattern, for example dropouts in the active arm.</li><li>Analyze each completed dataset with the primary model.</li><li>Combine results with Rubin's rules to get one estimate and confidence interval.</li><li>Repeat across a grid of delta values.</li></ol>
+    <p>Using the same imputation model as the primary analysis, with delta as the only change, keeps the sensitivity analysis easy to explain.</p>
+    <h2>Reference-based imputation compared</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Approach</th><th>Assumption for dropouts</th><th>Typical use</th></tr></thead><tbody><tr><td>Delta adjustment</td><td>Worse than similar completers by a fixed amount</td><td>Tipping point and stress testing</td></tr><tr><td>Jump to reference</td><td>Immediately behave like the control arm</td><td>Treatment policy estimand, drug stopped</td></tr><tr><td>Copy reference</td><td>Whole profile resembles control</td><td>Conservative assumption for symptomatic drugs</td></tr><tr><td>Copy increments in reference</td><td>Change after dropout follows control</td><td>Disease-modifying settings</td></tr></tbody></table></div>
+    <p>Reference-based methods fix the assumption in advance; delta adjustment explores how strong the assumption must be to change the conclusion.</p>
+    <h2>Estimands and ICH E9(R1)</h2>
+    <p>ICH E9(R1) asks sponsors to link missing data handling to the estimand. For a treatment policy estimand, data after treatment stop should be collected where possible, and sensitivity analyses should target the same estimand as the primary analysis. Delta adjustment is one way to test robustness of that estimate.</p>
+    <h2>Reporting in the SAP and CSR</h2>
+    <p>The statistical analysis plan should list the delta grid, which arms are shifted, the imputation model and the number of imputations. The clinical study report should show the grid as a table, state the tipping point and discuss its clinical plausibility. See <a href="estimands-ich-e9-r1.html">ICH E9(R1) estimands</a>.</p>
   </div>
 </section>
 

@@ -86,6 +86,15 @@
     <p>Fixed site effects describe the sites in the trial; random site effects aim at a wider population of sites. For most confirmatory trials, the treatment effect estimate matters more than this distinction.</p>
     <h2>Convergence problems</h2>
     <p>Complex random-effects structures may fail to converge. Pre-specify simpler fallback models in the SAP.</p>
+    <h2>Decision table</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Question</th><th>Fixed effect tends to fit</th><th>Random effect tends to fit</th></tr></thead><tbody><tr><td>Are the levels of interest in themselves?</td><td>Yes, for example treatment arms</td><td>No, they stand for a wider population, such as subjects</td></tr><tr><td>How many levels?</td><td>Few levels with enough data each</td><td>Many levels, some small</td></tr><tr><td>Is shrinkage acceptable?</td><td>No, each estimate should stand alone</td><td>Yes, borrowing strength helps</td></tr><tr><td>Inference target?</td><td>The levels in the data</td><td>A population of levels</td></tr></tbody></table></div>
+    <h2>Site effects in multicenter trials</h2>
+    <p>Many confirmatory trials include site or region as a fixed effect or as a stratification factor. With many small sites, pooling sites into regions or treating site as random avoids unstable estimates. Whatever the choice, it should match the randomization strata and be pre-specified.</p>
+    <h2>Meta-analysis: fixed-effect vs random-effects</h2>
+    <p>In meta-analysis the terms have a related meaning. A fixed-effect (common effect) model assumes one true effect shared by all studies. A random-effects model assumes true effects vary between studies and estimates that between-study variance. Random-effects intervals are wider when studies disagree, and small studies get relatively more weight.</p>
+    <h2>What to write in the SAP</h2>
+    <ul class="check-list"><li>Which factors are fixed and which are random, with the reason.</li><li>The covariance structure for repeated measures.</li><li>The estimation method and degrees-of-freedom approach.</li><li>A fallback model if the primary model does not converge.</li></ul>
+    <p>See <a href="statistical-analysis-plan-guide.html">statistical analysis plan</a> for the wider document.</p>
   </div>
 </section>
 
