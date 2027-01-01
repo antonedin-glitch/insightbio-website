@@ -85,8 +85,8 @@
   <h2>Partial factorial and incomplete designs</h2>
     <p>When one combination is unsafe or not of interest, an incomplete factorial omits a cell. Estimation then depends more on model assumptions, and the SAP should explain how main effects are defined.</p>
     <h2>Analysis at the margins versus inside the table</h2>
-    <div class="table-wrap"><table class="compare"><thead><tr><th>Approach</th><th>Comparison</th><th>Assumption</th></tr></thead><tbody><tr><td>At the margins</td><td>All receiving A versus all not receiving A, pooling over B</td><td>No important interaction</td></tr><tr><td>Inside the table</td><td>Each combination compared with control separately</td><td>None about interaction, but less efficient</td></tr></tbody></table></div>
-    <p>Analysis at the margins gives the efficiency that makes factorial designs attractive, but it is only valid if interaction is small.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Approach</th><th>Comparison</th><th>Assumption</th></tr></thead><tbody><tr><td>At the margins</td><td>All receiving A versus all not receiving A, pooling over B</td><td>Valid for the effect of A averaged over B; reading it as the effect of A alone assumes no important interaction</td></tr><tr><td>Inside the table</td><td>Each combination compared with control separately</td><td>None about interaction, but less efficient</td></tr></tbody></table></div>
+    <p>Analysis at the margins gives the efficiency that makes factorial designs attractive. It always estimates the effect of A averaged over the randomized mix of B; it equals the effect of A given alone only if interaction is small.</p>
     <h2>Power for interaction</h2>
     <p>Testing interaction needs a much larger sample than testing main effects, often about four times as large for an interaction of the same size as the main effect. Most factorial trials are therefore not powered to detect interaction and should say so.</p>
     <h2>A classic example</h2>
