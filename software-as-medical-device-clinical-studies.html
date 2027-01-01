@@ -84,6 +84,17 @@
     <p>These points are general. Confirm evidence needs with FDA and your team.</p>
   <h2>Example dataset split (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Dataset</th><th>Use</th></tr></thead><tbody><tr><td>Development</td><td>Training and tuning</td></tr><tr><td>Internal test</td><td>Locked before final model</td></tr><tr><td>External test</td><td>Different sites for validation</td></tr></tbody></table></div>
+    <h2>Risk categorization</h2>
+    <p>The International Medical Device Regulators Forum framework classifies software as a medical device by the seriousness of the condition and how much the software drives clinical decisions. Higher categories need stronger clinical evidence. FDA uses related concepts when deciding evidence needs.</p>
+    <h2>Standalone and reader studies</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Study type</th><th>Question</th></tr></thead><tbody><tr><td>Standalone performance</td><td>How accurate is the algorithm alone against a reference standard?</td></tr><tr><td>Multi-reader multi-case study</td><td>Do clinicians perform better with the software than without?</td></tr><tr><td>Prospective clinical study</td><td>Does use improve outcomes or workflow in practice?</td></tr></tbody></table></div>
+    <p>Reader studies randomize the order of reading with and without assistance, with washout periods to limit memory effects.</p>
+    <h2>Change control plans</h2>
+    <p>For software that uses machine learning, FDA has published guidance on predetermined change control plans, which describe planned modifications, how they will be validated and how performance will be monitored. An authorized plan allows certain updates without a new submission.</p>
+    <h2>Subgroup performance</h2>
+    <p>Algorithms can perform differently across age, sex, race, device manufacturers and sites. Reporting performance by subgroup, with test data independent of training data, shows generalizability. Latin American data can add population diversity if collected with consistent methods.</p>
+    <h2>More on data management</h2>
+    <p>Keeping training, tuning and test datasets separate and locked, with documented provenance, is essential. See <a href="ai-clinical-data-review.html">AI in clinical data review</a>.</p>
   </div>
 </section>
 
