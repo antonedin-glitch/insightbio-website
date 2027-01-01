@@ -89,6 +89,13 @@
     <p>Frequent PD sampling, including during washout, helps estimate turnover parameters. Sparse sampling can make turnover and potency hard to separate.</p>
     <h2>Extensions</h2>
     <p>Precursor-pool and transit compartment models describe more complex delays, such as cell maturation in bone marrow.</p>
+    <h2>Choosing among the four models</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Model</th><th>Drug effect</th><th>Example response</th></tr></thead><tbody><tr><td>I</td><td>Inhibits production (kin)</td><td>Drug lowering synthesis of a hormone</td></tr><tr><td>II</td><td>Inhibits loss (kout)</td><td>Drug slowing breakdown of a mediator</td></tr><tr><td>III</td><td>Stimulates production</td><td>Growth factor increasing cell counts</td></tr><tr><td>IV</td><td>Stimulates loss</td><td>Drug increasing clearance of a biomarker</td></tr></tbody></table></div>
+    <p>The choice should follow the mechanism of action. Fitting all four and picking the best by fit alone can lead to a model that predicts poorly outside the observed doses.</p>
+    <h2>Turnover rate and timing</h2>
+    <p>The time for the response to reach a new steady state depends on kout, not on drug half-life. A biomarker with a slow turnover, such as a half-life of several days, will take weeks to settle even if drug levels stabilize quickly. This affects when to measure the primary PD endpoint and how long a washout must be in crossover designs.</p>
+    <h2>Integrating with PK</h2>
+    <p>Indirect response models are linked to a PK model so that concentration drives the drug effect. Good PK sampling around the time of peak effect and during recovery helps separate drug potency from turnover. See <a href="pk-pd-hysteresis.html">PK-PD hysteresis</a> and <a href="exposure-response-analysis.html">exposure-response analysis</a>.</p>
   </div>
 </section>
 

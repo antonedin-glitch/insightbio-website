@@ -94,6 +94,12 @@
     <p>Edit checks compare dose changes with protocol rules, flagging reductions without reasons.</p>
     <h2>Analysis implications</h2>
     <p>Actual dose received, rather than planned dose, may be used for exposure-response and safety analyses. The SAP specifies which.</p>
+    <h2>Dosing data across study types</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Study type</th><th>Key fields</th><th>Common issues</th></tr></thead><tbody><tr><td>Phase 1 inpatient</td><td>Exact dose time, fasting status, witnessed dosing</td><td>Time recorded to the minute for PK</td></tr><tr><td>IV infusion</td><td>Start and stop times, rate, interruptions</td><td>Partial doses after interruptions</td></tr><tr><td>Oral outpatient</td><td>Dispensed and returned counts, diary entries</td><td>Adherence estimates rely on pill counts</td></tr><tr><td>Injectable self-administration</td><td>Date, site of injection, device issues</td><td>Missed doses not reported</td></tr><tr><td>Weight-based dosing</td><td>Weight used, calculated dose</td><td>Outdated weight used for calculation</td></tr></tbody></table></div>
+    <h2>Dose intensity and adherence</h2>
+    <p>Analyses often summarize total dose received, relative dose intensity and adherence percentage. These need clear definitions, for example planned dose based on the protocol schedule and actual dose from administration records. ADaM exposure datasets hold these derivations with traceability to EX.</p>
+    <h2>Linking dosing to PK and safety</h2>
+    <p>PK analyses depend on accurate dose times, and safety windows such as treatment-emergent periods depend on first and last dose dates. Cross-checks between EX, PC and AE dates catch errors before they affect analysis. See <a href="adam-adex-exposure-dataset.html">ADaM exposure datasets</a>, <a href="drug-accountability-phase-1.html">drug accountability</a> and <a href="dosing-errors-prevention-phase-1.html">dosing errors prevention</a>.</p>
   </div>
 </section>
 
