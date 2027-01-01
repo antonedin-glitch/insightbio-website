@@ -89,6 +89,13 @@
     <p>Design choices such as following subjects after treatment discontinuation reduce missing data more effectively than any analysis method.</p>
     <h2>Documenting the choice</h2>
     <p>If LOCF is retained for comparability with older studies, label it as a sensitivity analysis and state its assumption plainly.</p>
+    <h2>Single imputation methods compared</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Method</th><th>What it assumes</th><th>Main issue</th></tr></thead><tbody><tr><td>LOCF</td><td>Outcome stays at the last observed value</td><td>Unrealistic for progressive or improving conditions</td></tr><tr><td>BOCF</td><td>Outcome returns to baseline</td><td>Can be conservative or not, depending on the disease</td></tr><tr><td>Worst observation carried forward</td><td>Outcome at its worst value</td><td>Arbitrary; depends on when the worst occurred</td></tr><tr><td>Mean imputation</td><td>Missing values equal the group mean</td><td>Understates variance</td></tr><tr><td>Single regression imputation</td><td>Predicted value from a model</td><td>Ignores uncertainty in predictions</td></tr></tbody></table></div>
+    <p>All single imputation methods treat imputed values as if they were observed, so standard errors are too small. This is the central statistical problem, beyond any bias in the imputed values.</p>
+    <h2>Modern replacements</h2>
+    <p>Regulators now expect methods that reflect uncertainty, such as mixed models under missing at random, multiple imputation and reference-based imputation for treatment policy estimands. These should match the estimand, with sensitivity analyses that test the missing data assumption.</p>
+    <h2>When an older trial used LOCF</h2>
+    <p>For meta-analyses or comparisons with older trials, results from LOCF analyses may still need to be interpreted. Noting the method and its likely direction of bias helps readers. See <a href="missing-data-clinical-trials.html">missing data in clinical trials</a> and <a href="reference-based-imputation.html">reference-based imputation</a>.</p>
   </div>
 </section>
 
@@ -101,7 +108,7 @@
       <a class="link-card" href="reference-based-imputation.html"><strong>Reference-based imputation</strong><span>Jump to reference and copy reference</span></a>
       <a class="link-card" href="estimands-ich-e9-r1.html"><strong>Estimands and ICH E9(R1)</strong><span>Defining what a trial estimates</span></a>
       <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
-      <a class="link-card" href="huntingtons-disease-phase-1.html"><strong>Huntington&#x27;s Disease Drugs in Phase 1</strong><span>How early trials of Huntington&#x27;s disease drugs are designed</span></a>
+      <a class="link-card" href="botanical-drugs-phase-1.html"><strong>Botanical Drugs in Phase 1</strong><span>How botanical drugs enter Phase 1 under FDA guidance</span></a>
     </div>
   </div>
 </section>

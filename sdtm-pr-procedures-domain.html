@@ -88,6 +88,13 @@
     <p>Medications given for a procedure, such as local anesthetic for a biopsy, are concomitant medications. Link them to the procedure when the protocol asks for procedure-related medication summaries.</p>
     <h2>Sponsor review</h2>
     <p>Procedures that carry risk, such as serial biopsies, are often reviewed by safety committees. Clear PR data make it easy to count how many each subject underwent.</p>
+    <h2>PR versus other domains</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Data</th><th>Usual domain</th><th>Reason</th></tr></thead><tbody><tr><td>Surgery, biopsy, endoscopy</td><td>PR</td><td>Procedures performed on the participant</td></tr><tr><td>Radiotherapy</td><td>PR, or a custom domain per sponsor standards</td><td>Procedure with dose details</td></tr><tr><td>Imaging scans themselves</td><td>PR for the procedure, results elsewhere</td><td>Results go to TR, MI or findings domains</td></tr><tr><td>Study drug administration</td><td>EX</td><td>Treatment, not a procedure</td></tr><tr><td>Concomitant medications</td><td>CM</td><td>Medications, not procedures</td></tr><tr><td>ECGs and vital signs</td><td>EG and VS</td><td>Findings domains</td></tr></tbody></table></div>
+    <p>When a procedure produces results, the procedure record sits in PR and results sit in the right findings domain, linked through RELREC or a shared identifier.</p>
+    <h2>Prior procedures</h2>
+    <p>Medical history of past surgeries can go in MH or PR depending on sponsor conventions and the SDTM implementation guide in use. Many sponsors put protocol-relevant prior procedures, such as prior cancer surgery, in PR with a flag showing they occurred before the study.</p>
+    <h2>Coding procedures</h2>
+    <p>Procedure names may be coded with MedDRA or other dictionaries, depending on sponsor standards. Consistent coding helps summaries of procedures by type. See <a href="recist-oncology-data-management.html">RECIST data management</a> for tumor assessment procedures.</p>
   </div>
 </section>
 

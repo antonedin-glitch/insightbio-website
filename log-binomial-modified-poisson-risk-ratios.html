@@ -97,6 +97,14 @@
     <p>Identity-link binomial models or standardization give adjusted risk differences.</p>
     <h2>Software notes</h2>
     <p>Specify robust variance explicitly; default Poisson standard errors are too large for binary data.</p>
+    <h2>A quick comparison of results (illustrative)</h2>
+    <p>With a control risk of 30% and a treatment risk of 45%, the true risk ratio is 1.5 and the odds ratio is about 1.91. A logistic model would report the odds ratio, while log-binomial and modified Poisson models report the risk ratio directly.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Model</th><th>Estimate reported</th><th>Value in this example</th></tr></thead><tbody><tr><td>Logistic regression</td><td>Odds ratio</td><td>About 1.91</td></tr><tr><td>Log-binomial</td><td>Risk ratio</td><td>1.5</td></tr><tr><td>Modified Poisson with robust errors</td><td>Risk ratio</td><td>1.5</td></tr></tbody></table></div>
+    <p>The gap between 1.91 and 1.5 shows why common outcomes need risk ratio models when a risk ratio is the target.</p>
+    <h2>Prespecifying the fallback</h2>
+    <p>Log-binomial models sometimes fail to converge, especially with continuous covariates. The SAP can name modified Poisson as the fallback, so the analysis does not change after seeing the data. Both should give similar estimates when log-binomial converges.</p>
+    <h2>Marginal standardization</h2>
+    <p>Another route is to fit a logistic model and then average predicted risks over the sample under each treatment. This gives marginal risk ratios and risk differences and fits FDA's covariate adjustment guidance. See <a href="odds-ratio-risk-ratio-risk-difference.html">odds ratio, risk ratio and risk difference</a>.</p>
   </div>
 </section>
 
