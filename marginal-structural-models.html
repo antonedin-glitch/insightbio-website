@@ -82,6 +82,17 @@
     <p>These points are general. Confirm approaches with FDA.</p>
   <h2>Data structure</h2>
     <p>MSMs need long-format data with one row per person per interval, holding treatment, covariates and outcome status. Building this from EDC or claims data is often the most time-consuming step.</p>
+    <h2>Stabilized and truncated weights</h2>
+    <p>Raw inverse probability weights can be extreme when some participants had a very low chance of the treatment they received. Stabilized weights put the marginal probability of treatment in the numerator, which keeps the mean weight near one. Truncating weights at chosen percentiles reduces variance at the cost of some bias, so results with and without truncation should be compared.</p>
+    <h2>Treatment switching in oncology</h2>
+    <p>When control participants switch to the experimental drug after progression, overall survival comparisons understate the benefit. Methods used in HTA submissions include inverse probability of censoring weights, rank-preserving structural failure time models and two-stage estimation. Each relies on different assumptions, so several are usually presented.</p>
+    <h2>Methods for time-varying confounding</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Method</th><th>Idea</th></tr></thead><tbody><tr><td>Marginal structural model with IPW</td><td>Reweight to remove confounding by time-varying factors</td></tr><tr><td>Parametric g-formula</td><td>Simulate outcomes under treatment strategies</td></tr><tr><td>Structural nested models</td><td>Model effect of treatment at each time, with g-estimation</td></tr></tbody></table></div>
+    <p>All three handle confounders affected by earlier treatment, where standard regression adjustment fails.</p>
+    <h2>Censoring weights</h2>
+    <p>Participants lost to follow-up for reasons related to prognosis can bias results. Inverse probability of censoring weights, built from models of remaining in the study, address this alongside treatment weights.</p>
+    <h2>Reporting</h2>
+    <p>Report weight models and covariates, weight distributions before and after truncation, covariate balance and sensitivity analyses. See <a href="quantitative-bias-analysis.html">quantitative bias analysis</a>.</p>
   </div>
 </section>
 

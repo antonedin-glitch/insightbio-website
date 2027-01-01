@@ -82,6 +82,17 @@
     <p>These points are general. Confirm approaches with FDA.</p>
   <h2>Two-stage least squares</h2>
     <p>The common estimator first predicts treatment from the instrument, then regresses outcome on predicted treatment. Standard errors must account for both stages; software handles this when used correctly.</p>
+    <h2>Complier average causal effect (illustrative)</h2>
+    <p>In a trial where some participants do not take the assigned drug, randomization can be used as an instrument. If the intention-to-treat difference is 3 points and 60% more participants took the drug in the treatment arm than in control, the complier average causal effect is 3 divided by 0.6, or 5 points. This estimates the effect among participants who would take the drug if assigned to it.</p>
+    <h2>Assumptions in plain terms</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Assumption</th><th>Meaning</th></tr></thead><tbody><tr><td>Relevance</td><td>The instrument changes treatment received</td></tr><tr><td>Exclusion restriction</td><td>The instrument affects outcome only through treatment</td></tr><tr><td>Independence</td><td>The instrument is unrelated to unmeasured confounders</td></tr><tr><td>Monotonicity</td><td>Nobody takes treatment only because they were assigned control</td></tr></tbody></table></div>
+    <p>Randomization satisfies independence by design, but exclusion and monotonicity still need judgment.</p>
+    <h2>Weak instruments</h2>
+    <p>When an instrument barely changes treatment, estimates become unstable and biased toward the confounded estimate. A common rule of thumb flags first-stage F-statistics below about 10 as weak. Real-world instruments, such as physician preference or distance to a specialist center, often face this problem.</p>
+    <h2>Instruments used in real-world studies</h2>
+    <p>Examples include prescriber preference, regional variation in practice, facility formularies and calendar time around a policy change. Each needs a case that it does not affect outcomes through other routes.</p>
+    <h2>Reporting</h2>
+    <p>Report the instrument, evidence of its strength, arguments for the assumptions, the estimand and sensitivity analyses. See <a href="target-trial-emulation.html">target trial emulation</a>.</p>
   </div>
 </section>
 
