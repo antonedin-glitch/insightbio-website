@@ -84,6 +84,17 @@
     <p>These points are general. Confirm security requirements with your IT and quality teams.</p>
   <h2>Example access review (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Check</th><th>Frequency</th></tr></thead><tbody><tr><td>Inactive accounts</td><td>Monthly</td></tr><tr><td>Role appropriateness</td><td>Quarterly</td></tr><tr><td>Departed staff removal</td><td>Within days of notice</td></tr></tbody></table></div>
+    <h2>Standards and certifications</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Standard or rule</th><th>What it covers</th><th>Relevance to trials</th></tr></thead><tbody><tr><td>ISO/IEC 27001</td><td>Information security management system</td><td>Common vendor certification</td></tr><tr><td>SOC 2 Type II report</td><td>Independent audit of controls over time</td><td>Evidence for vendor qualification</td></tr><tr><td>21 CFR Part 11</td><td>Electronic records and signatures</td><td>Audit trails, access control, validation</td></tr><tr><td>HIPAA Security Rule</td><td>Safeguards for protected health information</td><td>Applies to US covered entities and their business associates</td></tr><tr><td>GDPR</td><td>Personal data of people in the EU</td><td>Breach notification to authorities, generally within 72 hours</td></tr></tbody></table></div>
+    <p>Certifications show a vendor has a program; they do not replace review of how a specific study system is configured.</p>
+    <h2>Protecting the blind</h2>
+    <p>Unblinded data, such as randomization lists and drug assignment, need tighter controls than the rest of the database. Separate roles, separate storage and logged access help show the blind was protected. A security incident that exposes treatment codes can damage trial integrity even if no personal data leave the system.</p>
+    <h2>Incident response in a trial</h2>
+    <p>A trial-specific incident plan names who assesses the event, who informs the sponsor, how sites and participants are told where required, and how data integrity is checked afterward. Notification deadlines differ by country, so the plan should list each country in the study. Tabletop exercises test the plan before it is needed.</p>
+    <h2>Backups and recovery</h2>
+    <p>Regular, tested backups stored separately from production protect against ransomware and system failure. Recovery objectives should match trial needs: a database used for real-time safety decisions in Phase 1 needs faster recovery than an archive.</p>
+    <h2>Security in vendor oversight</h2>
+    <p>Sponsors keep responsibility for trial data even when vendors host them. Security questions belong in qualification audits, quality agreements and periodic reviews. See <a href="data-management-vendor-oversight.html">data management vendor oversight</a>.</p>
   </div>
 </section>
 

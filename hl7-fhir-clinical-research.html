@@ -84,6 +84,16 @@
     <p>These points are general. Confirm integration plans with your sites and team.</p>
   <h2>Example mapping (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>FHIR resource</th><th>Study data</th></tr></thead><tbody><tr><td>Observation</td><td>Lab results, vitals</td></tr><tr><td>MedicationStatement</td><td>Concomitant medications</td></tr><tr><td>Condition</td><td>Medical history</td></tr><tr><td>Patient</td><td>Demographics</td></tr></tbody></table></div>
+    <h2>FHIR basics for trial teams</h2>
+    <p>FHIR organizes health data into resources, such as Patient, Observation or MedicationRequest, exchanged through web APIs. Most deployed systems use the R4 release. In the US, federal interoperability rules have pushed certified EHRs to offer standardized FHIR APIs, which makes research use more practical than a few years ago.</p>
+    <h2>From EHR to study database</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Step</th><th>What happens</th><th>Watch-outs</th></tr></thead><tbody><tr><td>Authorize</td><td>Site grants the study application access</td><td>Institutional approvals and contracts take time</td></tr><tr><td>Extract</td><td>Pull resources for consented participants</td><td>Limit to data the protocol needs</td></tr><tr><td>Map</td><td>Convert codes and units to CDASH or SDTM</td><td>Local codes, unit differences</td></tr><tr><td>Review</td><td>Site confirms data before it enters the EDC</td><td>Keep the audit trail</td></tr><tr><td>Reconcile</td><td>Compare with source on a schedule</td><td>Late corrections in the EHR</td></tr></tbody></table></div>
+    <h2>Terminologies</h2>
+    <p>FHIR carries codes from standard terminologies: LOINC for lab tests, SNOMED CT for clinical findings and RxNorm for US medicines. Sites outside the US may use local codes, which need mapping tables maintained by data management.</p>
+    <h2>Regulatory view</h2>
+    <p>Regulators accept electronic source data when it is attributable, accurate and traceable, with audit trails. FDA guidance on electronic source data and on EHR use in clinical investigations sets expectations for where data originate and how changes are tracked. Check current guidance before designing an integration.</p>
+    <h2>When FHIR is worth it</h2>
+    <p>EHR-to-EDC integration pays off most for high-volume repeated data, such as labs and vital signs, in longer trials with many visits. For short Phase 1 studies in a dedicated unit, direct eSource capture is often simpler. See <a href="esource-direct-data-capture.html">eSource in clinical trials</a>.</p>
   </div>
 </section>
 

@@ -84,6 +84,18 @@
     <p>These points are general. Confirm data source choices with regulators and your team.</p>
   <h2>Example feasibility table (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Variable</th><th>Available</th><th>Completeness</th></tr></thead><tbody><tr><td>Diagnosis date</td><td>Yes</td><td>97%</td></tr><tr><td>Lab values</td><td>Partial</td><td>60%</td></tr><tr><td>Mortality</td><td>Linked</td><td>92%</td></tr></tbody></table></div>
+    <h2>Widely used quality checks</h2>
+    <p>A common framework for EHR-derived research data groups checks into three types:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Check type</th><th>Example question</th></tr></thead><tbody><tr><td>Conformance</td><td>Do values follow the expected format, units and code lists?</td></tr><tr><td>Completeness</td><td>Are key fields present for the expected share of records?</td></tr><tr><td>Plausibility</td><td>Are values believable, for example no birth after diagnosis?</td></tr></tbody></table></div>
+    <p>Open-source tools for common data models, such as OMOP, run hundreds of such checks automatically and produce a quality dashboard.</p>
+    <h2>Regulatory expectations</h2>
+    <p>FDA has published guidance on assessing EHR and claims data for regulatory decisions, focusing on how study variables are defined, validated and traced back to source. EMA has also published a data quality framework for medicines regulation. Both stress documenting the data source, its known limits and every transformation step. Sponsors should check the current versions before planning a submission.</p>
+    <h2>Variable validation</h2>
+    <p>Algorithms that identify exposures or outcomes from codes should be validated, typically by comparing them with chart review in a sample. Positive predictive value is the most commonly reported measure. Where validation is not possible, sensitivity analyses with alternative definitions show how much conclusions depend on the algorithm.</p>
+    <h2>Latin American data sources</h2>
+    <p>Many Latin American countries have national or insurer-based health records that differ in coding, completeness and access rules. Local data protection laws govern transfer and use. A feasibility assessment should cover legal access, linkage options, language of free text and coding systems before a protocol commits to a source. See <a href="data-privacy-clinical-trials-latin-america.html">data privacy in Latin America</a>.</p>
+    <h2>Data management plan for RWD</h2>
+    <p>A data management plan for a real-world study records the source extraction date, data dictionary, mapping to the analysis model, quality checks run and their results, and how issues were resolved. This supports traceability if regulators or payers review the evidence.</p>
   </div>
 </section>
 

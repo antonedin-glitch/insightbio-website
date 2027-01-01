@@ -84,6 +84,17 @@
     <p>These points are general. Confirm methods with your team.</p>
   <h2>Example output (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Effect</th><th>Estimate</th></tr></thead><tbody><tr><td>Total effect</td><td>-4.0 points</td></tr><tr><td>Indirect (through biomarker)</td><td>-1.6 points</td></tr><tr><td>Direct</td><td>-2.4 points</td></tr><tr><td>Proportion mediated</td><td>40%</td></tr></tbody></table></div>
+    <h2>Methods compared</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Approach</th><th>Idea</th><th>Notes</th></tr></thead><tbody><tr><td>Product of coefficients</td><td>Multiply treatment-to-mediator and mediator-to-outcome effects</td><td>Simple; assumes linear models without interaction</td></tr><tr><td>Difference method</td><td>Compare treatment effect with and without adjusting for the mediator</td><td>Can mislead with non-linear models</td></tr><tr><td>Counterfactual (causal) mediation</td><td>Define natural direct and indirect effects</td><td>Allows treatment-mediator interaction and non-linear outcomes</td></tr></tbody></table></div>
+    <p>Modern practice favors the counterfactual framework, which states assumptions explicitly.</p>
+    <h2>Confidence intervals</h2>
+    <p>The indirect effect is a product or difference of estimates, so its sampling distribution is often skewed. Bootstrap confidence intervals are common. Reporting intervals for the direct, indirect and total effects together avoids overstating the proportion mediated, which is unstable when the total effect is small.</p>
+    <h2>Sensitivity to unmeasured confounding</h2>
+    <p>Because the mediator is not randomized, a factor that affects both mediator and outcome can bias the indirect effect. Sensitivity analyses show how strong such a confounder would need to be to remove the indirect effect. Measuring likely confounders at baseline, such as disease severity, makes the analysis more credible.</p>
+    <h2>Mediation and surrogate endpoints</h2>
+    <p>A large proportion mediated does not by itself make a biomarker a valid surrogate endpoint. Surrogate validation needs evidence across several trials and, often, several drugs. Mediation results in one trial are a hint, not proof. See <a href="surrogate-endpoints-validation.html">surrogate endpoints</a>.</p>
+    <h2>Writing the analysis plan</h2>
+    <p>The SAP should name the mediator, the timing of its measurement, the outcome, the model, covariates, how missing mediator data are handled and the sensitivity analyses. Labeling the analysis exploratory from the start avoids later debate.</p>
   </div>
 </section>
 
