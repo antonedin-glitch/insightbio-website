@@ -94,6 +94,13 @@
     <p>Linking each output to SAP sections helps reviewers confirm coverage of planned analyses.</p>
     <h2>Getting started</h2>
     <p>Teams often begin by automating the most common safety tables, then expand as confidence grows.</p>
+    <h2>Manual versus metadata-driven programming</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Aspect</th><th>Traditional programming</th><th>Metadata-driven automation</th></tr></thead><tbody><tr><td>Table shells</td><td>Written in a document, then coded by hand</td><td>Stored as structured metadata</td></tr><tr><td>Changes</td><td>Edit each program</td><td>Edit metadata; outputs regenerate</td></tr><tr><td>Consistency across studies</td><td>Depends on programmer habits</td><td>Enforced by standard templates</td></tr><tr><td>Validation</td><td>Double programming of each output</td><td>Validate templates once, then test study metadata</td></tr><tr><td>Start-up effort</td><td>Lower</td><td>Higher, pays off over many studies</td></tr></tbody></table></div>
+    <p>Automation works best for standard safety and disposition tables. Complex efficacy analyses often still need custom programs, which can sit alongside the automated outputs.</p>
+    <h2>Validation approach</h2>
+    <p>The template code is validated once and reused, while each study's metadata is reviewed for correct populations, variables and formats. Independent programming of key efficacy outputs remains good practice. Keeping templates under version control lets the team show which version produced each output.</p>
+    <h2>Linking to CDISC ARS</h2>
+    <p>The CDISC Analysis Results Standard gives a common way to describe analyses and results in machine-readable form. Adopting it makes outputs easier to trace and reuse. See <a href="double-programming-validation.html">double programming validation</a> and <a href="tables-listings-figures-tlf.html">TLFs</a>.</p>
   </div>
 </section>
 

@@ -86,6 +86,14 @@
     <p>When randomization is stratified, pairs can be formed within strata and combined. This respects the design and can improve precision.</p>
     <h2>Data needs</h2>
     <p>Exact event dates, follow-up times and outcome values for each level of the hierarchy are needed. Data management must make sure censoring dates are accurate, because they decide many pairs.</p>
+    <h2>Win ratio, win odds and net benefit (illustrative)</h2>
+    <p>Suppose 1,000 treatment-control pairs give 400 wins, 250 losses and 350 ties.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Measure</th><th>Formula</th><th>Value</th></tr></thead><tbody><tr><td>Win ratio</td><td>Wins / losses</td><td>1.6</td></tr><tr><td>Win odds</td><td>(Wins + half ties) / (losses + half ties)</td><td>About 1.35</td></tr><tr><td>Net benefit</td><td>(Wins − losses) / all pairs</td><td>0.15</td></tr></tbody></table></div>
+    <p>The win ratio ignores ties, so it can look large when many pairs tie. Win odds and net benefit use ties and are often reported alongside it. Reporting all three gives readers the full picture.</p>
+    <h2>Handling ties and follow-up</h2>
+    <p>Ties become more common when follow-up is short or components are rare. Extending follow-up or adding a continuous final component, such as a quality of life score, reduces ties. Unequal follow-up between pairs can bias results, so many analyses compare pairs only over their shared follow-up time.</p>
+    <h2>Reporting each level</h2>
+    <p>A good report shows how many wins and losses came from each level of the hierarchy. This reveals whether the result is driven by deaths, hospitalizations or softer components lower down. See <a href="composite-endpoints-clinical-trials.html">composite endpoints</a>.</p>
   </div>
 </section>
 

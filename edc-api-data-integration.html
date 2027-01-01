@@ -94,6 +94,12 @@
     <p>Fast data flow from EDC and labs supports quick dose escalation decisions. See <a href="dose-escalation-data-turnaround.html">dose escalation data turnaround</a>.</p>
     <h2>Documentation</h2>
     <p>Data flow diagrams showing systems, transfers and frequencies help teams and inspectors understand the setup.</p>
+    <h2>Integration patterns compared</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Pattern</th><th>How it works</th><th>Best for</th></tr></thead><tbody><tr><td>Scheduled file transfer</td><td>Files exported and loaded on a schedule</td><td>Lab and vendor data with stable formats</td></tr><tr><td>Push API</td><td>Source system sends data as it changes</td><td>eCOA, devices, IRT updates</td></tr><tr><td>Pull API</td><td>EDC or data platform requests data</td><td>Dashboards and analytics</td></tr><tr><td>Message standards such as FHIR</td><td>Structured health data exchange</td><td>EHR-to-EDC pilots</td></tr></tbody></table></div>
+    <h2>Audit trail expectations</h2>
+    <p>FDA's guidance on electronic systems in clinical investigations expects data changes to be traceable. When data arrive by API, the audit trail should show the source system, time of transfer and any transformation. Overwriting values without history breaks traceability and can raise questions in inspections.</p>
+    <h2>Testing an integration</h2>
+    <p>Testing covers normal transfers, duplicates, late data, rejected records and outages. A test plan with expected results, run in a validation environment before go-live, gives evidence the integration works. After go-live, periodic reconciliation confirms that counts match between systems. See <a href="edc-build-services.html">EDC build services</a> and <a href="hl7-fhir-clinical-research.html">HL7 FHIR</a>.</p>
   </div>
 </section>
 
