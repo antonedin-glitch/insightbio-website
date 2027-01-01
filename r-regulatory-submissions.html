@@ -83,6 +83,13 @@
     <p>Moving to R works best with training, coding standards and code review. Mixed-skill teams often start with TLFs and exploratory work before ADaM.</p>
     <h2>Output formats</h2>
     <p>R packages can produce RTF, Word and PDF tables in sponsor templates, so outputs look the same to reviewers whatever the language.</p>
+    <h2>What agencies have said</h2>
+    <p>FDA's statistical software clarifying statement notes that FDA does not require a specific software product for submissions, provided the software is reliable and its use is documented. The R Consortium's submission pilots have tested R-based packages sent to FDA, giving practical examples of how reviewers can rerun analyses.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Element</th><th>What to prepare</th></tr></thead><tbody><tr><td>Software versions</td><td>R version and package versions, captured in a lock file</td></tr><tr><td>Package validation</td><td>Risk-based assessment of each package used</td></tr><tr><td>Programs</td><td>Readable scripts that run on submitted datasets</td></tr><tr><td>Environment</td><td>Instructions for reviewers to reproduce outputs</td></tr><tr><td>Outputs</td><td>Tables and figures matching the clinical study report</td></tr></tbody></table></div>
+    <h2>Mixed SAS and R workflows</h2>
+    <p>Many teams keep SAS for SDTM and ADaM and use R for figures, modeling or Shiny review tools. This works well if each output's source program is clear and validation covers both languages. Double programming in the other language is a common way to validate key outputs.</p>
+    <h2>Keeping results stable</h2>
+    <p>Package updates can change default methods or rounding. Freezing package versions for the study, and recording them in the analysis data reviewer's guide, keeps outputs reproducible. See <a href="sas-xpt-transport-files.html">SAS XPT transport files</a>.</p>
   </div>
 </section>
 
