@@ -96,6 +96,13 @@
     <p>Visit-based payments rely on accurate completion data; disputes drop when both systems agree.</p>
     <h2>Reporting</h2>
     <p>Combined dashboards show enrollment, data entry and query status together.</p>
+    <h2>Which fields usually flow</h2>
+    <p>Not every field needs to move between systems. Keeping the list short reduces validation work and failure points.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Field</th><th>Usual direction</th><th>Why it matters</th></tr></thead><tbody><tr><td>Subject number and status</td><td>EDC to CTMS</td><td>Enrollment tracking</td></tr><tr><td>Visit dates</td><td>EDC to CTMS</td><td>Visit tracking and site payments</td></tr><tr><td>Screen failure flag</td><td>EDC to CTMS</td><td>Recruitment metrics</td></tr><tr><td>Site and investigator list</td><td>CTMS to EDC</td><td>Consistent site setup</td></tr><tr><td>Monitoring visit dates</td><td>Stays in CTMS</td><td>Not needed in EDC</td></tr></tbody></table></div>
+    <h2>Timing of transfers</h2>
+    <p>Integrations can run in near real time, nightly or on demand. Nightly transfers are common and easy to monitor. Real-time links help when site payments or enrollment caps depend on current data, but they need more error handling. Whatever the timing, a dashboard showing the last successful transfer lets the team spot a failure quickly.</p>
+    <h2>When manual entry is reasonable</h2>
+    <p>For a small study with a few sites, entering a handful of fields in both systems may cost less than building and validating an interface. The choice depends on study size, duration and how often the fields change. See <a href="edc-api-data-integration.html">EDC API data integration</a>.</p>
   </div>
 </section>
 
