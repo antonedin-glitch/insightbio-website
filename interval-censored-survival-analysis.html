@@ -82,6 +82,16 @@
     <p>These points are general. Confirm methods with FDA.</p>
   <h2>Assessment schedule checks (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Check</th><th>Purpose</th></tr></thead><tbody><tr><td>Scan dates vs schedule window</td><td>Detect drift by arm</td></tr><tr><td>Unscheduled scans count</td><td>Compare between arms</td></tr><tr><td>Gaps over set weeks</td><td>Flag missed assessments</td></tr></tbody></table></div>
+    <h2>Nonparametric estimation</h2>
+    <p>The Turnbull estimator is the interval-censored counterpart of the Kaplan-Meier estimator. It assigns probability to intervals where events could have happened. Software computes it with iterative algorithms, and it often looks like a step function with flat regions where no information exists.</p>
+    <h2>Regression models</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Approach</th><th>Notes</th></tr></thead><tbody><tr><td>Parametric models (Weibull, log-normal)</td><td>Straightforward with interval data; need distribution checks</td></tr><tr><td>Semi-parametric proportional hazards</td><td>Extends the Cox model to intervals</td></tr><tr><td>Imputation then standard methods</td><td>Midpoint or right-endpoint imputation; simple but can bias results</td></tr></tbody></table></div>
+    <h2>Evaluation-time bias</h2>
+    <p>When scans are scheduled differently between arms, for example more often in one arm, progression is detected earlier there even with no true difference. Equal assessment schedules across arms are the main design protection. Checking actual assessment timing by arm is a standard part of PFS review.</p>
+    <h2>Software</h2>
+    <p>Common statistical packages include procedures for interval-censored survival estimation and proportional hazards models, and open-source R packages provide similar tools. The SAP should name the method and software version.</p>
+    <h2>Reporting</h2>
+    <p>Report the assessment schedule, adherence to it by arm, the primary method and interval-censored sensitivity analyses. See <a href="progression-free-survival-assessment.html">progression-free survival assessment</a>.</p>
   </div>
 </section>
 

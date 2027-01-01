@@ -84,6 +84,17 @@
     <p>These points are general. Confirm methods with your team.</p>
   <h2>Example output (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Parameter</th><th>Estimate</th></tr></thead><tbody><tr><td>Cured fraction, treatment arm</td><td>25%</td></tr><tr><td>Cured fraction, control arm</td><td>12%</td></tr><tr><td>Median survival in uncured</td><td>14 vs 11 months</td></tr></tbody></table></div>
+    <h2>Mixture and non-mixture models</h2>
+    <p>A mixture cure model has two parts: the probability of being cured, and a survival distribution for those not cured. A non-mixture, or promotion time, model describes a survival curve that levels off without splitting the population into two groups. Both can include covariates, such as treatment, in the cure fraction and in survival among the uncured.</p>
+    <h2>Evidence for a plateau</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Check</th><th>What to look for</th></tr></thead><tbody><tr><td>Kaplan-Meier curve</td><td>A long flat tail with several participants at risk</td></tr><tr><td>Follow-up length</td><td>Beyond the time when late events are clinically expected</td></tr><tr><td>Clinical plausibility</td><td>Known potential for long-term remission with the treatment type</td></tr><tr><td>Sensitivity to cut-off</td><td>Estimates stable as more follow-up is added</td></tr></tbody></table></div>
+    <p>A plateau supported by only a few participants at risk is weak evidence.</p>
+    <h2>Use in health technology assessment</h2>
+    <p>Immunotherapies and cell therapies may produce durable responses in a subset of patients. Cure models are one way to extrapolate survival beyond trial follow-up in economic models. HTA bodies usually ask for several extrapolation methods and a justification for the chosen one.</p>
+    <h2>Interpreting cure fractions</h2>
+    <p>A cure fraction estimates the share of participants who will not have the event in the long run under model assumptions. It depends heavily on the model and follow-up, so it should be presented with uncertainty and alongside standard survival summaries, such as restricted mean survival time.</p>
+    <h2>Reporting</h2>
+    <p>State the model type, distribution for the uncured, covariates, how the plateau was judged and sensitivity analyses. See <a href="survival-extrapolation-hta.html">survival extrapolation for HTA</a>.</p>
   </div>
 </section>
 
