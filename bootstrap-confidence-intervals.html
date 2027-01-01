@@ -88,6 +88,13 @@
     <p>A trial compares median time to symptom resolution. With 2,000 bootstrap replicates resampled within each arm, the BCa 95 percent interval for the difference in medians is 0.5 to 2.1 days. A simple normal approximation would not capture the skewed distribution of the median difference.</p>
     <h2>Documentation</h2>
     <p>Specify the bootstrap method, number of replicates, resampling unit and seed in the SAP so results can be reproduced.</p>
+    <h2>Choosing an interval type</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Type</th><th>How it works</th><th>Notes</th></tr></thead><tbody><tr><td>Percentile</td><td>Takes the 2.5th and 97.5th percentiles of bootstrap estimates</td><td>Simple; can be biased for skewed statistics</td></tr><tr><td>Basic</td><td>Reflects percentiles around the original estimate</td><td>Similar limits to percentile</td></tr><tr><td>Bias-corrected and accelerated (BCa)</td><td>Adjusts for bias and skewness</td><td>Often recommended; needs more replicates</td></tr><tr><td>Bootstrap-t</td><td>Uses studentized estimates</td><td>Good coverage but needs a variance estimate per sample</td></tr></tbody></table></div>
+    <p>For most clinical applications, BCa intervals with a few thousand replicates give good coverage. The choice should be written into the SAP before results are seen.</p>
+    <h2>Setting a seed</h2>
+    <p>Bootstrap results change slightly with each run because resampling is random. Setting and recording the random seed makes the analysis reproducible, which matters for double programming and regulatory review. The seed and number of replicates belong in the SAP or programming specification.</p>
+    <h2>When not to bootstrap</h2>
+    <p>With very small samples, the bootstrap cannot create information that is not in the data, and intervals may be too narrow. Extreme quantiles and statistics that depend on a single observation, such as the maximum, are also poorly handled. In these cases exact or model-based methods may be better.</p>
   </div>
 </section>
 
