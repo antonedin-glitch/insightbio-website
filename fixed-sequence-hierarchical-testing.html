@@ -84,6 +84,16 @@
     <p>Alpha of 0.05 is split 0.04 to the primary and 0.01 reserved for the first secondary. If the primary succeeds, its 0.04 passes to the secondary, which is then tested at 0.05. If the primary fails, the secondary can still be tested at 0.01.</p>
     <h2>Interim analyses</h2>
     <p>When interim analyses are planned, the hierarchy must work with group sequential boundaries. This needs careful planning.</p>
+    <h2>Worked sequence (illustrative)</h2>
+    <p>The primary endpoint has p = 0.01, so it is significant and testing continues. The first secondary endpoint has p = 0.03, also below 0.05, so it is significant. The second secondary endpoint has p = 0.08, so testing stops. The third secondary endpoint cannot be claimed even if its p-value is 0.001, because the sequence has already stopped.</p>
+    <h2>Graphical approaches</h2>
+    <p>Graphical multiple testing procedures represent hypotheses as nodes and show how alpha is passed between them when a hypothesis is rejected. They include fixed sequences as a special case and allow more flexible designs, such as splitting alpha between two primary endpoints and recycling it to secondaries.</p>
+    <h2>Multiple primary endpoints</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Situation</th><th>Approach</th></tr></thead><tbody><tr><td>Both endpoints must succeed</td><td>Co-primary endpoints, each at full alpha, no adjustment needed for the win condition</td></tr><tr><td>Either endpoint can succeed</td><td>Split alpha or use graphical methods</td></tr><tr><td>Ordered importance</td><td>Fixed sequence</td></tr></tbody></table></div>
+    <h2>More on choosing the order</h2>
+    <p>Put endpoints most likely to succeed, and most important for labeling, early in the sequence. An endpoint with low power placed early can block all later claims.</p>
+    <h2>Documentation</h2>
+    <p>The SAP should show the sequence as a diagram and state the rules clearly. See <a href="post-hoc-exploratory-analyses.html">post hoc and exploratory analyses</a>.</p>
   </div>
 </section>
 
@@ -96,7 +106,7 @@
       <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
       <a class="link-card" href="composite-endpoints-clinical-trials.html"><strong>Composite endpoints</strong><span>Combining outcomes</span></a>
       <a class="link-card" href="fda-statistical-review-questions.html"><strong>FDA statistical review questions</strong><span>How to prepare and respond</span></a>
-      <a class="link-card" href="allocation-concealment.html"><strong>Allocation Concealment</strong><span>Why the next treatment assignment must stay hidden until</span></a>
+      <a class="link-card" href="hemophilia-trial-endpoints.html"><strong>Hemophilia Trial Endpoints</strong><span>Hemophilia trial endpoints</span></a>
     </div>
   </div>
 </section>
