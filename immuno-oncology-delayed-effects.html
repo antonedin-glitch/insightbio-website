@@ -83,6 +83,16 @@
   <h2>Example (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Analysis</th><th>Result</th></tr></thead><tbody><tr><td>Log-rank p</td><td>0.08</td></tr><tr><td>MaxCombo p</td><td>0.03</td></tr><tr><td>24-month survival</td><td>35% vs 22%</td></tr><tr><td>RMST difference at 36 months</td><td>3.1 months</td></tr></tbody></table></div>
     <p>Pre-specify the primary test; choosing after seeing curves inflates error.</p>
+    <h2>Tests for delayed separation compared</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Method</th><th>Strength</th><th>Limitation</th></tr></thead><tbody><tr><td>Log-rank test</td><td>Standard, well understood</td><td>Loses power when curves separate late</td></tr><tr><td>Weighted log-rank (late-weighting)</td><td>Gains power for delayed effects</td><td>Loses power if effect is early</td></tr><tr><td>Combination tests (for example MaxCombo)</td><td>Robust across patterns</td><td>Harder to interpret; needs pre-specification</td></tr><tr><td>Restricted mean survival time difference</td><td>Interpretable in time units</td><td>Depends on chosen time horizon</td></tr></tbody></table></div>
+    <h2>Restricted mean survival time example (illustrative)</h2>
+    <p>If, up to 36 months, the area under the survival curve is 20 months for control and 23 months for the immunotherapy, the RMST difference is 3 months. This summarizes benefit over the period without assuming proportional hazards.</p>
+    <h2>Interim analyses under delayed effects</h2>
+    <p>Early interim analyses may occur before curves separate, giving misleading futility signals. Designs often place interim analyses later in information time, or use non-binding futility rules, to avoid stopping effective treatments early.</p>
+    <h2>Describing the effect</h2>
+    <p>Hazard ratios from a proportional hazards model average over time and can hide a delayed pattern. Piecewise hazard ratios, milestone survival rates at set times and RMST help describe how benefit changes over follow-up.</p>
+    <h2>Reporting</h2>
+    <p>Pre-specify the primary test and supportive summaries, show Kaplan-Meier curves with numbers at risk, and discuss clinical interpretation. See <a href="sample-size-time-to-event.html">sample size for time-to-event endpoints</a>.</p>
   </div>
 </section>
 
