@@ -90,6 +90,14 @@
     <p>Cochran-Mantel-Haenszel methods give common odds ratios or risk differences across strata, a frequent choice for primary binary endpoints.</p>
     <h2>Communicating results</h2>
     <p>Plain-language summaries work best with absolute numbers, such as 60 of 100 versus 40 of 100, alongside the relative measure.</p>
+    <h2>Converting between measures (illustrative)</h2>
+    <p>With a control risk of 20% and a treatment risk of 30%:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Measure</th><th>Calculation</th><th>Value</th></tr></thead><tbody><tr><td>Risk difference</td><td>0.30 − 0.20</td><td>0.10 (10 percentage points)</td></tr><tr><td>Risk ratio</td><td>0.30 / 0.20</td><td>1.5</td></tr><tr><td>Odds ratio</td><td>(0.30 / 0.70) / (0.20 / 0.80)</td><td>About 1.71</td></tr><tr><td>Number needed to treat</td><td>1 / 0.10</td><td>10</td></tr></tbody></table></div>
+    <p>The odds ratio is further from 1 than the risk ratio because the outcome is common. Reporting an odds ratio as if it were a risk ratio would overstate the effect. An odds ratio can be converted to an approximate risk ratio when the control risk is known: RR = OR / (1 − p0 + p0 × OR).</p>
+    <h2>Collapsibility</h2>
+    <p>The odds ratio is non-collapsible: adjusting for a prognostic covariate changes the odds ratio even when the covariate is balanced between arms. The risk ratio and risk difference do not have this property. This is one reason FDA's covariate adjustment guidance discusses estimating marginal effects when the analysis uses logistic regression.</p>
+    <h2>Confidence intervals</h2>
+    <p>Each measure has its own interval method. Wilson or Newcombe methods work well for the risk difference with small samples, while log-scale intervals are standard for ratios. See <a href="number-needed-to-treat.html">number needed to treat</a>.</p>
   </div>
 </section>
 

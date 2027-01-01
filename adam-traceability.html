@@ -88,6 +88,13 @@
     <p>If SDTM is refreshed after a database unlock, ADaM must be rerun and record pointers rechecked; stale SRCSEQ values are a common finding.</p>
     <h2>Practical habit</h2>
     <p>Writing the derivation in define.xml at the same time as the program, not after, keeps descriptions accurate.</p>
+    <h2>Traceability checklist before submission</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Check</th><th>What to confirm</th></tr></thead><tbody><tr><td>Source variables kept</td><td>Key SDTM variables retained or referenced in ADaM</td></tr><tr><td>Sequence links</td><td>SRCDOM, SRCVAR and SRCSEQ filled where records come from one source</td></tr><tr><td>Derivation text</td><td>Define-XML describes each derived variable clearly</td></tr><tr><td>Analysis flags</td><td>Each flag has a documented rule</td></tr><tr><td>Imputation flags</td><td>Date and value imputations marked</td></tr><tr><td>Reviewer guide</td><td>Explains anything not obvious from metadata</td></tr></tbody></table></div>
+    <p>Running this checklist on a few participants, tracing a table value back to the SDTM record, often finds gaps faster than reviewing specifications alone.</p>
+    <h2>Traceability for reviewers</h2>
+    <p>FDA reviewers often reproduce key results from submitted datasets. When traceability is weak, they send information requests that can slow the review. Clear links from table to ADaM to SDTM reduce those questions and make the analysis easier to trust.</p>
+    <h2>Programs as part of traceability</h2>
+    <p>Submitting analysis programs for primary and key secondary endpoints, as FDA's technical guidance recommends for some submissions, completes the chain. Programs should be readable, commented and run on the submitted datasets without edits. See <a href="define-xml-explained.html">define.xml</a>.</p>
   </div>
 </section>
 
