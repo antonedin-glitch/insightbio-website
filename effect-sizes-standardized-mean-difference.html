@@ -98,6 +98,13 @@
     <p>Multiplying an SMD by a familiar scale's SD converts it back to interpretable units.</p>
     <h2>Reporting</h2>
     <p>Report raw means and SDs alongside SMDs so readers can recalculate.</p>
+    <h2>Cohen's d versus Hedges' g (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Measure</th><th>Definition</th><th>Notes</th></tr></thead><tbody><tr><td>Cohen's d</td><td>Mean difference divided by pooled SD</td><td>Slightly overstates the effect in small samples</td></tr><tr><td>Hedges' g</td><td>Cohen's d multiplied by a small-sample correction</td><td>Preferred in meta-analysis</td></tr><tr><td>Glass's delta</td><td>Mean difference divided by the control group SD</td><td>Used when treatment changes variability</td></tr></tbody></table></div>
+    <p>With a mean difference of 5 points, a pooled SD of 10 and 20 participants per arm, Cohen's d is 0.50. The Hedges correction factor is about 0.98, giving g of about 0.49. The correction matters little at this size but more in very small studies.</p>
+    <h2>Standardized effects in meta-analysis</h2>
+    <p>When studies use different scales for the same concept, such as different depression questionnaires, standardized mean differences allow pooling. The result is harder to interpret clinically, so many meta-analyses convert the pooled SMD back to the units of a familiar scale by multiplying by a typical SD.</p>
+    <h2>Caution with trial-specific SDs</h2>
+    <p>Trials with narrow eligibility criteria have smaller SDs, which inflate standardized effects. Comparing SMDs across trials with different populations can mislead. See <a href="meta-analysis-clinical-trials.html">meta-analysis</a>.</p>
   </div>
 </section>
 

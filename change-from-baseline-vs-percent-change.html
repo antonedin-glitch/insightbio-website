@@ -83,6 +83,13 @@
     <p>Dichotomizing change into responders loses information, though it can aid interpretation. Pre-specify thresholds and report the continuous analysis too.</p>
     <h2>Percent change in weight loss trials</h2>
     <p>Percent change is the standard in obesity trials because regulatory guidance and precedent use it. Even there, robust analyses and checks of distribution are useful.</p>
+    <h2>Comparing the three outcome choices</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Outcome</th><th>Strength</th><th>Weakness</th></tr></thead><tbody><tr><td>Follow-up value adjusted for baseline</td><td>Most efficient with ANCOVA</td><td>Less intuitive to present</td></tr><tr><td>Change from baseline</td><td>Familiar to clinicians</td><td>Same ANCOVA estimate; unadjusted version less efficient</td></tr><tr><td>Percent change</td><td>Natural for body weight, lipids, tumor size</td><td>Unstable with small baselines, often skewed</td></tr></tbody></table></div>
+    <p>When percent change is used, analyzing it with ANCOVA on baseline still helps. If the distribution is skewed, a log-ratio analysis (log of follow-up over baseline) is often better behaved and can be back-transformed to a percent change.</p>
+    <h2>Small baselines</h2>
+    <p>Percent change becomes extreme when baseline values are near zero. A participant going from 1 to 3 shows a 200% increase, while one going from 50 to 52 shows 4%. For outcomes where baseline can be small, absolute change or log-ratio methods avoid this problem.</p>
+    <h2>Matching the endpoint to the label</h2>
+    <p>Regulatory labels and publications in some areas, such as obesity, report percent change in weight. Choosing the primary analysis to match accepted practice in the field makes results easier to compare. See <a href="log-transformation-skewed-data.html">log transformation</a>, <a href="ancova-baseline-adjustment.html">ANCOVA</a> and <a href="obesity-trial-weight-endpoints.html">obesity weight endpoints</a>.</p>
   </div>
 </section>
 

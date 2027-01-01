@@ -90,6 +90,14 @@
     <p>Compare quantile-quantile plots of survival times between arms: under AFT, quantiles from one arm are a constant multiple of the other's.</p>
     <h2>Reporting</h2>
     <p>When AFT is used alongside Cox models, report both effect measures and explain their different meanings so readers do not compare them directly.</p>
+    <h2>Acceleration factor in practice (illustrative)</h2>
+    <p>An acceleration factor of 1.5 means time to event is stretched by half. If the control median is 12 months, the treatment median is about 18 months under the model.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Acceleration factor</th><th>Control median</th><th>Model-implied treatment median</th></tr></thead><tbody><tr><td>1.0</td><td>12 months</td><td>12 months</td></tr><tr><td>1.25</td><td>12 months</td><td>15 months</td></tr><tr><td>1.5</td><td>12 months</td><td>18 months</td></tr></tbody></table></div>
+    <p>This direct statement on the time scale is often easier for clinicians and patients to grasp than a hazard ratio.</p>
+    <h2>Distributions used in AFT models</h2>
+    <p>Weibull, log-normal and log-logistic distributions are common. The Weibull is the only one that is both an AFT and a proportional hazards model, so results can be shown both ways. Log-normal and log-logistic allow hazards that rise then fall, which may suit some diseases better.</p>
+    <h2>Use in crossover adjustment</h2>
+    <p>Rank-preserving structural failure time models, used to adjust overall survival when control patients switch to the experimental drug, are built on the AFT idea. They estimate how much treatment stretches survival time and remove that effect for switchers. See <a href="overall-survival-crossover-adjustment.html">overall survival crossover adjustment</a>.</p>
   </div>
 </section>
 

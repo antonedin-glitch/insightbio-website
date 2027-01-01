@@ -87,6 +87,13 @@
     <p>Retests on the same day or unscheduled draws need rules: which counts for the visit, and whether they enter worst-value summaries.</p>
     <h2>Hy's Law screening</h2>
     <p>Combining ALT or AST and bilirubin elevations per subject supports potential <a href="hys-law-liver-safety-monitoring.html">Hy's Law</a> case identification.</p>
+    <h2>Typical ADLB flags and derived variables</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Variable</th><th>Purpose</th></tr></thead><tbody><tr><td>BASE, CHG, PCHG</td><td>Baseline value and change from baseline</td></tr><tr><td>ANRIND, BNRIND</td><td>Reference range indicator at each visit and at baseline</td></tr><tr><td>ATOXGR, BTOXGR</td><td>CTCAE grade at each visit and at baseline</td></tr><tr><td>SHIFT1 or similar</td><td>Shift category such as normal to high</td></tr><tr><td>ONTRTFL</td><td>Record falls in the on-treatment window</td></tr><tr><td>ANL01FL</td><td>Record selected for a specific analysis, such as worst value</td></tr></tbody></table></div>
+    <p>Selecting one record per visit when repeats exist needs a written rule, for example the last value within the window or the worst value for safety tables. Different tables may use different selections, each with its own analysis flag.</p>
+    <h2>Shift tables and abnormality summaries</h2>
+    <p>Shift tables compare baseline category with worst post-baseline category. They depend on consistent reference range indicators, which is why harmonizing ranges from different labs matters. Summaries of values meeting predefined thresholds, such as ALT above three times the upper limit, support liver safety review.</p>
+    <h2>Traceability to source</h2>
+    <p>Each ADLB record should trace back to an LB record through sequence numbers. When units are converted, the original value and unit remain in SDTM for reviewers. See <a href="ctcae-grading-laboratory-values.html">CTCAE grading of lab values</a> and <a href="hys-law-liver-safety-monitoring.html">Hy's Law monitoring</a>.</p>
   </div>
 </section>
 
