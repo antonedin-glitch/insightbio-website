@@ -84,6 +84,16 @@
     <p>These points are general. Confirm continuity plans with your quality team.</p>
   <h2>Example recovery targets (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>System</th><th>RPO</th><th>RTO</th></tr></thead><tbody><tr><td>EDC</td><td>1 hour</td><td>8 hours</td></tr><tr><td>IRT</td><td>15 minutes</td><td>4 hours</td></tr><tr><td>Safety database</td><td>1 hour</td><td>24 hours</td></tr></tbody></table></div>
+    <h2>Backup practices</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Practice</th><th>Why it matters</th></tr></thead><tbody><tr><td>Multiple copies in separate locations</td><td>A single site failure does not destroy all copies</td></tr><tr><td>Immutable or offline backups</td><td>Ransomware cannot encrypt or delete them</td></tr><tr><td>Encryption of backups</td><td>Protects personal data if media are lost</td></tr><tr><td>Documented retention schedule</td><td>Keeps backups long enough to recover from late-detected corruption</td></tr><tr><td>Scheduled restore tests</td><td>Proves backups are usable, not just present</td></tr></tbody></table></div>
+    <h2>Regulatory expectations</h2>
+    <p>GCP and computerized system guidance expect sponsors to ensure data integrity and availability throughout the trial and the retention period. Backup and recovery procedures are reviewed in vendor audits and may be examined during inspections. Restored data must keep audit trails intact, so restoring only current values is not enough.</p>
+    <h2>Vendor exit and data return</h2>
+    <p>If a hosted system vendor closes or a contract ends, the sponsor needs the full database, audit trails and metadata in a usable format. Contracts should specify data return formats, timelines and certification that copies are deleted afterward. See <a href="data-transfer-agreements.html">data transfer agreements</a>.</p>
+    <h2>Planning for Phase 1 units</h2>
+    <p>Phase 1 units rely on systems for dosing, safety monitoring and sample tracking in real time. Continuity plans should cover power and network outages, with paper fallbacks and clear rules for entering data back into systems afterward. At our Panama unit, continuity plans cover each critical system.</p>
+    <h2>Testing the plan</h2>
+    <p>An annual exercise that restores a study database to a test environment, checks record counts and audit trails, and records timings against recovery targets gives evidence that the plan works.</p>
   </div>
 </section>
 

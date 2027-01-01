@@ -81,6 +81,14 @@
     <p>These points are general. Confirm current standards with CDISC.</p>
   <h2>Change control</h2>
     <p>Late changes to ADSL ripple through every dataset and output. Locking ADSL early in the dry-run cycle, and re-running all dependent programs after any change, keeps results consistent.</p>
+    <h2>Key derivations</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Variable</th><th>Typical derivation</th><th>Common pitfall</th></tr></thead><tbody><tr><td>TRTSDT, TRTEDT</td><td>First and last dose dates from exposure data</td><td>Partial dates or doses recorded after discontinuation</td></tr><tr><td>TRTDURD</td><td>Days from first to last dose plus one</td><td>Ignoring interruptions when the SAP defines duration differently</td></tr><tr><td>AGE, AGEGR1</td><td>Age at consent or randomization, then SAP age groups</td><td>Using a different reference date than the SAP</td></tr><tr><td>RANDDT and strata</td><td>From randomization system data</td><td>Strata recorded at site differ from strata used by the randomization system</td></tr><tr><td>EOSSTT, DCSREAS</td><td>End of study status and reason from disposition</td><td>Inconsistent reasons between disposition and other domains</td></tr><tr><td>DTHFL, DTHDT</td><td>Death flag and date</td><td>Deaths recorded only in safety narratives</td></tr></tbody></table></div>
+    <h2>ADSL in submissions</h2>
+    <p>FDA expects an ADSL dataset in ADaM submissions, and reviewers often start with it to understand populations and treatment assignments. Clear labels, controlled terminology and derivation descriptions in define.xml make it easy to follow. The analysis data reviewer's guide should explain any unusual populations or derivations.</p>
+    <h2>Strata: as randomized versus as recorded</h2>
+    <p>When stratification data in the randomization system differ from CRF data, ADSL can hold both. The SAP should say which version the primary analysis uses. Analyzing as randomized is the usual choice, with sensitivity analyses using the corrected values.</p>
+    <h2>Quality control</h2>
+    <p>Independent double programming of ADSL is common practice, because errors here propagate to every output. Cross-checks against disposition tables, population counts and randomization totals catch most problems. See <a href="double-programming-validation.html">double programming</a>.</p>
   </div>
 </section>
 

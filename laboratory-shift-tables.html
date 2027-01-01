@@ -84,6 +84,16 @@
   <h2>Example shift table (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Baseline \ Worst post-baseline</th><th>Low</th><th>Normal</th><th>High</th></tr></thead><tbody><tr><td>Low</td><td>2</td><td>3</td><td>0</td></tr><tr><td>Normal</td><td>4</td><td>80</td><td>11</td></tr><tr><td>High</td><td>0</td><td>2</td><td>3</td></tr></tbody></table></div>
     <p>Eleven participants moved from normal to high, which the mean change alone might not show.</p>
+    <h2>Defining baseline and worst value</h2>
+    <p>Baseline is usually the last non-missing value before first dose. Worst post-baseline value should be defined separately for low and high directions, because a parameter such as potassium can be abnormal either way. Whether unscheduled and follow-up visits count toward the worst value should be stated in the SAP.</p>
+    <h2>ADaM variables used</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Variable</th><th>Content</th></tr></thead><tbody><tr><td>BNRIND</td><td>Baseline reference range indicator</td></tr><tr><td>ANRIND</td><td>Post-baseline reference range indicator</td></tr><tr><td>BTOXGR, ATOXGR</td><td>Baseline and post-baseline toxicity grades</td></tr><tr><td>SHIFT1</td><td>Text showing the baseline-to-post-baseline shift</td></tr><tr><td>Worst-value flags</td><td>Identify the record used for the table</td></tr></tbody></table></div>
+    <h2>Toxicity grade shifts</h2>
+    <p>Shift tables by toxicity grade, often using CTCAE lab criteria, show how many participants worsened by one or more grades. Tables usually focus on participants with grade 3 or 4 values after baseline, and present the denominator as those with both baseline and post-baseline data.</p>
+    <h2>Denominators and missing data</h2>
+    <p>Each row should state its denominator. Participants without a baseline value or without any post-baseline value are excluded from shift tables, and the numbers excluded should be visible. Presenting percentages by baseline category helps readers compare worsening rates.</p>
+    <h2>Local labs and unit conversions</h2>
+    <p>With local labs, values arrive in different units and with different reference ranges. Data management converts units to a standard and stores each lab's ranges, so indicators can be derived consistently. See <a href="safety-lab-reference-ranges.html">lab reference ranges</a>.</p>
   </div>
 </section>
 
