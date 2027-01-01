@@ -88,6 +88,16 @@
     <p>Findings from FDR-controlled screens are hypotheses. Independent validation in another dataset or prospective study is needed before using a biomarker for decisions.</p>
     <h2>Reporting</h2>
     <p>State the number of tests, the FDR method and threshold, and list all discoveries with effect sizes, not only the most striking ones.</p>
+    <h2>FDR versus family-wise error</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Approach</th><th>Controls</th><th>Suited to</th></tr></thead><tbody><tr><td>Family-wise error rate</td><td>Chance of any false positive</td><td>Confirmatory claims with few endpoints</td></tr><tr><td>False discovery rate</td><td>Expected share of false positives among discoveries</td><td>Screening many biomarkers or genes</td></tr></tbody></table></div>
+    <h2>Local false discovery rate</h2>
+    <p>The local false discovery rate estimates, for each individual test, the probability that it is a false positive. It gives a finer view than a single FDR threshold and is useful when ranking candidates for follow-up.</p>
+    <h2>Sample size for discovery studies</h2>
+    <p>Discovery power depends on the number of features, the expected number of true effects, their size and the FDR threshold. Simulation with plausible effect distributions shows how many discoveries to expect and how many will be false.</p>
+    <h2>Batch effects</h2>
+    <p>In omics studies, samples processed in different batches can show systematic differences. Randomizing samples across batches and adjusting for batch in analysis prevent false discoveries driven by processing.</p>
+    <h2>From discovery to validation</h2>
+    <p>Biomarkers selected under FDR control still need validation in independent samples, with pre-specified thresholds and analysis plans. See <a href="biomarker-assay-validation.html">biomarker assay validation</a>.</p>
   </div>
 </section>
 

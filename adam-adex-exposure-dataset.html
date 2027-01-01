@@ -86,6 +86,17 @@
     <p>When dose depends on body weight, planned dose changes with weight measurements. Dose intensity calculations must use the planned dose at each administration.</p>
     <h2>Blinded review</h2>
     <p>Exposure summaries are often reviewed blinded during the study to check compliance trends, then by arm at the final analysis.</p>
+    <h2>Common parameters</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>PARAMCD (examples)</th><th>Meaning</th></tr></thead><tbody><tr><td>TRTDURD</td><td>Treatment duration in days</td></tr><tr><td>CUMDOSE</td><td>Cumulative dose received</td></tr><tr><td>DOSEINT</td><td>Dose intensity</td></tr><tr><td>RDI</td><td>Relative dose intensity</td></tr><tr><td>NDOSES</td><td>Number of doses or infusions</td></tr><tr><td>NINTR</td><td>Number of interruptions</td></tr></tbody></table></div>
+    <p>Parameter names vary by sponsor standard; the key is clear definitions in metadata.</p>
+    <h2>Derivation from SDTM EX</h2>
+    <p>ADEX parameters are derived from exposure records in EX, and sometimes EC for doses not taken. Each derivation should state how overlapping records, partial dates and zero doses are handled.</p>
+    <h2>Validation checks</h2>
+    <ul class="check-list"><li>Treatment duration in ADEX matches ADSL.</li><li>Cumulative dose equals the sum of EX doses.</li><li>No negative or implausible durations.</li><li>Relative dose intensity within expected ranges.</li></ul>
+    <h2>Outputs supported</h2>
+    <p>ADEX supports exposure tables, dose modification summaries and patient-years used in exposure-adjusted safety rates. Consistent derivations across studies allow pooling for integrated summaries.</p>
+    <h2>Metadata</h2>
+    <p>Define.xml should describe each parameter and its derivation, with value-level metadata where parameters have different units. See <a href="study-drug-exposure-compliance-summaries.html">study drug exposure summaries</a>.</p>
   </div>
 </section>
 
