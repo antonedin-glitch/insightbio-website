@@ -84,6 +84,17 @@
     <p>These points are general. Confirm current versions with CDISC and FDA resources.</p>
   <h2>Program-level governance</h2>
     <p>Using different CT versions across studies complicates pooling. A program-level standards document that fixes versions and upgrade rules keeps integrated summaries consistent.</p>
+    <h2>Where terminology lives</h2>
+    <p>CDISC controlled terminology is maintained with the US National Cancer Institute's Enterprise Vocabulary Services and published on a regular schedule, typically quarterly. Each term has a code, known as a C-code, along with the submission value and a definition. FDA's Data Standards Catalog lists which terminology versions it supports.</p>
+    <h2>CDISC terminology versus external dictionaries</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Type</th><th>Examples</th><th>Maintained by</th></tr></thead><tbody><tr><td>CDISC controlled terminology</td><td>Units, routes, test codes, yes/no responses</td><td>CDISC with NCI EVS</td></tr><tr><td>Adverse event and medical history coding</td><td>MedDRA</td><td>MedDRA MSSO</td></tr><tr><td>Medicines coding</td><td>WHODrug Global</td><td>Uppsala Monitoring Centre</td></tr><tr><td>Lab test identifiers</td><td>LOINC</td><td>Regenstrief Institute</td></tr></tbody></table></div>
+    <p>Dictionaries like MedDRA and WHODrug are referenced in define.xml with their versions but are not part of CDISC terminology.</p>
+    <h2>Upgrading versions mid-study</h2>
+    <p>Changing terminology versions during a study is possible but creates rework. If an upgrade is needed, for example to pool with a newer study, document the change, re-map affected values and re-run validation. Many sponsors upgrade only at defined points, such as before an integrated summary.</p>
+    <h2>Sponsor extensions</h2>
+    <p>When a value is added to an extensible codelist, define.xml should flag it as a sponsor extension. Keeping a program-level list of extensions avoids different studies inventing different spellings for the same concept.</p>
+    <h2>Practical checks</h2>
+    <p>Automated checks comparing dataset values against the chosen terminology version, run with each data transfer, catch mismatches early. See <a href="cdisc-conformance-validation.html">CDISC conformance validation</a>.</p>
   </div>
 </section>
 
@@ -96,7 +107,7 @@
       <a class="link-card" href="cdisc-sdtm-adam-services.html"><strong>SDTM and ADaM services</strong><span>CDISC datasets for FDA submission</span></a>
       <a class="link-card" href="central-laboratory-latin-america.html"><strong>Central laboratory logistics in Latin America</strong><span>Samples, couriers and permits</span></a>
       <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
-      <a class="link-card" href="channeling-bias-new-drugs.html"><strong>Channeling Bias</strong><span>How newly marketed drugs are channeled to patients with different</span></a>
+      <a class="link-card" href="performance-goals-device-trials.html"><strong>Performance Goals in Device Trials</strong><span>Single-arm device trials with performance goals and objective</span></a>
     </div>
   </div>
 </section>
