@@ -86,6 +86,17 @@
     <div class="table-wrap"><table class="compare"><thead><tr><th>Analysis</th><th>Assumption changed</th><th>Type</th></tr></thead><tbody><tr><td>Primary MMRM</td><td>MAR</td><td>Primary</td></tr><tr><td>Reference-based imputation</td><td>Dropouts behave like control</td><td>Sensitivity</td></tr><tr><td>Tipping point</td><td>Increasing penalty for dropouts</td><td>Sensitivity</td></tr><tr><td>Per-protocol MMRM</td><td>Different population</td><td>Supplementary</td></tr></tbody></table></div>
     <h2>Common mistakes</h2>
     <ul class="check-list"><li>Running many analyses and reporting only favorable ones.</li><li>Calling a different question a sensitivity analysis.</li><li>No plan for interpreting conflicting results.</li></ul>
+    <h2>Sensitivity versus supplementary analyses</h2>
+    <p>ICH E9(R1) separates sensitivity analyses, which target the same estimand under different assumptions, from supplementary analyses, which target other estimands or give extra insight. Mixing the two causes confusion, so the SAP should label each analysis clearly.</p>
+    <h2>Presenting tipping point results</h2>
+    <p>A table or heat map showing results across a grid of assumptions lets readers see how far assumptions must move before conclusions change. Stating whether the tipping point is clinically plausible is the key interpretive step.</p>
+    <h2>How many sensitivity analyses</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Too few</th><th>Too many</th></tr></thead><tbody><tr><td>Key assumptions untested</td><td>Results hard to interpret</td></tr><tr><td>Reviewers request them later</td><td>Some will disagree by chance</td></tr><tr><td>Robustness unclear</td><td>Time and resources spent on minor assumptions</td></tr></tbody></table></div>
+    <p>Focus on the assumptions most likely to matter: missing data, intercurrent events, key derivations and analysis populations.</p>
+    <h2>Regulators' expectations</h2>
+    <p>Reviewers often run their own sensitivity analyses. Providing analysis datasets with clear flags and derivations makes this easy and shows confidence in the results.</p>
+    <h2>Documentation</h2>
+    <p>Each sensitivity analysis should state its purpose, the assumption changed and how results would be interpreted. See <a href="delta-adjusted-pattern-mixture-models.html">delta-adjusted pattern mixture models</a>.</p>
   </div>
 </section>
 

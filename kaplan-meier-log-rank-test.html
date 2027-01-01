@@ -86,6 +86,16 @@
     <div class="table-wrap"><table class="compare"><thead><tr><th>Arm</th><th>Events/N</th><th>Median (95% CI), months</th><th>12-month rate</th></tr></thead><tbody><tr><td>Treatment</td><td>80/200</td><td>18.2 (15.1 to 22.0)</td><td>68%</td></tr><tr><td>Control</td><td>110/200</td><td>11.5 (9.8 to 13.6)</td><td>48%</td></tr></tbody></table></div>
     <h2>Follow-up summary</h2>
     <p>Reverse Kaplan-Meier estimates median follow-up, treating events as censored and censoring as events.</p>
+    <h2>Worked Kaplan-Meier step (illustrative)</h2>
+    <p>Ten participants are at risk and one has an event: survival becomes 9/10, or 0.90. One participant is then censored, leaving 8 at risk. At the next event, survival becomes 0.90 times 7/8, or about 0.79. Censored participants leave the risk set without causing a drop in the curve.</p>
+    <h2>Stratified log-rank test</h2>
+    <p>When randomization is stratified, the stratified log-rank test compares arms within strata and combines the results. It is the usual primary test in confirmatory trials with stratified randomization, matching the stratified Cox model for the hazard ratio.</p>
+    <h2>Confidence intervals</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Quantity</th><th>Common method</th></tr></thead><tbody><tr><td>Survival probability at a time</td><td>Greenwood variance, often with log-log transformation</td></tr><tr><td>Median survival</td><td>Brookmeyer-Crowley method</td></tr><tr><td>Hazard ratio</td><td>Cox model</td></tr><tr><td>Restricted mean survival time</td><td>Variance from the Kaplan-Meier curve</td></tr></tbody></table></div>
+    <h2>Numbers at risk in plots</h2>
+    <p>Kaplan-Meier plots should show numbers at risk below the axis at regular intervals. The tail of the curve, where few participants remain, is unstable, and some presentations stop the curve when numbers at risk become small.</p>
+    <h2>Reporting</h2>
+    <p>Report events and censoring counts by arm, median with confidence interval, hazard ratio, log-rank p-value and follow-up summary. See <a href="cox-proportional-hazards-model.html">Cox proportional hazards model</a>.</p>
   </div>
 </section>
 
