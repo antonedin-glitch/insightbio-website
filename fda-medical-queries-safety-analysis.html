@@ -87,6 +87,17 @@
     <p>Each row combines several preferred terms. Listings show the terms behind each grouping.</p>
     <h2>Narrow and broad scopes</h2>
     <p>Some groupings have narrow and broad versions. Present the scope used and consider both for key risks.</p>
+    <h2>Building FMQ analyses in ADaM</h2>
+    <p>Adverse event datasets can carry flags for each FMQ, derived from the FMQ term lists matched to MedDRA preferred terms. Keeping FMQ version and MedDRA version in metadata allows reviewers to reproduce the grouping. Tables then count participants with at least one event in each FMQ.</p>
+    <h2>Algorithmic queries</h2>
+    <p>Some FMQs use algorithms that combine terms with other data, such as lab values or required combinations of terms, rather than a simple list. These need programming beyond term matching and should be validated carefully.</p>
+    <h2>Comparing FMQ and SMQ results</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Aspect</th><th>FMQs</th><th>SMQs</th></tr></thead><tbody><tr><td>Developer</td><td>FDA</td><td>MedDRA MSSO with CIOMS</td></tr><tr><td>Purpose</td><td>Standard safety review groupings</td><td>Signal detection and case retrieval</td></tr><tr><td>Scope options</td><td>Narrow and broad</td><td>Narrow and broad</td></tr><tr><td>Maintenance</td><td>Updated by FDA</td><td>Updated with MedDRA releases</td></tr></tbody></table></div>
+    <p>Results can differ because term lists differ. Showing both, where relevant, avoids confusion in review.</p>
+    <h2>Reviewer expectations</h2>
+    <p>FDA reviewers may run FMQ analyses themselves on submitted data. Sponsors who present FMQ-based tables in integrated summaries of safety anticipate these analyses and can explain differences from their own groupings.</p>
+    <h2>Pooling across studies</h2>
+    <p>Pooled analyses need a single MedDRA version across studies. Recoding older studies before applying FMQs keeps groupings consistent. See <a href="meddra-version-upgrades.html">MedDRA version upgrades</a>.</p>
   </div>
 </section>
 

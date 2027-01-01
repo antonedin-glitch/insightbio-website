@@ -86,6 +86,16 @@
     <div class="table-wrap"><table class="compare"><thead><tr><th>Scenario</th><th>Projected date for 300 events</th><th>80% interval</th></tr></thead><tbody><tr><td>Current accrual and event rate</td><td>Month 30</td><td>Month 27 to 34</td></tr><tr><td>Accrual 20% slower</td><td>Month 33</td><td>Month 29 to 38</td></tr></tbody></table></div>
     <h2>Updating</h2>
     <p>Refresh projections regularly, for example quarterly, and before key decisions such as interim analyses or budget reviews.</p>
+    <h2>Models compared</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Model</th><th>Idea</th><th>When it fits</th></tr></thead><tbody><tr><td>Exponential</td><td>Constant event rate</td><td>Early in trial, simple check</td></tr><tr><td>Weibull</td><td>Rate rising or falling over time</td><td>Most common choice</td></tr><tr><td>Piecewise exponential</td><td>Different constant rates by period</td><td>Known changes in risk over time</td></tr><tr><td>Bayesian predictive</td><td>Combines prior assumptions with observed data</td><td>Gives prediction intervals naturally</td></tr></tbody></table></div>
+    <h2>Prediction intervals</h2>
+    <p>A single projected date can mislead. Simulation from the fitted model gives a range, such as an 80% prediction interval for when the target event count will be reached. Sharing the range helps operations teams plan data cleaning and database lock.</p>
+    <h2>Common pitfalls</h2>
+    <ul class="check-list"><li>Ignoring delays in event reporting, which makes recent periods look quiet.</li><li>Projecting from too few events early in the trial.</li><li>Not accounting for participants lost to follow-up.</li><li>Mixing events that do not count toward the primary endpoint.</li></ul>
+    <h2>Enrollment projections</h2>
+    <p>Event timing depends on enrollment. Models for site activation and recruitment, such as Poisson-based models with site-level variation, feed event projections when enrollment is still ongoing.</p>
+    <h2>Communicating projections</h2>
+    <p>Regular reports with observed versus projected events, updated dates and reasons for changes build trust with sponsors and data monitoring committees. See <a href="sample-size-time-to-event.html">sample size for time-to-event endpoints</a>.</p>
   </div>
 </section>
 
