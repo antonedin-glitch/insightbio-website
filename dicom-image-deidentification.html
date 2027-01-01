@@ -85,6 +85,13 @@
     <p>Pixel spacing, slice thickness and acquisition parameters are needed for measurements and must not be removed.</p>
     <h2>Audit</h2>
     <p>Keep a log of de-identification actions and failures. Imaging vendors report failure rates by site, which helps target retraining.</p>
+    <h2>Where identifiers hide in images</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Location</th><th>Example</th><th>Handling</th></tr></thead><tbody><tr><td>Standard DICOM header tags</td><td>Patient name, birth date, accession number</td><td>Remove or replace per the DICOM confidentiality profile</td></tr><tr><td>Dates and times</td><td>Study and acquisition dates</td><td>Shift consistently or keep if allowed and needed</td></tr><tr><td>Burned-in text</td><td>Name printed in ultrasound or scanned images</td><td>Pixel masking or review by staff</td></tr><tr><td>Facial features</td><td>Head CT or MRI surface</td><td>Defacing tools where reconstruction is possible</td></tr><tr><td>File names and folders</td><td>Site naming conventions</td><td>Rename before transfer</td></tr></tbody></table></div>
+    <p>The DICOM standard's Part 15 includes application-level confidentiality profiles that list which attributes to remove, replace or keep. Using a recognized profile makes the process easier to document and defend.</p>
+    <h2>Balancing privacy and analysis</h2>
+    <p>Some fields that look identifying are needed for analysis, such as scan dates used to calculate time to progression. A common approach is to shift all dates for a participant by the same offset, keeping intervals intact. The method and offset policy should be written into the imaging charter and data transfer agreement.</p>
+    <h2>Cross-border transfers</h2>
+    <p>Images from Latin American sites sent to US core labs fall under local privacy laws as well as HIPAA where it applies. Consent forms and data agreements should cover the transfer. See <a href="imaging-data-management.html">imaging data management</a> and <a href="data-privacy-clinical-trials-latin-america.html">data privacy in Latin America</a>.</p>
   </div>
 </section>
 
@@ -97,7 +104,7 @@
       <a class="link-card" href="cross-border-clinical-data-transfer.html"><strong>Cross-border clinical data transfer</strong><span>Moving trial data between countries</span></a>
       <a class="link-card" href="data-privacy-clinical-trials.html"><strong>Data privacy in trials</strong><span>HIPAA, GDPR, local law</span></a>
       <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
-      <a class="link-card" href="repeated-measures-anova-vs-mixed-models.html"><strong>Repeated Measures ANOVA vs Mixed Models</strong><span>Why mixed models and MMRM have largely replaced repeated measures</span></a>
+      <a class="link-card" href="pulmonary-arterial-hypertension-phase-1.html"><strong>Pulmonary Arterial Hypertension (PAH) Drugs in</strong><span>Phase 1 for PAH drugs</span></a>
     </div>
   </div>
 </section>

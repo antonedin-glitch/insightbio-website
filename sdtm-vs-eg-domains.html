@@ -87,6 +87,13 @@
     <p>Actual times of measurements matter for PK-matched analyses. Record both and check that actual times fall within protocol windows.</p>
     <h2>Clinically significant findings</h2>
     <p>Investigator judgments of clinical significance can be stored as separate results; significant findings that are adverse events also appear in AE.</p>
+    <h2>Test codes and units</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Measure</th><th>Domain</th><th>Example test code</th><th>Usual unit</th></tr></thead><tbody><tr><td>Systolic blood pressure</td><td>VS</td><td>SYSBP</td><td>mmHg</td></tr><tr><td>Pulse rate</td><td>VS</td><td>PULSE</td><td>beats/min</td></tr><tr><td>Temperature</td><td>VS</td><td>TEMP</td><td>°C</td></tr><tr><td>QT interval</td><td>EG</td><td>QTAG or similar</td><td>msec</td></tr><tr><td>QTcF</td><td>EG</td><td>QTCFAG or similar</td><td>msec</td></tr><tr><td>ECG interpretation</td><td>EG</td><td>INTP</td><td>Text result</td></tr></tbody></table></div>
+    <p>Exact test codes come from CDISC controlled terminology, which is updated regularly. Checking the current version before building mapping specifications avoids outdated codes.</p>
+    <h2>Replicate measurements</h2>
+    <p>Many Phase 1 protocols collect triplicate ECGs or repeated vital signs at each time point. SDTM stores each replicate as a separate record. The derived mean used in analysis is usually created in ADaM, not in SDTM, so the raw replicates remain visible to reviewers.</p>
+    <h2>Position and method</h2>
+    <p>Variables for position, such as supine or standing, and for method, such as manual or automated, help explain differences between readings. Orthostatic assessments rely on these fields being complete. See <a href="ecg-data-management.html">ECG data management</a>, <a href="qtc-assessment-early-phase.html">QTc assessment</a> and <a href="qt-correction-formulas.html">QT correction formulas</a>.</p>
   </div>
 </section>
 

@@ -95,6 +95,13 @@
     <p>Placebo participants are excluded from PK summaries but listed if any concentrations are found.</p>
     <h2>Validation</h2>
     <p>PK TLFs are validated by independent programming like other outputs.</p>
+    <h2>Common summary statistics for PK parameters</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Parameter type</th><th>Typical summary</th><th>Reason</th></tr></thead><tbody><tr><td>AUC, Cmax</td><td>Geometric mean and geometric CV</td><td>Log-normal distribution</td></tr><tr><td>Tmax</td><td>Median and range</td><td>Discrete sampling times, skewed</td></tr><tr><td>Half-life</td><td>Arithmetic or harmonic mean, or median</td><td>Conventions differ; the SAP should state one</td></tr><tr><td>Concentrations by time</td><td>Arithmetic mean and SD, or median</td><td>Plotting and visual review</td></tr><tr><td>Accumulation ratios</td><td>Geometric mean and CI</td><td>Ratio of log-normal values</td></tr></tbody></table></div>
+    <p>Stating these choices in the SAP avoids debates at the reporting stage and keeps outputs consistent across studies.</p>
+    <h2>Individual versus mean plots</h2>
+    <p>Mean plots show the overall profile, while individual plots reveal outliers, double peaks or unusual absorption. Regulators often expect both in the clinical study report. Spaghetti plots by dose group help review dose proportionality and variability.</p>
+    <h2>Handling missing parameters</h2>
+    <p>Some parameters cannot be estimated for all participants, for example terminal half-life when the terminal phase is poorly defined. Tables should show the number of participants contributing to each statistic. See <a href="adam-pk-nca-datasets.html">NCA datasets in ADaM</a> and <a href="lloq-and-blq-handling.html">LLOQ and BLQ handling</a>.</p>
   </div>
 </section>
 
@@ -107,7 +114,7 @@
       <a class="link-card" href="adam-pk-nca-datasets.html"><strong>ADaM datasets for PK NCA</strong><span>ADNCA and ADPP for PK analysis</span></a>
       <a class="link-card" href="clinical-data-visualization-review.html"><strong>Visual data review</strong><span>Charts that find data issues faster</span></a>
       <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
-      <a class="link-card" href="microneedle-patch-phase-1.html"><strong>Microneedle Patches in Phase 1</strong><span>Phase 1 design for microneedle patch products</span></a>
+      <a class="link-card" href="hepatitis-d-trial-endpoints.html"><strong>Hepatitis D Trial Endpoints</strong><span>Endpoints in hepatitis delta trials</span></a>
     </div>
   </div>
 </section>

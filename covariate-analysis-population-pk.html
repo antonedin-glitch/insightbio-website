@@ -88,6 +88,13 @@
     <p>Covariate effects are reliable only within the observed range. Predictions for extreme weights or severe impairment need caution or dedicated data.</p>
     <h2>Reporting</h2>
     <p>Modeling reports should document the covariate search, final model, diagnostics and clinical relevance assessment.</p>
+    <h2>Covariate search strategies</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Approach</th><th>How it works</th><th>Consideration</th></tr></thead><tbody><tr><td>Stepwise covariate modeling</td><td>Adds then removes covariates by likelihood tests</td><td>Common but can overfit</td></tr><tr><td>Full model approach</td><td>Includes prespecified covariates at once</td><td>Clear interpretation; needs enough data</td></tr><tr><td>Mechanism-based selection</td><td>Chooses covariates from physiology</td><td>Strong scientific rationale</td></tr><tr><td>Shrinkage or penalized methods</td><td>Limits the size of estimated effects</td><td>Useful with many candidates</td></tr></tbody></table></div>
+    <p>FDA's 2022 guidance on population pharmacokinetics discusses covariate analysis and recommends that the approach be planned and justified. Forest plots of covariate effects on exposure then show whether any effect is large enough to matter for dosing.</p>
+    <h2>From covariate effect to dose recommendation</h2>
+    <p>A statistically significant covariate does not always need a dose change. The key question is whether exposure in a subgroup falls outside a range known to be safe and effective. Simulations using the final model compare exposures across subgroups, such as body weight bands or renal function categories, with the reference range.</p>
+    <h2>Dataset preparation</h2>
+    <p>Covariates should be recorded at the right times, with time-varying values such as creatinine updated at each visit. See <a href="population-pk-dataset-preparation.html">population PK dataset preparation</a> and <a href="population-pk-modeling.html">population PK modeling</a>.</p>
   </div>
 </section>
 
@@ -100,7 +107,7 @@
       <a class="link-card" href="pk-variability-intra-inter-subject.html"><strong>PK variability</strong><span>Within and between subjects</span></a>
       <a class="link-card" href="model-diagnostics-vpc-gof.html"><strong>Model diagnostics: GOF plots and VPC</strong><span>Checking whether a PK model fits</span></a>
       <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
-      <a class="link-card" href="population-pk-dataset-preparation.html"><strong>Population PK Dataset Preparation</strong><span>How programmers build population PK analysis datasets</span></a>
+      <a class="link-card" href="federated-data-analysis.html"><strong>Federated Data Analysis</strong><span>How federated analysis runs statistical models across data sources</span></a>
     </div>
   </div>
 </section>
