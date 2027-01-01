@@ -86,6 +86,14 @@
     <p>Stratifying by randomization factors lets baseline hazards differ across strata while estimating one common HR, a frequent primary analysis choice.</p>
     <h2>Communicating to non-statisticians</h2>
     <p>Pair the HR with absolute numbers at a clinically relevant time point, such as event-free rates at 2 years in each arm.</p>
+    <h2>From hazard ratio to survival difference (illustrative)</h2>
+    <p>Under proportional hazards, survival in the treatment arm at a given time is the control survival raised to the power of the hazard ratio.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Control survival at 12 months</th><th>Hazard ratio</th><th>Treatment survival at 12 months</th><th>Absolute difference</th></tr></thead><tbody><tr><td>50%</td><td>0.7</td><td>About 62%</td><td>About 12 points</td></tr><tr><td>80%</td><td>0.7</td><td>About 86%</td><td>About 6 points</td></tr></tbody></table></div>
+    <p>The same hazard ratio gives a smaller absolute gain when baseline survival is high. This is why absolute differences and medians should be reported alongside the hazard ratio.</p>
+    <h2>Checking proportional hazards</h2>
+    <p>Plots of log cumulative hazard, Schoenfeld residual tests and visual inspection of Kaplan-Meier curves help check the assumption. Crossing curves or a delayed separation suggest the hazard ratio is an average over changing effects, and alternatives such as restricted mean survival time may be easier to interpret.</p>
+    <h2>What to report</h2>
+    <p>A clear report gives the hazard ratio with its 95% interval, the stratification factors used, the number of events in each arm and medians with intervals. See <a href="restricted-mean-survival-time.html">restricted mean survival time</a>.</p>
   </div>
 </section>
 
