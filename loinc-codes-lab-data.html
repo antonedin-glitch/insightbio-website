@@ -77,6 +77,17 @@
     <p>These points are general. Confirm current expectations with FDA.</p>
   <h2>Specialty labs</h2>
     <p>Biomarker and esoteric assays may lack an exact LOINC code. Document how such tests are handled, and whether a code is left blank or a closest match is used, in the reviewer guide.</p>
+    <h2>The six parts of a LOINC code</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Part</th><th>Example for a serum glucose test</th></tr></thead><tbody><tr><td>Component</td><td>Glucose</td></tr><tr><td>Property</td><td>Mass concentration</td></tr><tr><td>Time</td><td>Point in time</td></tr><tr><td>System</td><td>Serum or plasma</td></tr><tr><td>Scale</td><td>Quantitative</td></tr><tr><td>Method</td><td>Often blank when method does not change meaning</td></tr></tbody></table></div>
+    <p>For example, LOINC 2345-7 identifies glucose mass concentration in serum or plasma. A urine glucose test has a different code, because the system differs.</p>
+    <h2>FDA expectations</h2>
+    <p>FDA's Data Standards Catalog lists LOINC for laboratory test results, with requirements applying to studies starting after dates set by FDA. In SDTM, the code goes in the LBLOINC variable. Check the catalog and the Technical Conformance Guide for current scope.</p>
+    <h2>Mapping workflow for local labs</h2>
+    <ol class="steps"><li>Collect each lab's test list with specimen, method and units.</li><li>Match tests to candidate codes using the LOINC database and search tools.</li><li>Have a second person review matches, especially for similar specimens.</li><li>Store the mapping table with version control and reuse it across studies.</li></ol>
+    <h2>Quality checks</h2>
+    <ul class="check-list"><li>Each LBTESTCD maps to codes with a consistent component.</li><li>Specimen in the data matches the code's system.</li><li>No single code is used for tests with different units that cannot be converted.</li></ul>
+    <h2>Multi-country trials</h2>
+    <p>Labs in Latin America and elsewhere may report tests in local languages or with local names. Mapping tables that record the original test name alongside the LOINC code keep the decision traceable. See <a href="medical-coding-spanish-portuguese.html">medical coding in Spanish and Portuguese</a>.</p>
   </div>
 </section>
 
