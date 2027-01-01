@@ -86,6 +86,16 @@
     <p>Conditions present before consent are medical history unless they worsen after treatment, when a worsening is recorded as an AE.</p>
     <h2>Common mapping errors</h2>
     <p>Missing seriousness criteria for serious events, end dates before start dates and causality left blank for serious events are frequent findings that programmed checks can catch early.</p>
+    <h2>Core variables</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Variable</th><th>Content</th></tr></thead><tbody><tr><td>AETERM</td><td>Verbatim term as reported</td></tr><tr><td>AEDECOD, AEBODSYS</td><td>MedDRA preferred term and system organ class</td></tr><tr><td>AESER</td><td>Serious event flag</td></tr><tr><td>AESEV or AETOXGR</td><td>Severity or toxicity grade</td></tr><tr><td>AEREL</td><td>Investigator causality</td></tr><tr><td>AEACN</td><td>Action taken with study treatment</td></tr><tr><td>AEOUT</td><td>Outcome</td></tr><tr><td>AESTDTC, AEENDTC</td><td>Start and end dates</td></tr></tbody></table></div>
+    <h2>Treatment-emergent derivation</h2>
+    <p>Treatment-emergent flags are usually derived in ADaM, not SDTM, using start dates relative to first dose and rules for worsening of pre-existing events. Partial start dates need imputation rules that lean toward counting events as treatment-emergent when uncertain.</p>
+    <h2>Controlled terminology</h2>
+    <p>Several AE variables use CDISC controlled terminology, such as action taken and outcome. CRF options should match submission values to avoid mapping problems.</p>
+    <h2>Seriousness criteria</h2>
+    <p>Individual seriousness criteria, such as death, hospitalization or disability, are submitted in separate variables. They should agree with the safety database for every serious event.</p>
+    <h2>Quality checks</h2>
+    <p>Check coding completeness, date logic, consistency between seriousness flags and criteria, and agreement with the safety database. See <a href="medical-coding-meddra-whodrug.html">MedDRA and WHODrug coding</a>.</p>
   </div>
 </section>
 
