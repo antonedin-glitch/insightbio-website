@@ -87,6 +87,15 @@
     <p>A hazard ratio of 0.72 means the event rate in the treatment arm is about 28 percent lower at any time, if hazards are proportional.</p>
     <h2>Reporting</h2>
     <p>Report numbers at risk under Kaplan-Meier curves, median times with confidence intervals and the proportional hazards check.</p>
+    <h2>Worked interpretation (illustrative)</h2>
+    <p>A hazard ratio of 0.75 with a 95% confidence interval of 0.62 to 0.91 means that at any time, participants on treatment had about a 25% lower instantaneous risk of the event than control, assuming proportional hazards. It does not mean 25% fewer events overall or 25% longer survival.</p>
+    <h2>Handling tied event times</h2>
+    <p>When several events share a time, approximations such as Breslow or Efron are used. Efron's method is usually more accurate with many ties. The SAP should name the method, because software defaults differ.</p>
+    <h2>Stratification versus covariates</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Approach</th><th>Effect</th></tr></thead><tbody><tr><td>Stratified Cox model</td><td>Separate baseline hazard per stratum; no estimate for the stratum factor</td></tr><tr><td>Covariate adjustment</td><td>Single baseline hazard; estimates covariate effects</td></tr></tbody></table></div>
+    <p>Stratifying by randomization factors is common for the primary analysis.</p>
+    <h2>Time-varying covariates</h2>
+    <p>Covariates that change during follow-up, such as treatment switches or biomarker values, can be included with counting-process data structures. Interpretation then differs from baseline covariate models. See <a href="kaplan-meier-log-rank-test.html">Kaplan-Meier and log-rank test</a>.</p>
   </div>
 </section>
 

@@ -88,6 +88,13 @@
     <p>For outcomes, complete-case analysis is valid when missingness depends only on included covariates in some models. This should be justified, not assumed.</p>
     <h2>Documentation</h2>
     <p>The SAP should name each covariate and the method for missing values.</p>
+    <h2>Methods compared for missing baseline covariates</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Method</th><th>Validity in randomized trials</th><th>Note</th></tr></thead><tbody><tr><td>Complete case</td><td>Unbiased but loses participants</td><td>Reduces power</td></tr><tr><td>Mean imputation of the covariate</td><td>Generally valid because covariates are independent of treatment</td><td>Simple</td></tr><tr><td>Missing indicator</td><td>Generally valid in randomized trials</td><td>Not valid in observational studies</td></tr><tr><td>Multiple imputation</td><td>Valid under missing at random</td><td>More complex</td></tr></tbody></table></div>
+    <p>Because randomization makes baseline covariates independent of treatment, simple methods work for covariate adjustment in trials, unlike in observational studies.</p>
+    <h2>Regulatory view</h2>
+    <p>FDA guidance on covariate adjustment discusses handling missing baseline covariates and notes that simple imputation approaches can be acceptable when pre-specified. The SAP should state the method.</p>
+    <h2>Practical tip</h2>
+    <p>Minimizing missing baseline data through eligibility checks and required CRF fields is the best strategy. See <a href="prognostic-covariate-adjustment.html">prognostic covariate adjustment</a>.</p>
   </div>
 </section>
 

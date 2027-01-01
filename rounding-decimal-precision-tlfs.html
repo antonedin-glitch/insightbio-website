@@ -90,6 +90,15 @@
     <p>Derived values such as BMI or eGFR should be calculated from unrounded inputs, then displayed with the agreed precision.</p>
     <h2>Listings</h2>
     <p>Listings usually show data as collected, without added decimals, so reviewers see the original values.</p>
+    <h2>Software differences</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Software</th><th>Default rounding of a value exactly halfway</th></tr></thead><tbody><tr><td>SAS ROUND function</td><td>Away from zero</td></tr><tr><td>R round function</td><td>To the nearest even digit, subject to floating point</td></tr><tr><td>Python round function</td><td>To the nearest even digit</td></tr></tbody></table></div>
+    <p>These differences can cause mismatches in double programming when one programmer uses SAS and another uses R or Python. Specifications should state the rule.</p>
+    <h2>Floating point effects</h2>
+    <p>Numbers such as 2.675 cannot be stored exactly in binary, so rounding to two decimals may give 2.67 rather than the expected 2.68. Adding a tiny tolerance or rounding in steps avoids surprises.</p>
+    <h2>Precision by statistic</h2>
+    <p>Many sponsors display means and medians with one more decimal than the raw data, standard deviations with two more, and percentages with one decimal. Consistency across outputs matters more than the exact rule.</p>
+    <h2>Double programming</h2>
+    <p>When independent programs disagree only in the last digit, rounding rules are the first thing to check. See <a href="double-programming-validation.html">double programming validation</a>.</p>
   </div>
 </section>
 
