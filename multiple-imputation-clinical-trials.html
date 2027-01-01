@@ -89,6 +89,14 @@
     <p>Record random seeds so imputations can be reproduced. Regulators may ask to rerun analyses.</p>
     <h2>Binary outcomes</h2>
     <p>MI can impute continuous scores and then derive responder status, often preferable to treating missing as failure when the estimand calls for it.</p>
+    <h2>Rubin's rules in a small example (illustrative)</h2>
+    <p>Five imputed datasets give treatment effect estimates of 2.1, 2.4, 1.9, 2.3 and 2.2, each with a within-imputation variance of 0.25.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Quantity</th><th>Calculation</th><th>Value</th></tr></thead><tbody><tr><td>Pooled estimate</td><td>Mean of the five estimates</td><td>2.18</td></tr><tr><td>Within-imputation variance (W)</td><td>Average of the variances</td><td>0.25</td></tr><tr><td>Between-imputation variance (B)</td><td>Variance of the five estimates</td><td>0.037</td></tr><tr><td>Total variance</td><td>W + (1 + 1/5) × B</td><td>About 0.294</td></tr><tr><td>Standard error</td><td>Square root of total variance</td><td>About 0.54</td></tr></tbody></table></div>
+    <p>About 15% of the total variance comes from missing data uncertainty here. A larger share signals that results depend more on the imputation model, and that more imputations may be needed for stable results.</p>
+    <h2>How many imputations</h2>
+    <p>Older advice suggested five imputations, but modern practice often uses 50 to 100 or more, especially when the fraction of missing information is high. Computing power is rarely a limit now, and more imputations reduce Monte Carlo error in p-values and intervals.</p>
+    <h2>Variables in the imputation model</h2>
+    <p>The imputation model should include the analysis variables, treatment, and auxiliary variables that predict missingness or the outcome. Leaving out treatment would bias the effect toward zero. See <a href="tipping-point-analysis.html">tipping point analysis</a>.</p>
   </div>
 </section>
 
