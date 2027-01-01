@@ -87,6 +87,17 @@
     <p>Varying block sizes make the next assignment harder to guess.</p>
     <h2>Changes</h2>
     <p>If strata or ratios change by amendment, new lists are generated under change control, and the transition is documented.</p>
+    <h2>Blocking and stratification choices</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Choice</th><th>Benefit</th><th>Risk</th></tr></thead><tbody><tr><td>Fixed small blocks</td><td>Tight balance throughout</td><td>Sites may guess the next assignment</td></tr><tr><td>Varied block sizes</td><td>Balance with less predictability</td><td>Slightly more complex specification</td></tr><tr><td>Many strata</td><td>Balance on more factors</td><td>Partly filled blocks in small strata reduce balance</td></tr><tr><td>Central stratified list</td><td>Balance across the whole trial</td><td>Site imbalance possible</td></tr><tr><td>Site-stratified list</td><td>Balance within sites</td><td>Many small strata in multisite trials</td></tr></tbody></table></div>
+    <p>A common rule of thumb is to keep the number of strata small relative to the sample size.</p>
+    <h2>Separating randomization and kit lists</h2>
+    <p>In blinded trials, the randomization list assigns treatment codes, while a separate kit list maps kit numbers to treatments. Keeping them separate and randomizing kit numbers stops anyone from inferring treatment from kit sequence.</p>
+    <h2>Quality checks on the generated list</h2>
+    <ul class="check-list"><li>Ratio within each block and stratum matches the specification.</li><li>No duplicate randomization numbers.</li><li>Reproducible from the recorded seed and program.</li><li>Output format matches the IRT import specification.</li></ul>
+    <h2>Changes during the trial</h2>
+    <p>If recruitment exceeds the list or a new stratum is added, the extension must follow the same controlled process, with documentation of who generated and checked it. Replacing lists mid-study without records is a common inspection finding.</p>
+    <h2>Emergency unblinding</h2>
+    <p>IRT systems usually provide emergency unblinding for investigators, with each use logged. Procedures should say who may unblind, when, and how the sponsor is told. See <a href="unblinding-procedures-phase-1.html">unblinding procedures</a>.</p>
   </div>
 </section>
 

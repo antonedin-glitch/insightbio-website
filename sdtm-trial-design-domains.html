@@ -81,6 +81,16 @@
     <p>These points are general. Confirm current standards with CDISC and FDA.</p>
   <h2>Linking subject data to design</h2>
     <p>Subject-level domains such as SE (Subject Elements) and SV (Subject Visits) show what actually happened. Comparing them with TA and TV highlights missed visits and off-schedule elements.</p>
+    <h2>Trial Summary parameters</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>TSPARMCD (examples)</th><th>Content</th></tr></thead><tbody><tr><td>SSTDTC</td><td>Study start date</td></tr><tr><td>TPHASE</td><td>Trial phase</td></tr><tr><td>INDIC</td><td>Indication</td></tr><tr><td>TCNTRL</td><td>Type of control</td></tr><tr><td>RANDOM</td><td>Whether the trial is randomized</td></tr><tr><td>SDTIGVER</td><td>SDTM implementation guide version</td></tr></tbody></table></div>
+    <p>FDA uses the trial summary dataset in its technical checks, and a missing or incomplete TS dataset can lead to a submission being rejected under the technical rejection criteria. Check the current FDA Study Data Technical Conformance Guide for required parameters.</p>
+    <h2>Other design domains</h2>
+    <p>Newer SDTM versions add domains for disease assessments and milestones, such as TD for planned disease assessment schedules and TM for trial-level disease milestones. These help reviewers understand scheduled tumor assessments or disease events.</p>
+    <h2>Worked example (illustrative)</h2>
+    <p>A two-arm parallel trial with screening, 12 weeks of treatment and 4 weeks of follow-up has three elements in TE: screen, treatment A or B, and follow-up. TA lists two arms, each with three elements in order. TV lists planned visits with target days, such as day 1, week 4, week 8, week 12 and the follow-up visit.</p>
+    <h2>Common mistakes</h2>
+    <ul class="check-list"><li>Arms in TA that do not match ARM values in DM.</li><li>Visits in TV missing for unscheduled or early termination visits that appear in SV.</li><li>Eligibility criteria in TI not updated after amendments.</li><li>TS parameters with free text where controlled terminology is expected.</li></ul>
+    <p>See <a href="sdtm-ds-disposition-domain.html">SDTM disposition domain</a>.</p>
   </div>
 </section>
 

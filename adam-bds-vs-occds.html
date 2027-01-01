@@ -82,6 +82,16 @@
     <p>These points are general. Confirm current standards with CDISC.</p>
   <h2>Analysis flags</h2>
     <p>Both structures use analysis flags, such as ANL01FL in BDS or TRTEMFL in OCCDS, to select records. Document each flag's rule in the ADaM specification and define.xml.</p>
+    <h2>Side-by-side comparison</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Feature</th><th>BDS</th><th>OCCDS</th></tr></thead><tbody><tr><td>Row represents</td><td>One value of a parameter at a timepoint</td><td>One occurrence, such as an adverse event</td></tr><tr><td>Core variables</td><td>PARAMCD, AVAL, AVALC, AVISIT, BASE, CHG</td><td>Dictionary terms, ASTDT, AENDT, TRTEMFL</td></tr><tr><td>Typical analysis</td><td>Change from baseline, shifts, models</td><td>Counts of subjects with at least one event</td></tr><tr><td>Derived rows</td><td>Allowed, marked with DTYPE</td><td>Not typical</td></tr><tr><td>Example datasets</td><td>ADLB, ADVS, ADQS, ADPC, ADTTE</td><td>ADAE, ADCM, ADMH</td></tr></tbody></table></div>
+    <h2>Derived records in BDS</h2>
+    <p>BDS allows derived rows, such as an average of triplicate ECG values or an imputed endpoint value. DTYPE identifies how the row was created, for example AVERAGE or a named imputation method. Keeping original and derived rows together makes derivations easy to trace.</p>
+    <h2>Occurrence flags in OCCDS</h2>
+    <p>OCCDS datasets often carry flags for the first occurrence of a term within a subject, such as AOCC01FL, so tables can count subjects once. Date imputation flags show when partial start dates were completed, which matters for deciding whether an event is treatment-emergent.</p>
+    <h2>Naming and metadata</h2>
+    <p>PARAMCD values are limited to eight characters and must be unique within a dataset. Each parameter needs a clear PARAM label. Define.xml should document every parameter, its derivation and any value-level metadata, so reviewers can follow the logic without reading programs.</p>
+    <h2>Implementation guide versions</h2>
+    <p>ADaM has separate documents for the main implementation guide, OCCDS and time-to-event structures, updated over time. Record the versions used in define.xml and the reviewer guide, and follow what FDA lists as supported.</p>
   </div>
 </section>
 
