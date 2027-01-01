@@ -86,6 +86,16 @@
     <p>Week 8 relative change in tumor size from a TGI model is compared between doses. A dose with similar early shrinkage but better tolerability may be preferred for further study.</p>
     <h2>Software</h2>
     <p>Nonlinear mixed-effects modeling tools are used to fit population tumor dynamics.</p>
+    <h2>Metrics compared</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Metric</th><th>Definition</th><th>Use</th></tr></thead><tbody><tr><td>Tumor growth rate</td><td>Rate of regrowth estimated from the model</td><td>Links to survival in several cancers</td></tr><tr><td>Tumor size ratio at an early week</td><td>Size relative to baseline</td><td>Simple early signal</td></tr><tr><td>Time to tumor growth</td><td>Time until tumor starts regrowing</td><td>Reflects duration of control</td></tr><tr><td>Depth of response</td><td>Maximum shrinkage</td><td>Relates to response categories</td></tr></tbody></table></div>
+    <h2>Linking tumor size to survival</h2>
+    <p>Joint or sequential models relate tumor dynamics to overall survival. Once established for a disease and drug class, these links help predict OS effects from early tumor data, supporting dose selection and go or no-go decisions.</p>
+    <h2>Handling missing scans and new lesions</h2>
+    <p>Tumor models use sums of target lesion diameters, but progression can occur through new lesions or non-target disease. Analyses should state how such events are handled, because ignoring them can overstate tumor control. Missing scans after dropout may not be missing at random.</p>
+    <h2>Regulatory use</h2>
+    <p>Tumor growth models are used mainly for internal decisions and to support dose justification in discussions with regulators. They are generally supportive evidence rather than primary evidence of efficacy.</p>
+    <h2>Data preparation</h2>
+    <p>Lesion-level data with consistent lesion identifiers across visits, scan dates and assessment method are needed. Data management checks for lesion continuity make modeling data reliable. See <a href="oncology-crf-design.html">oncology CRF design</a>.</p>
   </div>
 </section>
 
