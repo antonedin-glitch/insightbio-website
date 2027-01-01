@@ -97,6 +97,14 @@
     <p>Choosing covariates in advance avoids data-driven choices among correlated variables.</p>
     <h2>Reporting</h2>
     <p>Report VIFs or correlation matrices when individual covariate effects are interpreted.</p>
+    <h2>VIF thresholds in context (illustrative)</h2>
+    <p>The variance inflation factor equals 1 / (1 − R²), where R² comes from regressing one covariate on the others.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>R² among covariates</th><th>VIF</th><th>Reading</th></tr></thead><tbody><tr><td>0.5</td><td>2</td><td>Usually no concern</td></tr><tr><td>0.8</td><td>5</td><td>Worth a look</td></tr><tr><td>0.9</td><td>10</td><td>Often treated as high</td></tr><tr><td>0.95</td><td>20</td><td>Estimates for these covariates are unstable</td></tr></tbody></table></div>
+    <p>Thresholds of 5 or 10 are rules of thumb, not strict limits. What matters is whether the collinearity affects the coefficients you need to interpret.</p>
+    <h2>The treatment effect in randomized trials</h2>
+    <p>Randomization makes treatment nearly independent of baseline covariates, so collinearity among covariates rarely affects the treatment estimate. It mostly makes the covariate coefficients themselves unstable. This is one reason adjusted analyses in trials are robust even when some covariates are correlated, such as weight and body mass index.</p>
+    <h2>Choosing between correlated covariates</h2>
+    <p>When two covariates carry the same information, keeping the one that is more clinically meaningful or better measured is usually better than including both. The choice should be made before data are seen. See <a href="interaction-terms-regression.html">interaction terms in regression</a>.</p>
   </div>
 </section>
 
@@ -109,7 +117,7 @@
       <a class="link-card" href="covariate-adjustment-clinical-trials.html"><strong>Covariate adjustment</strong><span>ANCOVA and FDA guidance</span></a>
       <a class="link-card" href="model-selection-aic-bic.html"><strong>Model selection with AIC and BIC</strong><span>Comparing models fairly</span></a>
       <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
-      <a class="link-card" href="trimmed-means-winsorization-robust-regression.html"><strong>Trimmed Means, Winsorization and Robust</strong><span>How trimmed means, winsorization and robust regression limit</span></a>
+      <a class="link-card" href="multinomial-logistic-regression.html"><strong>Multinomial Logistic Regression</strong><span>How multinomial logistic regression models outcomes with three</span></a>
     </div>
   </div>
 </section>

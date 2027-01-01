@@ -90,6 +90,12 @@
     <p>Samples not collected, lost or not analyzable should be recorded with a reason, not silently absent. Reviewers ask about gaps in profiles.</p>
     <h2>Reconciliation</h2>
     <p>Matching sample IDs between the clinical database and the bioanalytical file before lock prevents orphan results and missing concentrations.</p>
+    <h2>Common PC and PP issues</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Issue</th><th>Effect</th><th>Prevention</th></tr></thead><tbody><tr><td>Nominal times used instead of actual</td><td>Biased parameters</td><td>Collect actual sample times in EDC</td></tr><tr><td>BLQ values stored inconsistently</td><td>Tables and models disagree</td><td>Agree a convention before transfer</td></tr><tr><td>Sample IDs that do not match EDC</td><td>Orphan records</td><td>Reconcile during the study</td></tr><tr><td>Parameters without linked concentrations</td><td>Weak traceability</td><td>Use RELREC and reference time variables consistently</td></tr><tr><td>Units differ between labs</td><td>Wrong summaries</td><td>Standardize units in specifications</td></tr></tbody></table></div>
+    <h2>Timing variables</h2>
+    <p>PC uses the actual collection date and time, with elapsed time from the reference dose. For multiple-dose studies, the reference dose for each sample must be clear, often the most recent dose before the sample. Errors here shift profiles and change calculated parameters.</p>
+    <h2>Working with the bioanalytical lab</h2>
+    <p>The lab usually sends concentration data in an agreed format, and the PK scientist produces parameters. A data transfer agreement that defines fields, units, BLQ representation and reassay flags makes mapping to SDTM simpler. See <a href="pk-sampling-time-deviations.html">PK sampling time deviations</a> and <a href="adam-pk-nca-datasets.html">NCA datasets in ADaM</a>.</p>
   </div>
 </section>
 
