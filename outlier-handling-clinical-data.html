@@ -85,6 +85,13 @@
     <p>In regression, measures such as Cook's distance identify observations that strongly affect estimates. Reporting how conclusions change without them adds transparency.</p>
     <h2>Documentation</h2>
     <p>Record each flagged value, the query outcome and any analysis decision so reviewers can trace the handling.</p>
+    <h2>Decision path for a suspected outlier</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Step</th><th>Question</th></tr></thead><tbody><tr><td>1</td><td>Is it a data entry or unit error? Query the site and correct if so</td></tr><tr><td>2</td><td>Is it biologically possible? Check with the medical monitor</td></tr><tr><td>3</td><td>Is there a known cause, such as a sample handling problem? Document it</td></tr><tr><td>4</td><td>Does the SAP say how such values are handled? Follow it</td></tr><tr><td>5</td><td>Does it change conclusions? Run a prespecified sensitivity analysis</td></tr></tbody></table></div>
+    <p>Values should never be removed simply because they look unusual. A correct but extreme value carries real information about the treatment or the population.</p>
+    <h2>Robust methods</h2>
+    <p>When outliers are expected, the primary analysis can use methods less sensitive to them, such as nonparametric tests, Hodges-Lehmann estimates, robust regression or analysis on a log scale. These should be chosen before unblinding, not after a problem appears.</p>
+    <h2>Outliers in PK data</h2>
+    <p>Unexpected concentrations, such as a high pre-dose value, may come from sample mix-ups or dosing errors. The bioanalytical lab and clinic records are checked before any value is excluded, and exclusions follow the rules in the SAP and FDA's bioequivalence guidances. See <a href="hodges-lehmann-estimator.html">Hodges-Lehmann estimator</a>.</p>
   </div>
 </section>
 

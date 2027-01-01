@@ -89,6 +89,13 @@
     <p>Exploratory analyses with many biomarkers may control the false discovery rate instead, a less strict criterion not used for confirmatory claims.</p>
     <h2>Pre-specification</h2>
     <p>The family of hypotheses and the procedure must be defined before unblinding. Changing them afterward undermines error control.</p>
+    <h2>Step-down versus step-up</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Procedure</th><th>Direction</th><th>Dependence assumption</th><th>Power</th></tr></thead><tbody><tr><td>Bonferroni</td><td>Single step</td><td>None</td><td>Lowest</td></tr><tr><td>Holm</td><td>Step-down, smallest p first</td><td>None</td><td>Higher than Bonferroni</td></tr><tr><td>Hochberg</td><td>Step-up, largest p first</td><td>Valid under independence or certain positive dependence</td><td>Higher than Holm</td></tr><tr><td>Hommel</td><td>Based on Simes tests</td><td>Similar to Hochberg</td><td>Slightly higher than Hochberg</td></tr></tbody></table></div>
+    <p>Holm starts with the smallest p-value and stops at the first non-rejection. Hochberg starts with the largest and, once one p-value meets its threshold, rejects all smaller ones too. When Hochberg's dependence condition may not hold, Holm is the safer choice.</p>
+    <h2>In confirmatory trials</h2>
+    <p>Regulators accept all of these when prespecified. Many sponsors combine them with fixed-sequence or graphical approaches to reflect the clinical importance of endpoints. For example, a primary endpoint tested first at full alpha, then two key secondary endpoints tested with Holm if the primary succeeds.</p>
+    <h2>Confidence intervals</h2>
+    <p>Simultaneous confidence intervals that match step-down procedures are more complex than those for Bonferroni. When intervals are reported, the SAP should say whether they are adjusted and how. See <a href="graphical-multiple-testing-procedures.html">graphical procedures</a> and <a href="fixed-sequence-hierarchical-testing.html">fixed-sequence testing</a>.</p>
   </div>
 </section>
 

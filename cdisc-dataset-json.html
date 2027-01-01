@@ -88,6 +88,13 @@
     <p>Each Dataset-JSON file can reference the define.xml item definitions, which keeps data and metadata consistent.</p>
     <h2>Tooling</h2>
     <p>Open-source converters between XPT and Dataset-JSON exist in several languages. Round-trip tests, converting and comparing back, show whether a pipeline preserves content.</p>
+    <h2>Practical transition steps</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Step</th><th>What it involves</th></tr></thead><tbody><tr><td>Check tool support</td><td>Confirm SAS, R or other tools can read and write the format</td></tr><tr><td>Run parallel outputs</td><td>Produce XPT and Dataset-JSON from the same data and compare</td></tr><tr><td>Validate</td><td>Run conformance checks on both formats</td></tr><tr><td>Update programming standards</td><td>Variable length and label rules, character encoding</td></tr><tr><td>Watch agency notices</td><td>FDA's data standards catalog lists accepted formats and dates</td></tr></tbody></table></div>
+    <p>Running both formats in parallel on a completed study is a low-risk way to find issues before a real submission needs the new format.</p>
+    <h2>Benefits beyond submissions</h2>
+    <p>Dataset-JSON removes some XPT limits, such as the 8-character variable names and 200-character text values in version 5 transport files. It also fits modern data pipelines and APIs, which makes it easier to exchange data between EDC, analysis platforms and partners during a study.</p>
+    <h2>Status to confirm before use</h2>
+    <p>Adoption by agencies is moving, and acceptance for submission depends on each agency's published requirements at the time. Teams should check the current FDA data standards catalog rather than assume. See <a href="sas-xpt-transport-files.html">SAS XPT transport files</a>.</p>
   </div>
 </section>
 
