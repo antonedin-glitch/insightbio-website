@@ -88,6 +88,14 @@
     <p>Terms such as "cold" (common cold or feeling cold) should not become synonyms; they need a coder's decision or a query to the site.</p>
     <h2>Cross-study consistency</h2>
     <p>Using the same synonym list across a program helps integrated safety summaries, because the same verbatim is coded the same way in every study.</p>
+    <h2>Version upgrades and the synonym list</h2>
+    <p>MedDRA releases new versions twice a year, in March and September, and WHODrug is updated on its own schedule. An upgrade can move a lowest level term to non-current status or change the preferred term it links to. A synonym that pointed to that term may then code to a different place without anyone noticing.</p>
+    <p>A practical routine after each upgrade:</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Step</th><th>What it checks</th></tr></thead><tbody><tr><td>Re-run autocoding on all verbatims</td><td>Terms that now code differently</td></tr><tr><td>List non-current LLTs hit by synonyms</td><td>Entries that need a new target</td></tr><tr><td>Compare PT and SOC before and after</td><td>Shifts that change safety tables</td></tr><tr><td>Record the review</td><td>Audit trail for the coding decision</td></tr></tbody></table></div>
+    <h2>Who approves a new synonym</h2>
+    <p>A synonym is a standing decision that will code future terms without review, so it deserves more scrutiny than a single manual code. Many teams let coders propose entries but require a second coder or the medical coding lead to approve them. Entries that involve medical judgment, such as a vague term that could mean two conditions, are better coded manually each time than added to the list.</p>
+    <h2>Study-level versus global lists</h2>
+    <p>A global list shared across studies saves effort but can carry a decision from one indication into another where it does not fit. A study-level list is safer for specialized areas such as oncology. See <a href="medical-coding-meddra-whodrug.html">MedDRA and WHODrug coding</a> for the wider process.</p>
   </div>
 </section>
 

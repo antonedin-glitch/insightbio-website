@@ -89,6 +89,14 @@
     <p>Lymphoma, brain tumors and immunotherapy studies may use Lugano, RANO or iRECIST. RS must record which criteria apply to each assessment.</p>
     <h2>Imaging dates</h2>
     <p>The date of each scan, not the visit date, drives response and progression dates used in PFS analyses.</p>
+    <h2>A worked record flow (illustrative)</h2>
+    <p>Consider one participant with two target lesions and one non-target lesion under RECIST 1.1.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Domain</th><th>Records at baseline</th><th>Records at week 8</th></tr></thead><tbody><tr><td>TU</td><td>Three lesions identified, each with a link ID</td><td>New lesion added only if one appears</td></tr><tr><td>TR</td><td>Diameter of each target lesion, status of the non-target lesion</td><td>Updated measurements and status</td></tr><tr><td>RS</td><td>Baseline sum of diameters (if collected)</td><td>Target, non-target and overall response</td></tr></tbody></table></div>
+    <p>The link ID in TU connects each lesion to its measurements in TR across visits. If a lesion splits or merges, the implementation guide describes how to record it, and the team agrees the approach in advance.</p>
+    <h2>Investigator versus independent review</h2>
+    <p>Many oncology studies collect response from the investigator and from a blinded independent central review. Both can sit in RS, with the evaluator variable showing who made the assessment. Keeping them apart matters because the primary analysis may use one source and sensitivity analyses the other.</p>
+    <h2>Handling missing scans</h2>
+    <p>When a scan is missed or a lesion is not evaluable, TR records that status rather than leaving a gap. RS may then show a response of not evaluable. Analysis datasets later apply the SAP's rules for these cases. See <a href="recist-oncology-data-management.html">RECIST data management</a> for the collection side.</p>
   </div>
 </section>
 

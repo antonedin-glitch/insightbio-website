@@ -87,6 +87,14 @@
     <p>If baseline and outcome correlate at 0.6, ANCOVA reduces residual variance by about 1 − 0.6² = 64 percent of the original, or 36 percent less variance. That can translate into a smaller required sample size for the same power.</p>
     <h2>Baseline definition</h2>
     <p>Define baseline precisely in the SAP, such as the last value before first dose, and handle missing baseline values consistently.</p>
+    <h2>Change score or follow-up value as the outcome</h2>
+    <p>In a randomized trial, ANCOVA with baseline as a covariate gives the same treatment estimate whether the outcome is the follow-up value or the change from baseline. The standard errors and p-values are the same too. What differs is how the result is described and how means are shown in tables. Many teams analyze change from baseline because clinicians read it more easily.</p>
+    <h2>When ANCOVA adds the most</h2>
+    <p>The gain in precision depends on the correlation between baseline and follow-up. The residual variance is roughly the raw variance multiplied by one minus the squared correlation.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Correlation</th><th>Approximate variance kept</th><th>Approximate sample size saving</th></tr></thead><tbody><tr><td>0.3</td><td>91%</td><td>About 9%</td></tr><tr><td>0.5</td><td>75%</td><td>About 25%</td></tr><tr><td>0.7</td><td>51%</td><td>About 49%</td></tr></tbody></table></div>
+    <p>These figures are illustrative and assume a linear relationship. They show why ANCOVA is preferred over a simple comparison of change scores when baseline is well measured.</p>
+    <h2>Pre-specification</h2>
+    <p>Regulators expect covariates to be chosen before unblinding and written in the SAP. FDA guidance on covariate adjustment supports prespecified adjustment for prognostic baseline variables in randomized trials. Adding covariates after seeing the data can look like searching for a result. See <a href="covariate-adjustment-clinical-trials.html">covariate adjustment</a> and <a href="mmrm-mixed-models-repeated-measures.html">MMRM</a>.</p>
   </div>
 </section>
 
