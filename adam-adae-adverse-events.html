@@ -87,6 +87,13 @@
     <p>Combining ADAE with exposure duration from ADSL supports exposure-adjusted incidence. See <a href="exposure-adjusted-incidence-rates.html">exposure-adjusted incidence rates</a>.</p>
     <h2>MedDRA version changes</h2>
     <p>When MedDRA is upgraded during a long study, recoding and documenting the version used for each analysis avoid mismatched counts between interim and final tables.</p>
+    <h2>Key ADAE variables</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Variable</th><th>Purpose</th></tr></thead><tbody><tr><td>TRTEMFL</td><td>Flags treatment-emergent events</td></tr><tr><td>ASTDT and AENDT</td><td>Analysis start and end dates, with imputation flags</td></tr><tr><td>ASTDTF</td><td>Shows which parts of the start date were imputed</td></tr><tr><td>AOCCFL and similar</td><td>First occurrence flags for counting participants</td></tr><tr><td>ADURN</td><td>Duration of the event</td></tr><tr><td>Custom flags for AESI</td><td>Supports special interest tables</td></tr></tbody></table></div>
+    <p>Sponsors often add flags for specific tables, such as events leading to discontinuation or serious related events. Each flag should have a written rule in the specification and define.xml.</p>
+    <h2>Treatment-emergent definition</h2>
+    <p>The definition usually compares the event start with first dose, and sometimes with a time window after last dose. Events present at baseline that worsen after dosing are also usually counted. The SAP should state the definition, and ADAE should apply it exactly. Partial dates need rules that lean toward counting the event as treatment-emergent when it cannot be ruled out.</p>
+    <h2>Quality checks</h2>
+    <p>Record counts should match SDTM AE, coding should match the MedDRA version in the SAP, and severity and seriousness should agree with the source. A few participants traced from table to ADAE to AE make a good final check. See <a href="treatment-emergent-adverse-events.html">treatment-emergent adverse events</a>.</p>
   </div>
 </section>
 
@@ -99,7 +106,7 @@
       <a class="link-card" href="medical-coding-meddra-whodrug.html"><strong>MedDRA and WHODrug</strong><span>Medical coding</span></a>
       <a class="link-card" href="integrated-summary-safety-efficacy.html"><strong>Integrated summaries of safety and efficacy</strong><span>ISS and ISE for NDAs and BLAs</span></a>
       <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
-      <a class="link-card" href="adverse-events-placebo-healthy-volunteers.html"><strong>Adverse Events on Placebo in Healthy Volunteers</strong><span>Why healthy volunteers report adverse events on placebo, which events</span></a>
+      <a class="link-card" href="adam-adlb-laboratory-data.html"><strong>ADaM ADLB Laboratory Dataset</strong><span>How an ADaM ADLB dataset supports lab analyses</span></a>
     </div>
   </div>
 </section>
