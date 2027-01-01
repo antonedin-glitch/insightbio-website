@@ -83,6 +83,17 @@
   <h2>Example (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Analysis</th><th>Difference at week 24 (95% CI)</th></tr></thead><tbody><tr><td>MMRM (MAR)</td><td>-4.0 (-5.6 to -2.4)</td></tr><tr><td>Jump to reference</td><td>-3.1 (-4.8 to -1.4)</td></tr><tr><td>Copy reference</td><td>-3.4 (-5.0 to -1.8)</td></tr></tbody></table></div>
     <p>Reference-based results are smaller because dropouts lose drug benefit.</p>
+    <h2>Step-by-step implementation</h2>
+    <ol class="steps"><li>Fit a multivariate normal model for repeated measures in each arm using observed data.</li><li>For each participant with missing data after an intercurrent event, build the conditional distribution using reference-arm parameters as the method specifies.</li><li>Draw imputations, repeating many times.</li><li>Analyze each completed dataset with the primary model.</li><li>Combine results with the chosen variance approach.</li></ol>
+    <h2>Choosing the reference assumption</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Assumption</th><th>Clinical reasoning</th></tr></thead><tbody><tr><td>Jump to reference</td><td>Benefit disappears at once after stopping</td></tr><tr><td>Copy increments in reference</td><td>Benefit gained so far is kept, then follows control</td></tr><tr><td>Copy reference</td><td>Participant behaves as if always on control</td></tr><tr><td>Last mean carried forward</td><td>Mean stays at last on-treatment level</td></tr></tbody></table></div>
+    <p>The choice should match how the drug is expected to behave after stopping, such as symptomatic versus disease-modifying effects.</p>
+    <h2>Regulatory experience</h2>
+    <p>Regulators have accepted reference-based approaches as primary or key sensitivity analyses for treatment policy estimands in areas such as diabetes, obesity and respiratory disease. The assumption should be discussed with the review division before the SAP is finalized.</p>
+    <h2>Software</h2>
+    <p>Validated SAS macros from an industry working group and open-source R packages implement reference-based multiple imputation, including conditional mean approaches. Programs should be validated like any primary analysis code.</p>
+    <h2>Reporting</h2>
+    <p>State the reference assumption, the imputation model, number of imputations, variance method and comparison with other missing data approaches. See <a href="delta-adjusted-pattern-mixture-models.html">delta-adjusted pattern mixture models</a>.</p>
   </div>
 </section>
 

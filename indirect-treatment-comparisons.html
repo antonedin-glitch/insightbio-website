@@ -83,6 +83,17 @@
   <h2>Example Bucher calculation (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Comparison</th><th>Log hazard ratio</th><th>SE</th></tr></thead><tbody><tr><td>A vs placebo</td><td>-0.36</td><td>0.12</td></tr><tr><td>B vs placebo</td><td>-0.22</td><td>0.10</td></tr><tr><td>A vs B (indirect)</td><td>-0.14</td><td>0.16</td></tr></tbody></table></div>
     <p>The indirect SE combines both: square root of (0.12 squared plus 0.10 squared), about 0.16.</p>
+    <h2>Network meta-analysis checks</h2>
+    <p>When a network has closed loops, direct and indirect estimates of the same comparison can be compared. Methods such as node splitting test for inconsistency. Large inconsistency suggests differences between trials in populations or definitions, which need investigation before results are used.</p>
+    <h2>Population-adjusted methods</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Method</th><th>Data needed</th><th>Notes</th></tr></thead><tbody><tr><td>Matching-adjusted indirect comparison</td><td>Individual data for own trial, aggregate for comparator</td><td>Reweights own patients to match comparator baseline</td></tr><tr><td>Simulated treatment comparison</td><td>Same as above</td><td>Uses an outcome model instead of weights</td></tr><tr><td>Multilevel network meta-regression</td><td>Mix of individual and aggregate data</td><td>Extends network meta-analysis with population adjustment</td></tr></tbody></table></div>
+    <p>After weighting in a matching-adjusted comparison, the effective sample size often falls sharply. Reporting it shows how much information remains.</p>
+    <h2>HTA methodological guidance</h2>
+    <p>NICE Decision Support Unit technical documents describe population-adjusted methods, and EU joint clinical assessment methodology guidance covers direct and indirect comparisons. Both stress transparency about effect modifiers and assumptions.</p>
+    <h2>Selecting effect modifiers</h2>
+    <p>Adjustment should focus on variables that modify the treatment effect, chosen from clinical knowledge and evidence before looking at results. Adjusting for many variables reduces effective sample size without clear benefit.</p>
+    <h2>More on reporting</h2>
+    <p>Show the network diagram, trial characteristics, baseline comparisons before and after adjustment, model choice and sensitivity analyses. See <a href="systematic-literature-reviews-hta.html">systematic literature reviews for HTA</a>.</p>
   </div>
 </section>
 
