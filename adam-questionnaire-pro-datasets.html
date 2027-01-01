@@ -85,6 +85,13 @@
     <p>When the estimand uses a treatment policy or hypothetical strategy, flags for data after discontinuation or rescue let analyses include or exclude records as planned.</p>
     <h2>Validation of derivations</h2>
     <p>Independent programming of total scores for a sample of subjects catches errors in reverse coding and prorating rules, which are the most common sources of score errors.</p>
+    <h2>Handling missing items</h2>
+    <p>Most validated questionnaires come with a scoring manual that says what to do when items are missing. A common rule is that a subscale score can be computed if at least half of its items are answered, using the mean of the answered items. Other instruments do not allow any missing items. The dataset should follow the instrument's own rule, and the derivation should be written in the ADaM specification.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Situation</th><th>Typical handling</th></tr></thead><tbody><tr><td>Some items missing, within the instrument's allowance</td><td>Prorate from answered items</td></tr><tr><td>Too many items missing</td><td>Score set to missing</td></tr><tr><td>Whole questionnaire missing</td><td>Visit score missing; handled by the SAP's missing data approach</td></tr><tr><td>Item answered outside the valid range</td><td>Query before lock; do not score</td></tr></tbody></table></div>
+    <h2>Reverse-scored items and direction</h2>
+    <p>Many scales include items worded in the opposite direction, which must be reversed before summing. The dataset should also make clear whether a higher score means better or worse health, since this varies between instruments. A flag or a note in the metadata prevents errors in tables and figures.</p>
+    <h2>Responder flags</h2>
+    <p>When the analysis defines responders by a threshold change, the ADaM dataset can include the flag directly, with the threshold stated in the metadata. See <a href="adam-traceability.html">ADaM traceability</a> and <a href="adam-adsl-subject-level.html">ADSL</a>.</p>
   </div>
 </section>
 

@@ -85,6 +85,13 @@
     <p>In Phase 1, comparisons across dose cohorts are usually descriptive. Dose proportionality is assessed with power models rather than ANOVA. See <a href="dose-proportionality-studies.html">dose proportionality</a>.</p>
     <h2>Post hoc tests</h2>
     <p>Tukey's method compares all pairs; it fits exploratory settings better than confirmatory ones where only specific comparisons matter.</p>
+    <h2>Choosing between the two tests</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Feature</th><th>One-way ANOVA</th><th>Kruskal-Wallis</th></tr></thead><tbody><tr><td>What it compares</td><td>Means</td><td>Distributions, often read as medians when shapes are similar</td></tr><tr><td>Main assumption</td><td>Roughly normal residuals, similar variances</td><td>Independent observations, similar shapes for a median reading</td></tr><tr><td>Handles outliers</td><td>Sensitive</td><td>More robust</td></tr><tr><td>Covariate adjustment</td><td>Easy, via ANCOVA</td><td>Not directly</td></tr><tr><td>Effect estimate</td><td>Mean differences with CIs</td><td>Needs a separate estimate, such as Hodges-Lehmann</td></tr></tbody></table></div>
+    <p>In randomized trials, ANCOVA is usually preferred over either test because it adjusts for baseline and gives an estimate with a confidence interval. Kruskal-Wallis is more common for small exploratory comparisons with skewed data.</p>
+    <h2>Welch's ANOVA</h2>
+    <p>When group variances differ clearly, Welch's version of ANOVA does not assume equal variances and keeps the type I error closer to its nominal level. It is a simple default choice when group sizes are unequal.</p>
+    <h2>Reporting multi-arm results</h2>
+    <p>A good report gives each group's summary, the pairwise differences that answer the study questions with confidence intervals, and the method used to control multiplicity. The global p-value alone says little about which groups differ. See <a href="t-test-vs-wilcoxon-test.html">t-test vs Wilcoxon</a>, <a href="nonparametric-methods-clinical-trials.html">nonparametric methods</a> and <a href="multiplicity-clinical-trials.html">multiplicity</a>.</p>
   </div>
 </section>
 

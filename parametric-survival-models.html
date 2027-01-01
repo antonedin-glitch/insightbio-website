@@ -86,6 +86,13 @@
     <p>Parametric models can include covariates and treatment effects like Cox models, with the effect expressed as a hazard ratio or time ratio depending on the model.</p>
     <h2>Piecewise models</h2>
     <p>When hazards change at known times, such as after a treatment period ends, piecewise exponential models allow different constant hazards in each interval.</p>
+    <h2>Hazard shapes at a glance</h2>
+    <p>Each distribution implies a shape for the hazard over time. Matching that shape to the disease is often more useful than comparing fit statistics alone.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Distribution</th><th>Hazard shape</th><th>Typical setting</th></tr></thead><tbody><tr><td>Exponential</td><td>Constant</td><td>Short studies, planning calculations</td></tr><tr><td>Weibull</td><td>Steadily rising or falling</td><td>Many progression and relapse outcomes</td></tr><tr><td>Gompertz</td><td>Rising quickly with age or time</td><td>Mortality in older populations</td></tr><tr><td>Log-logistic</td><td>Rises then falls</td><td>Outcomes with an early peak in risk</td></tr><tr><td>Log-normal</td><td>Rises then falls, long tail</td><td>Time to recovery or healing</td></tr><tr><td>Generalized gamma</td><td>Flexible, includes several above</td><td>Testing which simpler model fits</td></tr></tbody></table></div>
+    <h2>Reporting a parametric fit</h2>
+    <p>A clear report shows the Kaplan-Meier curve with the fitted curve overlaid, the estimated parameters with confidence intervals, and the AIC or BIC for each candidate. When the model is used to predict beyond follow-up, the report should say how far the extrapolation goes and how different distributions change the answer.</p>
+    <h2>Relation to the Cox model</h2>
+    <p>The Cox model leaves the baseline hazard unspecified, so it cannot predict survival times on its own. A parametric model can, which is why it is preferred for planning, simulation and economic models. The two are often reported together: Cox for the primary hazard ratio, parametric models for prediction. See <a href="accelerated-failure-time-models.html">AFT models</a> and <a href="survival-extrapolation-hta.html">survival extrapolation</a>.</p>
   </div>
 </section>
 

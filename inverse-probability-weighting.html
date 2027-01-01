@@ -91,6 +91,14 @@
     <p>Include confounders and predictors of the outcome; avoid variables that only predict treatment, which inflate variance without reducing bias.</p>
     <h2>Reporting</h2>
     <p>Report the weight distribution (mean, maximum), effective sample size and balance before and after weighting.</p>
+    <h2>A small worked example (illustrative)</h2>
+    <p>Suppose a propensity model gives a treated patient a probability of treatment of 0.8 and an untreated patient a probability of 0.2.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Patient</th><th>Treated</th><th>Propensity score</th><th>ATE weight</th></tr></thead><tbody><tr><td>A</td><td>Yes</td><td>0.8</td><td>1 / 0.8 = 1.25</td></tr><tr><td>B</td><td>Yes</td><td>0.2</td><td>1 / 0.2 = 5.0</td></tr><tr><td>C</td><td>No</td><td>0.2</td><td>1 / (1 − 0.2) = 1.25</td></tr><tr><td>D</td><td>No</td><td>0.8</td><td>1 / (1 − 0.8) = 5.0</td></tr></tbody></table></div>
+    <p>Patients who received the treatment their profile made unlikely get larger weights, because they stand in for many similar patients in the other group. This is how weighting builds a pseudo-population where treatment is independent of measured covariates.</p>
+    <h2>Assumptions to state</h2>
+    <p>IPW relies on no unmeasured confounding, positivity and a correctly specified propensity model. None of these can be fully proven from the data. The analysis plan should say how each will be assessed, for example with balance diagnostics, overlap plots and sensitivity analyses for unmeasured confounding.</p>
+    <h2>Using IPW beyond confounding</h2>
+    <p>The same idea handles informative censoring and missing data: weights reflect the probability of remaining in the study or having an observed value. See <a href="propensity-scores-clinical-research.html">propensity scores</a>, <a href="doubly-robust-estimation.html">doubly robust estimation</a> and <a href="positivity-overlap-weight-trimming.html">positivity and weight trimming</a>.</p>
   </div>
 </section>
 
