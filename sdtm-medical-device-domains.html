@@ -86,6 +86,14 @@
     <p>For software as a medical device, versions and configuration settings are device properties; updates during a study need clear version tracking.</p>
     <h2>Planning the CRF</h2>
     <p>Device data are easier to map when the CRF asks for device identifiers at each use rather than once at enrollment.</p>
+    <h2>Device domain overview</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Domain</th><th>Content</th></tr></thead><tbody><tr><td>DI (Device Identifiers)</td><td>Identifying characteristics of each device</td></tr><tr><td>DO (Device Properties)</td><td>Properties such as size or version</td></tr><tr><td>DU (Device In-Use)</td><td>Settings and conditions during use</td></tr><tr><td>DR (Device-Subject Relationships)</td><td>Which participant used which device</td></tr><tr><td>DE (Device Events)</td><td>Device malfunctions and deficiencies</td></tr><tr><td>DX (Device Exposure)</td><td>Exposure of participants to devices</td></tr><tr><td>DT (Device Tracking and Disposition)</td><td>Shipping, implant, explant and return</td></tr></tbody></table></div>
+    <h2>Unique device identifiers</h2>
+    <p>Where available, unique device identifiers help link trial data with manufacturing and postmarket records. CRFs should capture them in structured fields rather than free text.</p>
+    <h2>Combination products</h2>
+    <p>For drug-device combinations, drug exposure sits in EX while device data use device domains. Linking them through relationship records lets reviewers see which device delivered each dose.</p>
+    <h2>Validation</h2>
+    <p>Device domains follow a separate SDTM implementation guide for medical devices. Validators check them, and conformance findings should be addressed in the reviewer guide. See <a href="device-deficiencies-adverse-device-effects.html">device deficiencies and adverse device effects</a>.</p>
   </div>
 </section>
 
