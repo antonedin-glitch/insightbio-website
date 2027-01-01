@@ -88,6 +88,13 @@
     <p>Bayesian monitoring can be frequent without the formal alpha penalties of group sequential designs, but frequent looks still affect operating characteristics, which simulation captures.</p>
     <h2>Data quality at interim</h2>
     <p>Interim decisions rely on clean data. Response assessments should be confirmed and data current before each look.</p>
+    <h2>Predictive probability versus posterior probability</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Quantity</th><th>Question it answers</th><th>Typical use</th></tr></thead><tbody><tr><td>Posterior probability</td><td>Given data so far, how likely is the effect above a threshold?</td><td>Efficacy claims at the final analysis</td></tr><tr><td>Predictive probability</td><td>If the trial continues to its planned size, how likely is success?</td><td>Futility and go/no-go at interim</td></tr><tr><td>Conditional power</td><td>Under an assumed effect, how likely is a significant final result?</td><td>Frequentist futility rules</td></tr></tbody></table></div>
+    <p>Predictive probability averages over uncertainty in the true effect, rather than fixing it at a single value. That makes it less sensitive to the choice of assumed effect than conditional power.</p>
+    <h2>Setting thresholds</h2>
+    <p>Futility thresholds are often low, such as stopping if the predictive probability of success falls below 5% or 10%. Efficacy stopping needs a high threshold and careful control of false positives. Simulation across a range of true effects shows how often each rule stops early, and how often it makes the wrong call.</p>
+    <h2>Governance</h2>
+    <p>When a data monitoring committee reviews predictive probabilities, the charter should describe the calculations, thresholds and who sees unblinded results. See <a href="conditional-power-futility-analysis.html">conditional power</a>, <a href="bayesian-go-no-go-phase-2.html">Bayesian go/no-go</a> and <a href="group-sequential-designs.html">group sequential designs</a>.</p>
   </div>
 </section>
 
@@ -100,7 +107,7 @@
       <a class="link-card" href="interim-analysis-phase-1.html"><strong>Interim analyses in Phase 1</strong><span>Reviewing data mid-study</span></a>
       <a class="link-card" href="bayesian-methods-clinical-trials.html"><strong>Bayesian methods in clinical trials</strong><span>Priors, borrowing and FDA views</span></a>
       <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
-      <a class="link-card" href="intramuscular-injection-pk-studies.html"><strong>Intramuscular Injection PK Studies</strong><span>How injection site, volume, formulation and technique affect</span></a>
+      <a class="link-card" href="duchenne-trial-endpoints.html"><strong>Duchenne Muscular Dystrophy Trial Endpoints</strong><span>Endpoints in Duchenne trials</span></a>
     </div>
   </div>
 </section>
