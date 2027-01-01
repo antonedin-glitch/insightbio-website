@@ -86,6 +86,13 @@
     <p>Trials often collect many PRO domains. Pre-specify which are key endpoints in the testing hierarchy and treat others as descriptive.</p>
     <h2>Open-label trials</h2>
     <p>When participants know their treatment, PROs can be biased. Interpretation should be cautious, and objective endpoints given more weight.</p>
+    <h2>Methods compared</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Method</th><th>What it estimates</th><th>When it fits</th></tr></thead><tbody><tr><td>MMRM</td><td>Mean change at a key visit, using all visits</td><td>Continuous scores with dropout assumed missing at random</td></tr><tr><td>Random slopes model</td><td>Rate of change over time</td><td>Outcomes that change steadily</td></tr><tr><td>Time to deterioration</td><td>Time until a meaningful worsening</td><td>Oncology and chronic disease, where holding steady matters</td></tr><tr><td>Area under the curve</td><td>Average burden over the study</td><td>Symptoms that fluctuate</td></tr><tr><td>Pattern-mixture models</td><td>Results under different missing data assumptions</td><td>Sensitivity analyses</td></tr></tbody></table></div>
+    <p>The choice should follow the estimand. If the question is the treatment effect at week 24 regardless of rescue medication, the handling of intercurrent events must match that question.</p>
+    <h2>Completion rates by visit</h2>
+    <p>PRO data are only useful if participants complete them. A table of completion rates by visit and arm, reported alongside results, lets readers judge whether missing data could bias the comparison. Falling completion in one arm, for example because sicker participants stop reporting, is a warning sign.</p>
+    <h2>Presenting results</h2>
+    <p>Plots of mean change over time with confidence intervals, and cumulative distribution plots at the key visit, are clearer than tables alone. See <a href="mmrm-mixed-models-repeated-measures.html">MMRM</a>, <a href="meaningful-change-thresholds-coa.html">meaningful change thresholds</a> and <a href="estimands-ich-e9-r1.html">estimands</a>.</p>
   </div>
 </section>
 

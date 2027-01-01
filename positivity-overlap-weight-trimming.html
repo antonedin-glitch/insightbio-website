@@ -88,6 +88,14 @@
     <p>Weighting reduces the effective sample size. Reporting it shows how much information remains after addressing overlap.</p>
     <h2>Sensitivity across choices</h2>
     <p>Present results across several trimming thresholds or weighting schemes. Consistent results across choices increase confidence.</p>
+    <h2>Effective sample size after weighting (illustrative)</h2>
+    <p>Weights reduce the information in the data. A common measure is Kish's effective sample size: the square of the sum of weights divided by the sum of squared weights.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Scenario</th><th>Actual N</th><th>Weights</th><th>Effective N</th></tr></thead><tbody><tr><td>Equal weights</td><td>100</td><td>All 1.0</td><td>100</td></tr><tr><td>Moderate spread</td><td>100</td><td>90 at 1.0, 10 at 3.0</td><td>80</td></tr><tr><td>Extreme weights</td><td>100</td><td>95 at 1.0, 5 at 20.0</td><td>About 18</td></tr></tbody></table></div>
+    <p>The last row shows how a few extreme weights can cut the usable information by more than four fifths. Reporting effective sample size alongside the actual size makes this visible.</p>
+    <h2>Overlap weights as an alternative</h2>
+    <p>Overlap weights give each participant a weight equal to the probability of receiving the other treatment. They are bounded between 0 and 1, so extreme weights cannot occur, and they target the population where both treatments are realistic. The estimand changes to this overlap population, which must be stated clearly.</p>
+    <h2>Planning before data are seen</h2>
+    <p>The trimming threshold or weighting scheme should be prespecified. Choosing it after seeing results invites bias. See <a href="external-control-arms.html">external control arms</a> and <a href="propensity-scores-clinical-research.html">propensity scores</a>.</p>
   </div>
 </section>
 
@@ -100,7 +108,7 @@
       <a class="link-card" href="external-control-arms.html"><strong>External control arms</strong><span>Historical and real-world comparators</span></a>
       <a class="link-card" href="target-trial-emulation.html"><strong>Target trial emulation</strong><span>Designing observational analyses like trials</span></a>
       <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
-      <a class="link-card" href="intramuscular-injection-pk-studies.html"><strong>Intramuscular Injection PK Studies</strong><span>How injection site, volume, formulation and technique affect</span></a>
+      <a class="link-card" href="duchenne-trial-endpoints.html"><strong>Duchenne Muscular Dystrophy Trial Endpoints</strong><span>Endpoints in Duchenne trials</span></a>
     </div>
   </div>
 </section>

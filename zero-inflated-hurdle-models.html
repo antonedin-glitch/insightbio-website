@@ -84,6 +84,13 @@
     <p>Zero-inflated models can still produce an overall ratio of expected counts. Reporting this marginal effect keeps results comparable with standard rate ratios.</p>
     <h2>Seizure diaries</h2>
     <p>Epilepsy endpoints often use percent change in seizure frequency rather than count models. The choice depends on the estimand and regulatory precedent in the indication.</p>
+    <h2>Zero-inflated versus hurdle</h2>
+    <p>Both models treat zeros separately, but they tell different stories about where zeros come from.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Feature</th><th>Zero-inflated</th><th>Hurdle</th></tr></thead><tbody><tr><td>Sources of zeros</td><td>Two: structural zeros and chance zeros from the count process</td><td>One: all zeros from a single binary process</td></tr><tr><td>Count part</td><td>Can produce zeros</td><td>Only positive counts (truncated at zero)</td></tr><tr><td>Interpretation</td><td>Some participants are never at risk</td><td>Crossing the hurdle to any event, then how many</td></tr><tr><td>Example</td><td>Some patients never have exacerbations</td><td>Whether any hospitalization occurs, then how many</td></tr></tbody></table></div>
+    <h2>A quick numeric check (illustrative)</h2>
+    <p>In a zero-inflated Poisson model with a 40% chance of a structural zero and a Poisson mean of 2.5 for the rest, the overall mean count is 0.6 × 2.5 = 1.5. The share of zeros is 0.4 + 0.6 × e^(−2.5), about 45%. A plain Poisson model with mean 1.5 would predict only about 22% zeros, which is why it fits such data badly.</p>
+    <h2>Choosing in practice</h2>
+    <p>Comparing observed and predicted zero counts, and using information criteria such as AIC, helps choose between Poisson, negative binomial, zero-inflated and hurdle models. The primary model should be prespecified, with alternatives as sensitivity analyses. See <a href="count-endpoints-negative-binomial.html">count endpoints and negative binomial models</a> and <a href="epilepsy-seizure-diary-endpoints.html">seizure diary endpoints</a>.</p>
   </div>
 </section>
 
