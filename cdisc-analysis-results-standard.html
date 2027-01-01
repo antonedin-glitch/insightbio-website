@@ -77,6 +77,16 @@
     <p>These points are general. Confirm current standards with CDISC.</p>
   <h2>Link to the SAP</h2>
     <p>ARS metadata can be drafted from the SAP and table shells, making the statistical plan more precise and reducing ambiguity between statisticians and programmers.</p>
+    <h2>Main building blocks</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Component</th><th>What it describes</th></tr></thead><tbody><tr><td>Reporting event</td><td>The set of analyses for one deliverable, such as a CSR</td></tr><tr><td>Analysis</td><td>One analysis: population, variable, method and grouping</td></tr><tr><td>Analysis set and data subset</td><td>Which records are included</td></tr><tr><td>Method and operations</td><td>The statistical procedure and each result it produces</td></tr><tr><td>Output</td><td>How results are laid out in a table or figure</td></tr></tbody></table></div>
+    <p>CDISC released the first version of the standard in 2024. Check the CDISC website for the current version and implementation guidance.</p>
+    <h2>Analysis results data in practice</h2>
+    <p>Analysis results data hold each number, such as a count, percent, mean or p-value, as a row with links to the analysis that produced it. Tables can then be rendered from the data in any format. Open-source R packages now produce analysis results data alongside tables, which makes the approach easier to pilot.</p>
+    <h2>Benefits for quality control</h2>
+    <p>When results are stored as data, validation can compare two programs' results directly rather than comparing formatted tables. Reused results, such as the same count in a CSR table and in a summary of safety, stay consistent because they come from one source.</p>
+    <h2>Getting started</h2>
+    <ul class="check-list"><li>Pick one study or one set of standard safety tables.</li><li>Write analysis metadata from the SAP and shells.</li><li>Produce analysis results data and tables in parallel with the usual process.</li><li>Compare outputs and refine templates before wider use.</li></ul>
+    <p>See <a href="adam-adsl-subject-level.html">ADaM ADSL</a> for the subject-level data the analyses draw on.</p>
   </div>
 </section>
 

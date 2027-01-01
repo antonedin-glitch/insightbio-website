@@ -81,6 +81,17 @@
     <p>These points are general. Confirm current rules with FDA and CDISC.</p>
   <h2>Define.xml consistency</h2>
     <p>Many findings come from mismatches between datasets and define.xml, such as variable lengths, labels or codelists. Generating define.xml from the same metadata used to build datasets prevents drift.</p>
+    <h2>Rule sources</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Source</th><th>Purpose</th></tr></thead><tbody><tr><td>FDA validator rules</td><td>Technical checks applied to submitted study data</td></tr><tr><td>FDA business rules</td><td>Expectations for data content that support review</td></tr><tr><td>CDISC conformance rules</td><td>Checks derived from the SDTM and ADaM implementation guides</td></tr><tr><td>FDA technical rejection criteria</td><td>Conditions, such as missing required files, that can stop a submission from being accepted</td></tr></tbody></table></div>
+    <p>An open-source CDISC rules engine now implements many conformance rules, alongside commercial validators.</p>
+    <h2>Severity and triage</h2>
+    <p>Validator reports rank findings by severity. A practical triage sorts each finding into fix, explain or ignore as a false positive, with a named reviewer. Tracking counts by round shows progress toward a clean package.</p>
+    <h2>Common findings</h2>
+    <ul class="check-list"><li>Missing or inconsistent controlled terminology values.</li><li>Variables in define.xml that do not match dataset attributes.</li><li>Missing required variables or datasets, such as the trial summary dataset.</li><li>Date and study day inconsistencies between domains.</li><li>Duplicate records by key variables.</li></ul>
+    <h2>Building conformance into the process</h2>
+    <p>Running validation on each data transfer, not only at the end, spreads the work and finds mapping errors early. Specification templates that embed controlled terminology reduce findings at source. See <a href="fda-technical-rejection-criteria.html">FDA technical rejection criteria</a>.</p>
+    <h2>What reviewers see</h2>
+    <p>FDA reviewers receive the datasets, define.xml and reviewer guides. A clear explanation for every remaining finding saves questions during review and shows that issues were assessed rather than overlooked.</p>
   </div>
 </section>
 
