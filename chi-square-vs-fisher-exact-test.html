@@ -89,6 +89,12 @@
     <p>Both tests extend to tables with more rows or columns, such as response categories. For ordered categories, trend tests use the ordering and are more powerful. See <a href="ordinal-endpoints-clinical-trials.html">ordinal endpoints</a>.</p>
     <h2>Safety tables</h2>
     <p>Formal tests on many adverse event terms produce false signals. Many SAPs present safety rates descriptively, with confidence intervals for selected events only.</p>
+    <h2>Alternatives worth knowing</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Test</th><th>When to use</th></tr></thead><tbody><tr><td>Pearson chi-square</td><td>Larger samples with adequate expected counts</td></tr><tr><td>Chi-square with continuity correction</td><td>Older practice; often overly conservative</td></tr><tr><td>Fisher's exact test</td><td>Small samples or sparse tables</td></tr><tr><td>Barnard's or Boschloo's exact tests</td><td>Small samples where Fisher's test is too conservative</td></tr><tr><td>Mid-p Fisher test</td><td>Less conservative exact approach</td></tr><tr><td>McNemar's test</td><td>Paired binary data, such as before and after</td></tr><tr><td>Cochran-Mantel-Haenszel</td><td>Stratified 2x2 tables</td></tr></tbody></table></div>
+    <h2>Estimates matter more than tests</h2>
+    <p>Whichever test is used, the report should give the difference in proportions or a ratio with a confidence interval. In small studies, a non-significant p-value often reflects low power rather than no effect, and the interval shows how large an effect remains possible.</p>
+    <h2>Prespecification in the SAP</h2>
+    <p>The SAP should name the test and the rule for switching to an exact method, for example when any expected count falls below five. Deciding after seeing results invites bias. See <a href="confidence-intervals-proportions.html">confidence intervals for proportions</a> and <a href="mcnemar-test-paired-binary-data.html">McNemar's test</a>.</p>
   </div>
 </section>
 
@@ -101,7 +107,7 @@
       <a class="link-card" href="odds-ratio-risk-ratio-risk-difference.html"><strong>Odds ratio, risk ratio and risk difference</strong><span>Choosing an effect measure for binary outcomes</span></a>
       <a class="link-card" href="nonparametric-methods-clinical-trials.html"><strong>Nonparametric methods</strong><span>When normality fails</span></a>
       <a class="link-card" href="biostatistics-cro.html"><strong>Biostatistics CRO</strong><span>Statistical services for sponsors</span></a>
-      <a class="link-card" href="mcnemar-test-paired-binary-data.html"><strong>McNemar&#x27;s Test for Paired Binary Data</strong><span>How McNemar&#x27;s test compares paired yes/no outcomes such as before</span></a>
+      <a class="link-card" href="detection-surveillance-bias.html"><strong>Detection and Surveillance Bias</strong><span>How differences in testing and follow-up between groups make outcomes</span></a>
     </div>
   </div>
 </section>
