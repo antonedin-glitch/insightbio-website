@@ -85,6 +85,16 @@
     <p>Simply dividing 0.20 by 12 gives 0.0167, which understates the risk.</p>
     <h2>Half-cycle correction</h2>
     <p>Events in Markov models can happen at any time within a cycle, but the model counts transitions at cycle boundaries. Half-cycle correction adjusts costs and outcomes to reduce this bias, especially with long cycles.</p>
+    <h2>Cohort trace (illustrative)</h2>
+    <p>Start 1,000 people in a well state. Each cycle, 10% of well people become sick, 2% of well people die, and 15% of sick people die. After one cycle there are 880 well, 100 sick and 20 dead. After two cycles there are about 774 well, 173 sick and 53 dead. Multiplying state occupancy by costs and utilities each cycle gives total costs and QALYs.</p>
+    <h2>Cohort versus individual simulation</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Approach</th><th>Strength</th><th>Limitation</th></tr></thead><tbody><tr><td>Cohort Markov model</td><td>Simple, fast, transparent</td><td>Memory of history only through extra states</td></tr><tr><td>Microsimulation</td><td>Tracks each person's history and characteristics</td><td>Needs many runs, harder to check</td></tr><tr><td>Discrete event simulation</td><td>Flexible timing of events</td><td>More complex to build and validate</td></tr></tbody></table></div>
+    <h2>Tunnel states and time dependence</h2>
+    <p>To reflect that risk changes with time since an event, models add tunnel states that participants pass through in sequence, or use time-dependent transition probabilities. These avoid the limits of the memoryless assumption.</p>
+    <h2>Model validation</h2>
+    <p>Good practice guidance groups validation into face validity with experts, internal checks of formulas and code, cross-validation against other models and external validation against observed data. Documenting each gives payers confidence.</p>
+    <h2>Using trial data</h2>
+    <p>Transition probabilities often come from trial event rates and survival curves, converted to per-cycle probabilities. Keeping a clear link from trial analyses to model inputs makes updates easy when new data cuts arrive. See <a href="partitioned-survival-models.html">partitioned survival models</a>.</p>
   </div>
 </section>
 
