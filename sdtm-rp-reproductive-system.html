@@ -88,6 +88,14 @@
     <p>Status can change, for example after surgery. RP records are dated, so the status at each visit is clear.</p>
     <h2>Phase 1 healthy volunteer units</h2>
     <p>Many Phase 1 studies enroll women of non-childbearing potential only, especially before reproductive toxicology is complete. RP data document how this was confirmed. See <a href="women-of-childbearing-potential-phase-1.html">women of childbearing potential in Phase 1</a>.</p>
+    <h2>Mapping decisions in practice</h2>
+    <p>Reproductive data often arrives from several CRF pages: screening history, contraception checks at each visit and pregnancy reports. Deciding which SDTM domain receives each item avoids duplicates and gaps.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Source item</th><th>Usual destination</th></tr></thead><tbody><tr><td>Childbearing potential status</td><td>RP</td></tr><tr><td>Menopause status and date of last period</td><td>RP</td></tr><tr><td>Contraception method used</td><td>CM if a drug or device, otherwise RP per the sponsor's conventions</td></tr><tr><td>Pregnancy test result</td><td>LB (serum or urine test)</td></tr><tr><td>Pregnancy event</td><td>AE or a pregnancy form, per protocol</td></tr></tbody></table></div>
+    <p>These are common choices rather than fixed rules. The SDTM implementation guide and the sponsor's standards decide the final mapping, and the reviewer's guide should explain any unusual choice.</p>
+    <h2>Controlled terms and tests</h2>
+    <p>RP uses test codes for items such as childbearing potential and menarche. Free-text answers on the CRF are hard to map, so a CRF that uses controlled answer lists makes RP cleaner. When a value does not fit the available terms, the team agrees how to represent it before the first data transfer rather than at lock.</p>
+    <h2>Linking to pregnancy follow-up</h2>
+    <p>When a pregnancy occurs, outcome data may arrive months after the study ends. Planning where follow-up data sit, and how they link back to the participant, keeps the final datasets complete. See <a href="sdtm-ie-dv-domains.html">SDTM IE and DV domains</a> for related eligibility data.</p>
   </div>
 </section>
 
