@@ -84,6 +84,16 @@
     <p>For 3 responses out of 20 participants (15 percent):</p>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Method</th><th>95% CI</th></tr></thead><tbody><tr><td>Wald</td><td>0% to 30.6% (lower bound truncated)</td></tr><tr><td>Wilson</td><td>5.2% to 36.0%</td></tr><tr><td>Clopper-Pearson</td><td>3.2% to 37.9%</td></tr></tbody></table></div>
     <p>The Wald interval gives a misleading lower bound near zero; Wilson and exact intervals behave better.</p>
+    <h2>Coverage in small samples</h2>
+    <p>The simple Wald interval, p plus or minus 1.96 times the standard error, often covers the true value less than 95% of the time when samples are small or proportions are near 0 or 1. The Wilson score interval performs well in most settings. The Clopper-Pearson exact interval guarantees at least nominal coverage but is conservative.</p>
+    <h2>Worked Wilson interval (illustrative)</h2>
+    <p>With 8 responders out of 40 participants, the observed rate is 20%. The Wald interval runs from about 7.6% to 32.4%. The Wilson interval runs from about 10.5% to 34.8%, shifted toward 50% and with a lower bound further from zero, which better reflects the skewed uncertainty.</p>
+    <h2>Methods for a difference in proportions</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Method</th><th>Notes</th></tr></thead><tbody><tr><td>Wald</td><td>Simple; poor coverage with small samples</td></tr><tr><td>Newcombe hybrid score</td><td>Combines Wilson intervals; good coverage</td></tr><tr><td>Miettinen-Nurminen</td><td>Score method, often used in regulatory settings</td></tr><tr><td>Stratified Miettinen-Nurminen or Mantel-Haenszel weights</td><td>Adjusts for randomization strata</td></tr><tr><td>Exact unconditional</td><td>Useful for very small samples</td></tr></tbody></table></div>
+    <h2>Non-inferiority margins</h2>
+    <p>In non-inferiority trials with binary outcomes, the confidence interval for the difference is compared with the margin. Method choice can decide whether the margin is met, so the SAP must specify the method in advance, along with any stratification.</p>
+    <h2>Reporting</h2>
+    <p>Report the method name with every interval, the number of responders and the denominator. See <a href="cochran-mantel-haenszel-stratified-analysis.html">Cochran-Mantel-Haenszel analysis</a>.</p>
   </div>
 </section>
 

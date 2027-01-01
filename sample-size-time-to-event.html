@@ -86,6 +86,17 @@
     <p>With HR 0.70, two-sided alpha 0.05 and 90 percent power, Schoenfeld's formula gives about 331 events. If roughly 60 percent of participants are expected to have events during the planned follow-up, about 550 participants are needed, before allowing for dropout.</p>
     <h2>Unequal allocation</h2>
     <p>With 2:1 allocation, required events increase; the formula uses 1/(p(1−p)) in place of 4.</p>
+    <h2>The Schoenfeld formula</h2>
+    <p>For 1:1 randomization, the number of events needed is approximately 4 times (z for alpha plus z for power) squared, divided by the squared natural log of the hazard ratio. With two-sided alpha 0.05 and 80% power, (1.96 + 0.84) squared is about 7.85. For a hazard ratio of 0.75, the squared log is about 0.083, so about 4 x 7.85 / 0.083, or roughly 380 events, are needed (illustrative).</p>
+    <h2>Effect of the hazard ratio</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Target hazard ratio</th><th>Approximate events, 80% power, two-sided 0.05 (illustrative)</th></tr></thead><tbody><tr><td>0.60</td><td>About 120</td></tr><tr><td>0.70</td><td>About 250</td></tr><tr><td>0.75</td><td>About 380</td></tr><tr><td>0.80</td><td>About 630</td></tr></tbody></table></div>
+    <p>Small changes in the assumed hazard ratio change the required events a lot, which is why the assumption should be justified from earlier data.</p>
+    <h2>Accrual, follow-up and dropout</h2>
+    <p>Participants needed depends on how many events occur within the planned accrual and follow-up period. Slower accrual, longer control-arm survival or more dropouts all mean more participants or a longer trial. Software simulates event accrual under these assumptions.</p>
+    <h2>Event projection during the trial</h2>
+    <p>Because analysis timing depends on events, teams project when the target will be reached using blinded pooled event data. Projections guide planning of interim and final analyses. See <a href="event-driven-trials-event-projection.html">event-driven trials and event projection</a>.</p>
+    <h2>Documenting assumptions</h2>
+    <p>The protocol and SAP should state the hazard ratio, control-arm median or event rate, accrual rate, follow-up, dropout rate, allocation ratio and any interim analyses, so reviewers can reproduce the calculation.</p>
   </div>
 </section>
 

@@ -87,6 +87,17 @@
     <p>A visit-by-treatment interaction lets effects differ over time; the key visit is pre-specified.</p>
     <h2>Reporting</h2>
     <p>Report response rates by visit, the working correlation chosen and how missing data were handled.</p>
+    <h2>Working correlation structures</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Structure</th><th>Assumption</th><th>When used</th></tr></thead><tbody><tr><td>Independence</td><td>No correlation assumed in estimation</td><td>Robust default, some efficiency loss</td></tr><tr><td>Exchangeable</td><td>Same correlation between any two visits</td><td>Few visits, stable correlation</td></tr><tr><td>Autoregressive</td><td>Correlation falls with time apart</td><td>Evenly spaced visits</td></tr><tr><td>Unstructured</td><td>Separate correlation for each pair</td><td>Few visits, enough data</td></tr></tbody></table></div>
+    <p>With robust (sandwich) standard errors, estimates stay valid even if the working structure is wrong, though efficiency may suffer.</p>
+    <h2>Marginal versus subject-specific effects</h2>
+    <p>GEE estimates population-averaged effects: how the response rate differs between arms across the population. Mixed-effects logistic models estimate subject-specific effects, which are usually further from one on the odds ratio scale. The two answer different questions, so the SAP should state which effect is of interest.</p>
+    <h2>Small-sample corrections</h2>
+    <p>The sandwich estimator can underestimate variability with few clusters, such as small trials or few sites. Corrections such as the Mancl-DeRouen or Kauermann-Carroll adjustments improve confidence interval coverage and are available in common software.</p>
+    <h2>Missing data assumptions</h2>
+    <p>Standard GEE is valid when missing data are missing completely at random. Weighted GEE, using inverse probability of remaining in the study, or multiple imputation followed by GEE, extends validity to missing at random.</p>
+    <h2>Choosing a structure</h2>
+    <p>Criteria such as QIC can compare working correlation structures, but pre-specifying one structure with a fallback is simpler for confirmatory trials. See <a href="mmrm-mixed-models-repeated-measures.html">MMRM</a> for continuous outcomes.</p>
   </div>
 </section>
 
