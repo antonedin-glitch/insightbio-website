@@ -87,6 +87,14 @@
     <p>Precision of parameter estimates, condition numbers and bootstrap confidence intervals complement graphical checks.</p>
     <h2>Purpose matters</h2>
     <p>A model good enough for one purpose, such as describing typical exposure, may not be adequate for another, such as predicting extreme subgroups. Diagnostics should match the intended use.</p>
+    <h2>Diagnostic toolkit</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Diagnostic</th><th>What it checks</th></tr></thead><tbody><tr><td>Observed versus predicted plots</td><td>Overall fit, population and individual</td></tr><tr><td>Conditional weighted residuals</td><td>Bias over time or concentration</td></tr><tr><td>Normalized prediction distribution errors</td><td>Simulation-based residuals robust to design</td></tr><tr><td>ETA versus covariate plots</td><td>Missing covariate effects</td></tr><tr><td>Visual predictive checks</td><td>Whether simulations reproduce observed data</td></tr></tbody></table></div>
+    <h2>Normalized prediction distribution errors</h2>
+    <p>NPDE compare each observation with its simulated predictive distribution, producing residuals that should follow a standard normal distribution if the model is correct. They are less affected by study design than conventional residuals.</p>
+    <h2>Regulatory expectations</h2>
+    <p>FDA's guidance on population pharmacokinetics describes model development, evaluation and reporting, including diagnostic plots and predictive checks. Analysis plans and reports should follow its structure.</p>
+    <h2>Reporting</h2>
+    <p>Include key diagnostic plots in the main report, with full sets in appendices, and explain any known misfit and its impact on model use. See <a href="population-pk-modeling.html">population PK</a>.</p>
   </div>
 </section>
 

@@ -89,6 +89,14 @@
     <p>Power depends on the expected number and split of discordant pairs, not total pairs. Few discordant pairs mean low power even in large samples.</p>
     <h2>More than two time points</h2>
     <p>For repeated binary measures, Cochran's Q test or GEE models extend the paired logic. See <a href="gee-longitudinal-binary-outcomes.html">GEE for longitudinal binary outcomes</a>.</p>
+    <h2>Exact test worked (illustrative)</h2>
+    <p>With 10 discordant pairs favoring one condition and 3 favoring the other, the exact McNemar test treats the 13 discordant pairs as binomial trials with probability one half. The two-sided exact p-value is about 0.09, so this small study does not show a clear difference despite the 10 to 3 split.</p>
+    <h2>Confidence interval for the difference</h2>
+    <p>The difference in paired proportions equals the difference in discordant counts divided by the number of pairs. Score-based intervals designed for paired data, such as those proposed by Tango or Newcombe, give better coverage than the simple Wald interval.</p>
+    <h2>Reporting</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Item</th><th>Reason</th></tr></thead><tbody><tr><td>Full 2x2 table of pairs</td><td>Shows concordant and discordant counts</td></tr><tr><td>Paired difference with interval</td><td>Effect size</td></tr><tr><td>Test used (exact or asymptotic)</td><td>Reproducibility</td></tr></tbody></table></div>
+    <h2>Diagnostic comparisons</h2>
+    <p>McNemar's test is also used to compare sensitivities of two diagnostic tests applied to the same participants. See <a href="ivd-clinical-performance-studies.html">IVD clinical performance studies</a>.</p>
   </div>
 </section>
 

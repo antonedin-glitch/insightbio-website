@@ -87,6 +87,14 @@
     <p>Non-linear links mean adjusted and unadjusted effects differ, even with balanced randomization. The estimand should say which is targeted; standardization methods can produce marginal effects from GLMs.</p>
     <h2>Model checking</h2>
     <p>Residual plots, overdispersion statistics and comparisons of observed and fitted values help confirm the model is reasonable.</p>
+    <h2>Distribution and link table</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Outcome</th><th>Distribution</th><th>Common link</th><th>Effect measure</th></tr></thead><tbody><tr><td>Binary</td><td>Binomial</td><td>Logit</td><td>Odds ratio</td></tr><tr><td>Binary</td><td>Binomial</td><td>Log</td><td>Risk ratio</td></tr><tr><td>Count</td><td>Poisson or negative binomial</td><td>Log</td><td>Rate ratio</td></tr><tr><td>Skewed positive</td><td>Gamma</td><td>Log</td><td>Ratio of means</td></tr><tr><td>Continuous</td><td>Normal</td><td>Identity</td><td>Mean difference</td></tr></tbody></table></div>
+    <h2>Interpreting coefficients (illustrative)</h2>
+    <p>In a logistic model, a treatment coefficient of 0.40 corresponds to an odds ratio of about 1.49: the odds of response are about 49% higher on treatment, holding covariates fixed. In a log-link count model, the same coefficient means a 49% higher event rate.</p>
+    <h2>Risk differences from GLMs</h2>
+    <p>Regulators and clinicians often want absolute effects. Standardization over the trial population converts model predictions into covariate-adjusted risk differences, with confidence intervals from the delta method or bootstrap.</p>
+    <h2>Convergence issues</h2>
+    <p>Log-binomial models can fail to converge when predicted risks approach one. Modified Poisson regression with robust variance is a common alternative for estimating risk ratios. See <a href="log-binomial-modified-poisson-risk-ratios.html">log-binomial and modified Poisson models</a>.</p>
   </div>
 </section>
 
