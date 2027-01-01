@@ -85,6 +85,17 @@
   <h2>Example projections (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Model</th><th>5-year survival</th><th>Mean survival</th></tr></thead><tbody><tr><td>Exponential</td><td>18%</td><td>3.1 years</td></tr><tr><td>Weibull</td><td>14%</td><td>2.8 years</td></tr><tr><td>Log-logistic</td><td>22%</td><td>3.9 years</td></tr></tbody></table></div>
     <p>Spread across models shows why plausibility checks matter.</p>
+    <h2>Standard and flexible models</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Model family</th><th>Hazard shape</th></tr></thead><tbody><tr><td>Exponential</td><td>Constant</td></tr><tr><td>Weibull, Gompertz</td><td>Monotone increasing or decreasing</td></tr><tr><td>Log-logistic, log-normal</td><td>Can rise then fall</td></tr><tr><td>Generalized gamma</td><td>Flexible, includes several others</td></tr><tr><td>Spline-based (Royston-Parmar)</td><td>Flexible shapes</td></tr><tr><td>Mixture cure</td><td>Plateau for a cured fraction</td></tr></tbody></table></div>
+    <p>NICE Decision Support Unit technical documents describe both standard parametric and more flexible methods.</p>
+    <h2>Judging plausibility</h2>
+    <p>Statistical fit within the trial does not guarantee sensible long-term predictions. Comparing projected survival at 5 and 10 years with registry data, longer-term trial follow-up and clinical expert opinion helps choose among models that fit similarly.</p>
+    <h2>Hazard plots</h2>
+    <p>Plotting smoothed empirical hazards shows whether risk rises, falls or changes shape over time. Models whose hazard shape contradicts the observed pattern can be set aside early.</p>
+    <h2>General population mortality</h2>
+    <p>Extrapolated curves should not predict lower mortality than the general population of the same age and sex. Many models apply background mortality as a floor for the hazard.</p>
+    <h2>Treatment effect waning</h2>
+    <p>Assumptions about how long treatment benefit lasts after the trial strongly affect cost-effectiveness. Scenarios with effect waning at different times are commonly requested. See <a href="cure-models-survival-analysis.html">cure models</a>.</p>
   </div>
 </section>
 
