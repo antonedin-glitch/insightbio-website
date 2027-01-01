@@ -83,6 +83,17 @@
   <h2>Example segmented regression (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Term</th><th>Estimate</th></tr></thead><tbody><tr><td>Pre-intervention slope</td><td>+0.8 per month</td></tr><tr><td>Level change</td><td>-6.0</td></tr><tr><td>Slope change</td><td>-0.5 per month</td></tr></tbody></table></div>
     <p>24 monthly points before and 24 after the intervention.</p>
+    <h2>How much data is needed</h2>
+    <p>An interrupted time series needs enough time points before and after the intervention to estimate trends. Methodological guidance, such as that used in Cochrane reviews of health system interventions, sets a minimum of three points on each side, but many more are usually needed for stable estimates and to handle seasonality.</p>
+    <h2>Autocorrelation</h2>
+    <p>Observations close in time are often correlated. Ignoring this underestimates standard errors. Options include regression with autocorrelated errors, ARIMA models and robust standard errors designed for time series. Plots of residuals and autocorrelation functions help choose a model.</p>
+    <h2>Strengthening the design</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Addition</th><th>Benefit</th></tr></thead><tbody><tr><td>Control series</td><td>A comparable group without the intervention separates its effect from general trends</td></tr><tr><td>Multiple interruptions</td><td>Staggered start dates in different regions</td></tr><tr><td>Outcome that should not change</td><td>Negative control outcome tests for confounding events</td></tr><tr><td>Seasonal terms</td><td>Remove regular yearly patterns</td></tr></tbody></table></div>
+    <h2>Uses with real-world data</h2>
+    <p>Interrupted time series are used to study effects of label changes, safety communications, formulary decisions or policy changes on prescribing and outcomes, using claims or registry data. They suit questions where randomization is not possible.</p>
+    <h2>Reporting checklist</h2>
+    <ul class="check-list"><li>Time unit and number of points before and after.</li><li>Model for level and slope changes and for autocorrelation.</li><li>Handling of the transition period around the intervention.</li><li>Sensitivity analyses and control series.</li></ul>
+    <p>See <a href="real-world-data-quality-frameworks.html">real-world data quality frameworks</a>.</p>
   </div>
 </section>
 

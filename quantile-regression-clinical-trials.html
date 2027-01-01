@@ -85,6 +85,16 @@
   <h2>Example quantile effects (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Quantile</th><th>Treatment effect on hospital days</th></tr></thead><tbody><tr><td>25th</td><td>-0.5 days</td></tr><tr><td>50th (median)</td><td>-1.0 days</td></tr><tr><td>75th</td><td>-2.5 days</td></tr></tbody></table></div>
     <p>The larger effect at the 75th percentile suggests the treatment mainly shortens long stays.</p>
+    <h2>When quantile regression helps</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Situation</th><th>Why quantiles add value</th></tr></thead><tbody><tr><td>Skewed outcomes, such as costs or length of stay</td><td>Median effects are less affected by extreme values</td></tr><tr><td>Treatment helps mainly the most severe participants</td><td>Upper or lower quantile effects differ from the mean effect</td></tr><tr><td>Outliers in a continuous endpoint</td><td>Median regression is robust</td></tr><tr><td>Heterogeneous response</td><td>Shows how the whole distribution shifts</td></tr></tbody></table></div>
+    <h2>Worked interpretation (illustrative)</h2>
+    <p>Suppose a treatment lowers the median of a symptom score by 2 points, the 25th percentile by 1 point and the 75th percentile by 4 points. The distribution is not just shifted: participants with higher scores under control seem to benefit more. This describes distributions in each arm, not the effect for any single person.</p>
+    <h2>How the model is fitted</h2>
+    <p>Quantile regression minimizes a weighted sum of absolute residuals, with weights depending on the chosen quantile. Unlike least squares, it does not assume normally distributed errors. Covariates such as baseline score can be included in the same way as in ordinary regression.</p>
+    <h2>Confidence intervals</h2>
+    <p>Standard errors come from bootstrap resampling, rank-based methods or kernel estimates of the error density. With small samples or many tied values, bootstrap intervals are often the safest choice. The SAP should state the method and the number of bootstrap samples.</p>
+    <h2>Reporting</h2>
+    <p>Report estimates with confidence intervals at each pre-specified quantile, and a plot of the treatment effect across quantiles. If the primary analysis uses the mean, quantile results serve as supportive analyses of how the effect is distributed. See <a href="permutation-tests-clinical-trials.html">permutation tests</a> for another distribution-free approach.</p>
   </div>
 </section>
 

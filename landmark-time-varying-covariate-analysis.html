@@ -84,6 +84,16 @@
     <p>These points are general. Confirm methods with your team.</p>
   <h2>Example landmark setup (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Item</th><th>Choice</th></tr></thead><tbody><tr><td>Landmark</td><td>Month 3</td></tr><tr><td>Classification</td><td>Responder by month 3 or not</td></tr><tr><td>Excluded</td><td>Patients with death or censoring before month 3</td></tr><tr><td>Analysis</td><td>Survival from month 3 onward</td></tr></tbody></table></div>
+    <h2>Immortal time and guarantee-time bias</h2>
+    <p>Comparing responders with non-responders from the start of treatment is biased: responders must survive long enough to respond, so they gain guaranteed survival time. Landmark analysis avoids this by classifying participants at a fixed time and analyzing only those still at risk then. Time-dependent covariate models avoid it by letting group membership change over time.</p>
+    <h2>Methods compared</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Method</th><th>How it works</th><th>Limitation</th></tr></thead><tbody><tr><td>Landmark analysis</td><td>Group by status at landmark, analyze from landmark</td><td>Depends on landmark choice; excludes early events</td></tr><tr><td>Time-dependent Cox model</td><td>Covariate switches when status changes</td><td>Harder to show as survival curves</td></tr><tr><td>Simon-Makuch plot</td><td>Survival curves with time-updated groups</td><td>Descriptive, needs careful interpretation</td></tr><tr><td>Dynamic landmark models</td><td>Several landmarks stacked in one model</td><td>More complex to explain</td></tr></tbody></table></div>
+    <h2>Choosing several landmarks</h2>
+    <p>Results can change with the landmark. Showing results at two or three pre-specified landmarks, chosen from clinical meaning such as end of induction, demonstrates robustness.</p>
+    <h2>Examples in oncology</h2>
+    <p>Questions such as whether early response, minimal residual disease negativity or ctDNA clearance predicts survival are common. These analyses are exploratory because status is not randomized, but landmark methods make comparisons fairer.</p>
+    <h2>Reporting</h2>
+    <p>State the landmark times, how status was defined at each, the number at risk and excluded before the landmark, and the model used. See <a href="mrd-endpoints-hematologic-malignancies.html">MRD endpoints</a>.</p>
   </div>
 </section>
 

@@ -84,6 +84,16 @@
     <p>These points are general. Confirm methods with FDA.</p>
   <h2>Site effects in multicenter trials</h2>
     <p>Survival can vary by site due to patient mix and care. Including site as a frailty term is an alternative to stratifying by site, which becomes unstable when many sites enroll few patients.</p>
+    <h2>Conditional versus marginal interpretation</h2>
+    <p>A shared frailty model gives hazard ratios conditional on the cluster, such as a site or a patient with recurrent events. A marginal model with robust variance gives population-averaged hazard ratios. With large frailty variance, conditional hazard ratios are further from one than marginal ones, so the two should not be compared directly.</p>
+    <h2>Testing the frailty variance</h2>
+    <p>A frailty variance close to zero suggests little clustering. Likelihood ratio tests for the variance use a boundary-adjusted reference distribution, because the variance cannot be negative. Reporting the variance estimate with its interval shows how much heterogeneity exists.</p>
+    <h2>Joint frailty models</h2>
+    <p>In recurrent event analysis, death can stop further events and may be linked to event frequency. Joint frailty models describe recurrent events and death together, with a shared frailty linking them. They are useful in heart failure trials, where hospitalizations and cardiovascular death are related.</p>
+    <h2>Models for recurrent events compared</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Model</th><th>Key feature</th></tr></thead><tbody><tr><td>Andersen-Gill with robust variance</td><td>Common rate across events, marginal interpretation</td></tr><tr><td>Shared frailty</td><td>Subject-specific random effect</td></tr><tr><td>Negative binomial on counts</td><td>Simple summary of event rates</td></tr><tr><td>Joint frailty</td><td>Links recurrent events and terminal event</td></tr></tbody></table></div>
+    <h2>Software and reporting</h2>
+    <p>Frailty models are available in major statistical software. Report the frailty distribution, variance estimate, hazard ratios and interpretation. See <a href="fixed-vs-random-effects-models.html">fixed vs random effects models</a>.</p>
   </div>
 </section>
 
