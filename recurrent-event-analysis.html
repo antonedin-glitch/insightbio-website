@@ -87,6 +87,14 @@
     <p>Rules are needed for events close together, transfers between hospitals and readmissions. Without clear rules, one illness episode may count as several events.</p>
     <h2>Reporting</h2>
     <p>Report event rates, mean cumulative function plots and rate ratios, alongside time to first event for comparison.</p>
+    <h2>Comparing recurrent event models</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Model</th><th>Interpretation</th><th>Note</th></tr></thead><tbody><tr><td>Negative binomial</td><td>Ratio of event rates</td><td>Simple; handles overdispersion</td></tr><tr><td>Andersen-Gill with robust variance</td><td>Ratio of event intensities</td><td>Assumes common baseline across events</td></tr><tr><td>LWYY (marginal rate model)</td><td>Ratio of mean cumulative events</td><td>Often used in heart failure trials</td></tr><tr><td>Prentice-Williams-Peterson</td><td>Event-specific, conditional on prior events</td><td>Models order of events</td></tr><tr><td>Wei-Lin-Weissfeld</td><td>Marginal for each event number</td><td>Less common now</td></tr></tbody></table></div>
+    <h2>Worked rate ratio (illustrative)</h2>
+    <p>If the drug arm has 120 events over 400 patient-years and the placebo arm has 180 events over 400 patient-years, event rates are 0.30 and 0.45 per patient-year. The rate ratio is about 0.67, a one-third reduction in events.</p>
+    <h2>Estimands for recurrent events</h2>
+    <p>Defining the estimand clarifies how death, treatment discontinuation and follow-up after stopping are handled. Recurrent event estimands often use a while-alive strategy or composite approaches that count death as an event.</p>
+    <h2>Follow-up time</h2>
+    <p>Each participant's exposure time, accounting for time in hospital when new events cannot occur, must be defined consistently. See <a href="frailty-models-survival.html">frailty models</a>.</p>
   </div>
 </section>
 

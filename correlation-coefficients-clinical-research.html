@@ -89,6 +89,14 @@
     <p>Correlating repeated measurements from the same subjects as if independent overstates precision. Use methods that account for within-subject correlation.</p>
     <h2>Interpretation thresholds</h2>
     <p>Labels such as "strong" or "moderate" vary by field. Report the value and interval and interpret in context rather than relying on fixed cut-offs.</p>
+    <h2>Choosing a coefficient</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Coefficient</th><th>Measures</th><th>Suited to</th></tr></thead><tbody><tr><td>Pearson r</td><td>Linear association</td><td>Continuous, roughly normal data</td></tr><tr><td>Spearman rho</td><td>Monotonic association on ranks</td><td>Skewed or ordinal data</td></tr><tr><td>Kendall tau</td><td>Concordance of pairs</td><td>Small samples, many ties</td></tr><tr><td>Intraclass correlation</td><td>Agreement or consistency</td><td>Reliability studies</td></tr></tbody></table></div>
+    <h2>Worked confidence interval (illustrative)</h2>
+    <p>For r = 0.60 with 50 participants, Fisher's z transformation gives z of about 0.69 with standard error 1 divided by the square root of 47, about 0.146. The 95% interval on the z scale transforms back to roughly 0.39 to 0.75 for r. Small samples give wide intervals, so a correlation from 20 participants is very uncertain.</p>
+    <h2>Outliers</h2>
+    <p>A single extreme point can create or hide a correlation. Scatter plots should always accompany coefficients, and rank-based coefficients offer a robustness check.</p>
+    <h2>Uses in instrument validation</h2>
+    <p>Convergent validity of a new outcome measure is often shown by correlations with established measures, with expected direction and size stated in advance. See <a href="coa-psychometric-validation.html">COA psychometric validation</a>.</p>
   </div>
 </section>
 
