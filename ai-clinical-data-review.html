@@ -84,6 +84,16 @@
     <p>These points are general. Confirm tool validation with your quality team.</p>
   <h2>Example validation metrics (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Metric</th><th>Result on test set</th></tr></thead><tbody><tr><td>Flagged records confirmed as true issues</td><td>62%</td></tr><tr><td>Known issues detected</td><td>88%</td></tr><tr><td>Reviewer time per flag</td><td>About 2 minutes</td></tr></tbody></table></div>
+    <h2>Regulatory guidance on AI</h2>
+    <p>FDA has issued draft guidance on using AI to support regulatory decisions for drugs and biologics, built around defining the context of use and assessing model credibility in proportion to risk. EMA has published a reflection paper on AI across the medicinal product lifecycle. Both expect human oversight and documentation of how models were developed and tested. Check current versions, as this area changes quickly.</p>
+    <h2>Common applications</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Application</th><th>What AI does</th><th>Human role</th></tr></thead><tbody><tr><td>Anomaly detection</td><td>Flags unusual values or patterns</td><td>Data manager reviews and raises queries</td></tr><tr><td>Medical coding suggestions</td><td>Proposes MedDRA or WHODrug terms</td><td>Coder accepts or changes</td></tr><tr><td>Query drafting</td><td>Suggests query text</td><td>Data manager edits and sends</td></tr><tr><td>Duplicate and fraud detection</td><td>Finds similar records across sites</td><td>Team investigates</td></tr><tr><td>Free-text classification</td><td>Groups narratives or comments</td><td>Reviewer confirms</td></tr></tbody></table></div>
+    <h2>Context of use and risk</h2>
+    <p>The same model carries different risk depending on how it is used. A tool that suggests queries for human review is lower risk than one that changes data automatically. Defining the context of use first shows how much validation is needed.</p>
+    <h2>Monitoring performance over time</h2>
+    <p>Model accuracy can drift when studies, sites or data patterns change. Periodic checks of precision and recall against human decisions, with thresholds for retraining or withdrawal, keep performance known.</p>
+    <h2>Documentation for inspections</h2>
+    <p>Keep records of the model version, training data description, validation results, the procedure for human review and any changes. This lets inspectors follow how AI outputs influenced data. See <a href="computerized-system-validation-clinical-trials.html">computerized system validation</a>.</p>
   </div>
 </section>
 
