@@ -86,6 +86,16 @@
     <div class="table-wrap"><table class="compare"><thead><tr><th>Year</th><th>PFS</th><th>OS</th><th>Progressed</th></tr></thead><tbody><tr><td>1</td><td>55%</td><td>80%</td><td>25%</td></tr><tr><td>2</td><td>30%</td><td>60%</td><td>30%</td></tr><tr><td>3</td><td>18%</td><td>45%</td><td>27%</td></tr></tbody></table></div>
     <h2>Structural assumption</h2>
     <p>Partitioned survival models assume PFS and OS curves are independent inputs, so time spent in progressed disease is simply the gap between them. If later therapies or crossover distort OS, the progressed-disease state may be over- or underestimated; state-transition models handle this dependence more explicitly.</p>
+    <h2>Crossing curves</h2>
+    <p>Because progression-free survival cannot exceed overall survival, extrapolated curves that cross need correcting. A common fix caps PFS at OS from the crossing point, so the progressed state has zero size there. Frequent crossing suggests the chosen distributions are inconsistent and should be revisited.</p>
+    <h2>Partitioned survival versus state transition models</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Feature</th><th>Partitioned survival</th><th>State transition (Markov or semi-Markov)</th></tr></thead><tbody><tr><td>Inputs</td><td>PFS and OS curves directly</td><td>Transition rates between states</td></tr><tr><td>Link between endpoints</td><td>None; curves fitted separately</td><td>Explicit: progression changes death risk</td></tr><tr><td>Post-progression survival</td><td>Implied by the gap between curves</td><td>Modeled directly</td></tr><tr><td>Ease of building</td><td>Simpler</td><td>More data work</td></tr><tr><td>Typical use</td><td>Oncology HTA submissions</td><td>Validation or when structure matters</td></tr></tbody></table></div>
+    <p>NICE Decision Support Unit guidance discusses these limits and suggests state transition models as a check.</p>
+    <h2>Costs and utilities by state</h2>
+    <p>Progression-free time usually carries treatment costs and higher utilities; progressed time carries subsequent therapy costs and lower utilities. Time-on-treatment curves, when available, model drug costs better than assuming treatment until progression.</p>
+    <h2>Reporting checklist</h2>
+    <ul class="check-list"><li>Distributions chosen for each curve and why.</li><li>Handling of crossing curves and general population mortality.</li><li>State occupancy plots for each arm.</li><li>Scenario analyses with alternative extrapolations.</li></ul>
+    <p>See <a href="survival-extrapolation-hta.html">survival extrapolation for HTA</a>.</p>
   </div>
 </section>
 

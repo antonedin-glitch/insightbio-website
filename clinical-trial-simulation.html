@@ -84,6 +84,16 @@
     <div class="table-wrap"><table class="compare"><thead><tr><th>Scenario</th><th>Power</th><th>Expected N</th><th>Early stop for futility</th></tr></thead><tbody><tr><td>No effect</td><td>2.4% (type I)</td><td>310</td><td>55%</td></tr><tr><td>Expected effect</td><td>88%</td><td>420</td><td>6%</td></tr><tr><td>Smaller effect</td><td>60%</td><td>440</td><td>15%</td></tr></tbody></table></div>
     <h2>Validation</h2>
     <p>Simulation code is reviewed and checked against analytic results where available.</p>
+    <h2>Regulatory expectations</h2>
+    <p>FDA's guidance on adaptive designs expects simulations to show operating characteristics, especially type I error control, when analytic methods are not enough. A simulation report submitted with the protocol or SAP should describe scenarios, methods, software and results in enough detail for reviewers to reproduce them.</p>
+    <h2>How many replicates</h2>
+    <p>Monte Carlo error depends on the number of simulated trials. With 10,000 replicates and a true type I error of 0.025, the standard error of the estimate is about 0.0016. Demonstrating control near the nominal level often needs 10,000 to 100,000 replicates under key null scenarios.</p>
+    <h2>Scenario grid</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Scenario type</th><th>Purpose</th></tr></thead><tbody><tr><td>Global null</td><td>Type I error across all arms or populations</td></tr><tr><td>Expected alternative</td><td>Power and expected sample size</td></tr><tr><td>Partial effects</td><td>Behavior when only some arms or subgroups work</td></tr><tr><td>Slow or fast accrual</td><td>Timing and information at interims</td></tr><tr><td>Higher dropout or variance</td><td>Robustness to design assumptions</td></tr></tbody></table></div>
+    <h2>Reproducibility</h2>
+    <p>Recording software versions, random seeds and code allows simulations to be rerun when regulators ask questions. Code should be reviewed or independently replicated for key results, just as analysis programs are.</p>
+    <h2>Communicating results</h2>
+    <p>Tables of power, type I error, expected sample size and probability of each decision, with plots across scenarios, help clinical teams and regulators understand trade-offs. See <a href="response-adaptive-randomization.html">response-adaptive randomization</a>.</p>
   </div>
 </section>
 

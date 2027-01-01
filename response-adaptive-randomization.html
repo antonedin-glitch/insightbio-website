@@ -85,6 +85,16 @@
   <h2>Example allocation update (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Arm</th><th>Posterior probability best</th><th>Next allocation</th></tr></thead><tbody><tr><td>Control</td><td>—</td><td>25% (fixed)</td></tr><tr><td>Arm A</td><td>0.60</td><td>45%</td></tr><tr><td>Arm B</td><td>0.30</td><td>22%</td></tr><tr><td>Arm C</td><td>0.10</td><td>8%</td></tr></tbody></table></div>
     <p>Arms falling below a threshold may be dropped for futility.</p>
+    <h2>Protecting against time trends</h2>
+    <p>If the patient population or standard care changes over the trial, and allocation ratios change at the same time, treatment comparisons can be biased. FDA's adaptive design guidance notes this concern. Analyses that adjust for time period, and designs that keep a fixed share on control, reduce the risk.</p>
+    <h2>Design safeguards</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Safeguard</th><th>Purpose</th></tr></thead><tbody><tr><td>Burn-in period with equal allocation</td><td>Avoids reacting to very early noisy data</td></tr><tr><td>Caps on allocation probability</td><td>Prevents extreme ratios</td></tr><tr><td>Fixed control allocation</td><td>Keeps concurrent controls</td></tr><tr><td>Update frequency limits</td><td>Reduces operational burden and noise</td></tr><tr><td>Stopping rules for arms</td><td>Drops clearly inferior arms transparently</td></tr></tbody></table></div>
+    <h2>Statistical efficiency</h2>
+    <p>Adaptive allocation can place more participants on better arms, but in two-arm trials it often reduces power compared with equal allocation. Benefits are clearer in multi-arm trials where several arms can be dropped.</p>
+    <h2>Operational requirements</h2>
+    <p>Allocation updates need timely, clean outcome data and an IRT system that can change probabilities. Unblinded analyses are done by an independent team, and sites should not be able to infer results from allocation changes.</p>
+    <h2>Examples of use</h2>
+    <p>Platform trials in oncology and critical care have used response-adaptive allocation with Bayesian models. Their designs were supported by extensive simulation of operating characteristics. See <a href="clinical-trial-simulation.html">clinical trial simulation</a>.</p>
   </div>
 </section>
 
