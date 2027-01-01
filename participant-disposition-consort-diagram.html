@@ -86,6 +86,17 @@
     <ol class="steps"><li>Assessed for eligibility.</li><li>Excluded, with reasons (did not meet criteria, declined, other).</li><li>Randomized.</li><li>Allocated to each arm; received or did not receive allocated intervention.</li><li>Lost to follow-up or discontinued, with reasons.</li><li>Analyzed, with exclusions and reasons.</li></ol>
     <h2>Consistency checks</h2>
     <p>Numbers in the diagram, disposition tables and analysis set counts must match exactly.</p>
+    <h2>Building the diagram from data</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Diagram box</th><th>Data source</th></tr></thead><tbody><tr><td>Assessed for eligibility</td><td>Screening log or screening records in EDC</td></tr><tr><td>Excluded, with reasons</td><td>Screen failure reasons</td></tr><tr><td>Randomized</td><td>Randomization system data</td></tr><tr><td>Received allocated treatment</td><td>Exposure data</td></tr><tr><td>Discontinued, with reasons</td><td>Disposition records</td></tr><tr><td>Analyzed</td><td>Analysis population flags in ADSL</td></tr></tbody></table></div>
+    <p>Generating the diagram numbers from ADaM data rather than typing them reduces errors and keeps the diagram consistent with tables.</p>
+    <h2>ICH E3 and the CSR</h2>
+    <p>ICH E3 asks for an account of all participants who entered the study, with the numbers randomized, completing each phase and discontinuing for each reason. A flow diagram and a disposition table together meet this expectation.</p>
+    <h2>Reason categories</h2>
+    <p>Discontinuation reasons should use a short controlled list, such as adverse event, lack of efficacy, withdrawal by participant, lost to follow-up, physician decision and death. Free-text "other" reasons should be reviewed and recoded where possible, because a large "other" category hides useful information.</p>
+    <h2>Treatment discontinuation versus study discontinuation</h2>
+    <p>Many trials now keep participants in follow-up after they stop study drug, to support treatment policy estimands. Disposition tables should separate stopping treatment from leaving the study, otherwise readers cannot tell how much endpoint data were collected after treatment stopped.</p>
+    <h2>Multi-period designs</h2>
+    <p>Crossover and extension studies need disposition by period, with entry and exit counts for each. See <a href="long-term-extension-studies.html">long-term extension studies</a>.</p>
   </div>
 </section>
 

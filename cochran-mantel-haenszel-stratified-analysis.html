@@ -85,6 +85,16 @@
   <h2>Example stratified table (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Stratum</th><th>Active responders</th><th>Placebo responders</th></tr></thead><tbody><tr><td>Region A</td><td>30/60</td><td>18/60</td></tr><tr><td>Region B</td><td>24/50</td><td>15/50</td></tr></tbody></table></div>
     <p>Each stratum contributes to the pooled CMH estimate, weighted by its size.</p>
+    <h2>Worked Mantel-Haenszel odds ratio (illustrative)</h2>
+    <p>Stratum 1 has 20 of 50 responders on drug and 10 of 50 on control. Stratum 2 has 15 of 25 on drug and 8 of 25 on control. For each stratum, compute responders on drug times non-responders on control divided by stratum size, and non-responders on drug times responders on control divided by stratum size. Stratum 1 gives 8 and 3; stratum 2 gives 5.1 and 1.6. The common odds ratio is (8 + 5.1) divided by (3 + 1.6), about 2.85, between the stratum odds ratios of about 2.7 and 3.2.</p>
+    <h2>Tests and estimates</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Output</th><th>Purpose</th></tr></thead><tbody><tr><td>CMH test</td><td>Tests association between treatment and outcome, controlling for strata</td></tr><tr><td>Mantel-Haenszel odds ratio or risk difference</td><td>Common effect estimate across strata</td></tr><tr><td>Breslow-Day or similar test</td><td>Checks whether the odds ratio differs across strata</td></tr><tr><td>Row mean scores or general association statistics</td><td>Extensions for ordinal or nominal outcomes</td></tr></tbody></table></div>
+    <h2>Ordinal outcomes</h2>
+    <p>For ordinal categories, such as improvement scales, the CMH row mean scores statistic compares mean scores across treatments within strata. It uses the ordering of categories and is often more powerful than treating the outcome as nominal.</p>
+    <h2>Handling missing outcomes</h2>
+    <p>CMH analyses need a value for each participant. Missing responses are commonly handled by imputing non-response, by multiple imputation or by defining the estimand so that certain intercurrent events count as failure. The SAP should state the rule.</p>
+    <h2>When to prefer regression</h2>
+    <p>Logistic regression adjusts for continuous covariates and several factors together. CMH remains popular for its simplicity and robustness when strata are few and pre-specified. See <a href="confidence-intervals-proportions.html">confidence intervals for proportions</a>.</p>
   </div>
 </section>
 
