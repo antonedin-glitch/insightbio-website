@@ -86,6 +86,16 @@
     <p>A pain score change is skewed with a few large improvements. A t-test gives a mean difference driven by outliers; the Wilcoxon test with Hodges-Lehmann estimate gives a median shift less affected by extremes. Both can be pre-specified, one as primary and one as sensitivity.</p>
     <h2>Covariates</h2>
     <p>Rank methods can include covariates through rank ANCOVA or stratification, preserving some efficiency.</p>
+    <h2>Method selection</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Situation</th><th>Method</th></tr></thead><tbody><tr><td>Two groups, continuous or ordinal outcome</td><td>Wilcoxon rank-sum (Mann-Whitney) test</td></tr><tr><td>Stratified randomization</td><td>Van Elteren test</td></tr><tr><td>Paired data</td><td>Wilcoxon signed-rank test</td></tr><tr><td>Adjusting for baseline</td><td>Rank analysis of covariance</td></tr><tr><td>Effect estimate</td><td>Hodges-Lehmann shift with confidence interval</td></tr></tbody></table></div>
+    <h2>Stratified tests</h2>
+    <p>The van Elteren test extends the Wilcoxon test to stratified designs, combining within-stratum rank statistics with weights. It is a common choice when the primary analysis must follow stratified randomization and data are clearly non-normal.</p>
+    <h2>Ties and discrete scales</h2>
+    <p>Ordinal scales with few categories produce many ties. Methods with tie corrections, or proportional odds models, handle these better than tests designed for continuous data.</p>
+    <h2>Interpretation</h2>
+    <p>Rank tests compare distributions, not means. A significant Wilcoxon result means values tend to be higher in one group; it does not by itself show a difference in means or medians unless distributions have the same shape.</p>
+    <h2>Reporting</h2>
+    <p>Report the test, the effect estimate with its confidence interval and descriptive statistics such as medians and quartiles. See <a href="permutation-tests-clinical-trials.html">permutation tests</a>.</p>
   </div>
 </section>
 

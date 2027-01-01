@@ -88,6 +88,16 @@
     <p>Including placebo patients at zero exposure anchors the relationship and separates background event rates from drug effects.</p>
     <h2>Benefit-risk</h2>
     <p>Plotting predicted efficacy and safety curves against exposure together helps choose a dose that balances both.</p>
+    <h2>Time-to-event safety models</h2>
+    <p>For adverse events that occur over time, models with exposure as a time-varying covariate relate the hazard of the first event to current or cumulative exposure. These account for dose changes and different treatment durations better than comparisons of exposure quartiles.</p>
+    <h2>Dose-limiting toxicity modeling</h2>
+    <p>In dose escalation, models such as logistic regression of toxicity on dose or exposure estimate the probability of a dose-limiting toxicity. They support dose selection and are used in model-based escalation designs.</p>
+    <h2>Regulatory use</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Use</th><th>Example</th></tr></thead><tbody><tr><td>Dose justification</td><td>Showing higher exposure increases a key toxicity without more benefit</td></tr><tr><td>Labeling</td><td>Dose adjustments for organ impairment based on exposure-safety links</td></tr><tr><td>Drug interaction advice</td><td>Managing exposure increases from inhibitors</td></tr></tbody></table></div>
+    <h2>Data requirements</h2>
+    <p>Reliable PK sampling, precise adverse event onset dates and accurate dosing histories are needed. Population PK models provide individual exposure estimates when sampling is sparse.</p>
+    <h2>Reporting</h2>
+    <p>Report the exposure metric, the model, key covariates, predicted risks at relevant exposures and diagnostic plots. See <a href="exposure-response-analysis.html">exposure-response analysis</a>.</p>
   </div>
 </section>
 
