@@ -85,6 +85,16 @@
   <h2>Example ICER (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Measure</th><th>Value</th></tr></thead><tbody><tr><td>Incremental cost</td><td>$12,000</td></tr><tr><td>Incremental QALYs</td><td>0.10</td></tr><tr><td>ICER</td><td>$120,000 per QALY</td></tr></tbody></table></div>
     <p>Figures are invented for illustration and are not real prices.</p>
+    <h2>Collecting resource use and utilities</h2>
+    <p>Economic data collected alongside a trial usually include hospital stays, outpatient visits, procedures, medicines and, for societal perspectives, time off work. Utilities come from a preference-based instrument, most often the EQ-5D, scored with a country-specific value set. CRFs and patient diaries should be designed at the start, because adding economic fields mid-study leaves gaps.</p>
+    <h2>Analysis steps</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Step</th><th>Common method</th></tr></thead><tbody><tr><td>Value resources</td><td>Multiply counts by unit costs from national tariffs or fee schedules</td></tr><tr><td>Compute QALYs</td><td>Area under the utility curve, adjusted for baseline utility</td></tr><tr><td>Handle skewed costs</td><td>Bootstrap or generalized linear models with a gamma distribution</td></tr><tr><td>Joint uncertainty</td><td>Bootstrap cost and effect pairs together</td></tr><tr><td>Present results</td><td>Cost-effectiveness plane and acceptability curve</td></tr></tbody></table></div>
+    <h2>Costs and effects together</h2>
+    <p>Costs and QALYs for the same participant are correlated. Methods that model them jointly, such as bootstrapping pairs or seemingly unrelated regression, give more honest uncertainty than analyzing each separately.</p>
+    <h2>Time horizon and discounting</h2>
+    <p>Trials often end before the full costs and benefits of a treatment play out. Many analyses extend results with a decision model. Costs and outcomes beyond the first year are discounted; the rate depends on the country and HTA body, and should follow the guideline the payer uses.</p>
+    <h2>Health economic analysis plan</h2>
+    <p>A separate health economic analysis plan, finalized before unblinding, sets out perspective, resource categories, unit cost sources, utility instrument, missing data methods and sensitivity analyses. Published reporting standards such as CHEERS help structure the final report. See <a href="probabilistic-sensitivity-analysis.html">probabilistic sensitivity analysis</a>.</p>
   </div>
 </section>
 
