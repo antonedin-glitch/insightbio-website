@@ -84,6 +84,16 @@
     <p>A vital signs form field for systolic blood pressure is annotated with the domain VS and variables such as VSTESTCD = SYSBP, VSORRES and VSORRESU, making clear how a single CRF field becomes several SDTM variables.</p>
     <h2>Legacy studies</h2>
     <p>Older studies converted to SDTM later still need aCRFs, sometimes built from paper CRFs.</p>
+    <h2>Practical annotation rules</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Rule</th><th>Reason</th></tr></thead><tbody><tr><td>Annotate each unique form once</td><td>Avoids a huge, repetitive file</td></tr><tr><td>Use readable fonts and consistent colors</td><td>Reviewers scan many pages</td></tr><tr><td>Show domain, variable and, where needed, the test code</td><td>Makes lab and findings data traceable</td></tr><tr><td>Mark fields not submitted with a reason</td><td>Shows nothing was dropped silently</td></tr><tr><td>Keep the file searchable</td><td>Reviewers search by variable name</td></tr><tr><td>Bookmark by form and by visit</td><td>Fast navigation both ways</td></tr></tbody></table></div>
+    <h2>Findings data annotations</h2>
+    <p>For findings domains such as vital signs or labs, annotations usually show the variable for the result and the test code value, for example a result variable with the test code for systolic blood pressure. This tells reviewers exactly how each field becomes a row.</p>
+    <h2>Where the aCRF sits</h2>
+    <p>The aCRF is delivered with the SDTM datasets, define.xml and the study data reviewer's guide in the tabulation folder of the submission. Define.xml often links each variable's origin to pages in the aCRF, so page numbers must stay stable once links are created.</p>
+    <h2>Quality control checklist</h2>
+    <ul class="check-list"><li>Every SDTM variable with CRF origin appears in the aCRF.</li><li>Every annotation matches a variable that exists in the datasets.</li><li>Page references in define.xml open the right page.</li><li>Forms from protocol amendments are included.</li></ul>
+    <h2>Tools</h2>
+    <p>Annotations can be added by hand in PDF software or generated from metadata. Metadata-driven tools keep annotations in step with mapping specifications, which helps when mappings change late. See <a href="define-xml-explained.html">define.xml</a>.</p>
   </div>
 </section>
 

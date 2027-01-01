@@ -84,6 +84,16 @@
     <div class="table-wrap"><table class="compare"><thead><tr><th>Data</th><th>EHR transfer suitable?</th></tr></thead><tbody><tr><td>Local lab results</td><td>Often yes</td></tr><tr><td>Vital signs</td><td>Often yes</td></tr><tr><td>Concomitant medications</td><td>Partly; needs review</td></tr><tr><td>Adverse event assessments</td><td>Usually no</td></tr><tr><td>Efficacy scales</td><td>Usually no</td></tr></tbody></table></div>
     <h2>Pilot first</h2>
     <p>Start with one data type at a few sites to test mapping and workflows.</p>
+    <h2>Regulatory guidance</h2>
+    <p>FDA guidance on using electronic health record data in clinical investigations encourages interoperability between EHRs and EDC systems, provided data remain reliable and traceable. Sponsors should know which EHR system a site uses and confirm controls over data integrity, while recognizing that EHRs are not validated like trial systems.</p>
+    <h2>Typical data suited to transfer</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Data type</th><th>Suitability</th><th>Notes</th></tr></thead><tbody><tr><td>Local lab results</td><td>High</td><td>Needs unit and code mapping</td></tr><tr><td>Vital signs</td><td>High</td><td>Timing must match protocol visits</td></tr><tr><td>Concomitant medications</td><td>Medium</td><td>Free text and brand names vary</td></tr><tr><td>Medical history</td><td>Medium</td><td>Coding differs between systems</td></tr><tr><td>Efficacy scales and AE causality</td><td>Low</td><td>Usually not recorded in structured EHR fields</td></tr></tbody></table></div>
+    <h2>Site workflow</h2>
+    <p>Transferred data still need review by site staff before they become part of the study record. A common workflow lets the coordinator select the relevant EHR values for each visit and confirm them, rather than pushing all data automatically. This keeps investigator oversight.</p>
+    <h2>Validation and reconciliation</h2>
+    <p>The sponsor or technology vendor validates the integration, including mapping rules and error handling. Periodic checks compare a sample of transferred values with the EHR to confirm that nothing changed in transit and that later corrections in the EHR are picked up.</p>
+    <h2>When manual entry is better</h2>
+    <p>For short trials, few sites or sites without suitable EHR interfaces, the setup effort may outweigh the saving. Integration makes most sense for long studies with repeated lab and vital sign data at high-enrolling sites. See <a href="hl7-fhir-clinical-research.html">HL7 FHIR in clinical research</a>.</p>
   </div>
 </section>
 
