@@ -88,6 +88,14 @@
     <p>When the half-life is long, loading doses reach target exposure faster. Superposition helps size them. See <a href="loading-and-maintenance-dose.html">loading and maintenance doses</a>.</p>
     <h2>Non-compartmental shortcuts</h2>
     <p>Without a full model, steady-state AUC over a dosing interval equals single-dose AUC to infinity under linear PK, a quick check used in MAD planning.</p>
+    <h2>When superposition breaks down</h2>
+    <p>Superposition assumes each dose adds to the profile independently. Several situations violate this.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Situation</th><th>Why prediction fails</th></tr></thead><tbody><tr><td>Saturable metabolism or elimination</td><td>Clearance falls as concentrations rise</td></tr><tr><td>Enzyme auto-induction</td><td>Clearance increases with repeated dosing</td></tr><tr><td>Auto-inhibition</td><td>Clearance falls with repeated dosing</td></tr><tr><td>Target-mediated disposition</td><td>Binding to the target changes with dose</td></tr><tr><td>Time-dependent absorption</td><td>Food or formulation effects vary between doses</td></tr></tbody></table></div>
+    <p>Comparing predicted and observed steady-state exposure in a multiple-dose study is a direct test. An observed accumulation ratio well above or below prediction points to one of these mechanisms.</p>
+    <h2>Planning multiple-dose studies</h2>
+    <p>Before a MAD cohort, superposition of SAD profiles gives a first estimate of steady-state Cmax and AUC. The safety review committee can compare these with exposure limits set from toxicology. This helps choose doses and decide where extra safety monitoring is needed.</p>
+    <h2>Reporting</h2>
+    <p>Tables should show predicted and observed accumulation with the ratio of observed to predicted. See <a href="steady-state-and-accumulation.html">steady state and accumulation</a>.</p>
   </div>
 </section>
 
