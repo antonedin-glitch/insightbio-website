@@ -85,6 +85,13 @@
     <p>Even with a doubly robust method, check propensity score overlap and covariate balance. Poor overlap makes any estimator unstable.</p>
     <h2>Regulatory context</h2>
     <p>Regulators focus on transparent, pre-specified methods. Doubly robust methods can be primary or sensitivity analyses if fully specified in advance, including the variables and algorithms used.</p>
+    <h2>The two models and what each needs</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Component</th><th>Models</th><th>If it is wrong</th></tr></thead><tbody><tr><td>Propensity model</td><td>Probability of treatment given covariates</td><td>Estimate still consistent if the outcome model is right</td></tr><tr><td>Outcome model</td><td>Expected outcome given treatment and covariates</td><td>Estimate still consistent if the propensity model is right</td></tr><tr><td>Both wrong</td><td>—</td><td>Estimate can be biased, sometimes more than either alone</td></tr></tbody></table></div>
+    <p>The protection is against one model being wrong, not both. Careful covariate selection and diagnostics for each model remain important.</p>
+    <h2>Common estimators</h2>
+    <p>Augmented inverse probability weighting (AIPW) and targeted maximum likelihood estimation (TMLE) are the two most used doubly robust estimators. Both combine weighting and outcome modeling; TMLE adds a targeting step that keeps estimates within the natural range of the outcome, which helps with binary outcomes. With flexible machine learning models, cross-fitting is used to avoid overfitting bias.</p>
+    <h2>Reporting a doubly robust analysis</h2>
+    <p>The report should describe both models, the covariates in each, balance diagnostics for the weights and the method used for confidence intervals, such as the influence function or bootstrap. Showing results from IPW alone, outcome regression alone and the doubly robust estimator side by side helps readers see how stable the answer is. See <a href="inverse-probability-weighting.html">inverse probability weighting</a>.</p>
   </div>
 </section>
 

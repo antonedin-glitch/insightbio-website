@@ -92,7 +92,7 @@
     <h2>Reporting a parametric fit</h2>
     <p>A clear report shows the Kaplan-Meier curve with the fitted curve overlaid, the estimated parameters with confidence intervals, and the AIC or BIC for each candidate. When the model is used to predict beyond follow-up, the report should say how far the extrapolation goes and how different distributions change the answer.</p>
     <h2>Relation to the Cox model</h2>
-    <p>The Cox model leaves the baseline hazard unspecified, so it cannot predict survival times on its own. A parametric model can, which is why it is preferred for planning, simulation and economic models. The two are often reported together: Cox for the primary hazard ratio, parametric models for prediction. See <a href="accelerated-failure-time-models.html">AFT models</a> and <a href="survival-extrapolation-hta.html">survival extrapolation</a>.</p>
+    <p>The Cox model leaves the baseline hazard unspecified. Within observed follow-up it can still estimate survival curves, because the baseline cumulative hazard is estimated nonparametrically. What it cannot do is extrapolate beyond the last observed time. A parametric model can, which is why it is preferred for planning, simulation and long-term economic models. The two are often reported together: Cox for the primary hazard ratio, parametric models for prediction. See <a href="accelerated-failure-time-models.html">AFT models</a> and <a href="survival-extrapolation-hta.html">survival extrapolation</a>.</p>
   </div>
 </section>
 
