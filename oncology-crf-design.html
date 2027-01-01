@@ -85,6 +85,18 @@
   <h2>Example tumor assessment structure (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Lesion</th><th>Type</th><th>Location</th><th>Method</th><th>Baseline (mm)</th><th>Week 8 (mm)</th></tr></thead><tbody><tr><td>T01</td><td>Target</td><td>Liver</td><td>CT</td><td>32</td><td>20</td></tr><tr><td>T02</td><td>Target</td><td>Lung</td><td>CT</td><td>18</td><td>12</td></tr><tr><td>NT01</td><td>Non-target</td><td>Bone</td><td>Bone scan</td><td>Present</td><td>Present</td></tr></tbody></table></div>
     <p>Lesion IDs stay constant across visits so changes can be tracked.</p>
+    <h2>Tumor assessment forms under RECIST 1.1</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Field group</th><th>Why it is needed</th></tr></thead><tbody><tr><td>Lesion identifier and location</td><td>Follows the same lesion across visits</td></tr><tr><td>Method of assessment</td><td>CT, MRI or other; method should stay consistent</td></tr><tr><td>Measurement</td><td>Longest diameter, or short axis for lymph nodes</td></tr><tr><td>Non-target lesion status</td><td>Present, absent or unequivocal progression</td></tr><tr><td>New lesions</td><td>Date and location</td></tr><tr><td>Timepoint response</td><td>Investigator response for the visit</td></tr></tbody></table></div>
+    <p>RECIST 1.1 limits target lesions to five in total and two per organ. Forms that enforce these limits with edit checks prevent later derivation problems.</p>
+    <h2>Other response criteria</h2>
+    <p>Lymphoma trials often use the Lugano classification, brain tumor trials use RANO criteria, and immunotherapy trials may add iRECIST to handle pseudo-progression. Each needs its own fields, so the CRF should follow the criteria named in the protocol.</p>
+    <h2>Dosing forms for dose intensity</h2>
+    <p>Cycle-level forms should record planned dose, actual dose, start and stop dates, and reasons for delays, reductions and interruptions. These allow derivation of relative dose intensity, which matters for tolerability and for dose optimization discussions with FDA.</p>
+    <h2>Adverse event grading</h2>
+    <p>Adverse events are graded with the CTCAE version named in the protocol. The CRF should capture the grade, and lab-based toxicities can also be graded programmatically from lab data for consistency.</p>
+    <h2>Edit checks specific to oncology</h2>
+    <ul class="check-list"><li>Sum of diameters recalculated and compared with the entered value.</li><li>Response consistent with lesion data.</li><li>Assessment dates within protocol windows.</li><li>Subsequent therapy dates after end of treatment.</li></ul>
+    <p>See <a href="recist-oncology-data-management.html">RECIST data management</a>.</p>
   </div>
 </section>
 

@@ -84,6 +84,17 @@
     <div class="table-wrap"><table class="compare"><thead><tr><th>Variable</th><th>Type</th><th>Length</th><th>Description</th></tr></thead><tbody><tr><td>STUDYID</td><td>Char</td><td>20</td><td>Study identifier</td></tr><tr><td>SUBJID</td><td>Char</td><td>10</td><td>Participant ID as in EDC</td></tr><tr><td>VISIT</td><td>Char</td><td>20</td><td>Visit name per protocol</td></tr><tr><td>LBDTC</td><td>Char</td><td>19</td><td>Collection date and time, ISO 8601</td></tr><tr><td>LBTESTCD</td><td>Char</td><td>8</td><td>Test code</td></tr><tr><td>LBORRES</td><td>Char</td><td>20</td><td>Result as reported</td></tr></tbody></table></div>
     <h2>Test transfers</h2>
     <p>A test transfer with dummy or early data checks that files load and reconcile before real data flow.</p>
+    <h2>Agreement versus specification</h2>
+    <p>Many teams split the document in two. The agreement covers responsibilities, timelines, blinding and change control. The data transfer specification covers the technical layout: file names, variables, formats and code lists. Keeping the specification as a versioned appendix lets it change without renegotiating the whole agreement.</p>
+    <h2>Technical details worth fixing in advance</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Detail</th><th>Example choice (illustrative)</th></tr></thead><tbody><tr><td>File naming</td><td>Study, vendor, data type, date and version in the name</td></tr><tr><td>Transfer type</td><td>Cumulative full files rather than increments</td></tr><tr><td>Integrity check</td><td>Checksum or record counts sent with each file</td></tr><tr><td>Encryption</td><td>Secure file transfer with encryption in transit</td></tr><tr><td>Missing values</td><td>One agreed code for not done, one for missing</td></tr><tr><td>Dates</td><td>ISO 8601 format</td></tr></tbody></table></div>
+    <p>Cumulative transfers are simpler to reconcile, because each file replaces the last and deletions are visible.</p>
+    <h2>More on test transfers</h2>
+    <p>A test transfer with dummy or early data, checked by programs rather than by eye, confirms that files load and keys match before real data flow. Issues found then are cheap to fix. The specification is updated and re-signed after the test.</p>
+    <h2>Handling errors and changes</h2>
+    <p>Each transfer should be checked on arrival: structure, record counts, key matches with EDC and value ranges. Problems go to the vendor through an issue log with owners and dates. Changes to layout need a new specification version and, ideally, another test transfer.</p>
+    <h2>Latin American vendors and labs</h2>
+    <p>Local labs and vendors in Latin America may export data in Spanish or Portuguese, with local units and date formats. The specification should say which language and units are delivered, and who converts them. See <a href="external-data-reconciliation.html">external data reconciliation</a>.</p>
   </div>
 </section>
 
