@@ -88,6 +88,14 @@
     <p>Flags based on a protocol list of prohibited drugs support deviation review and per-protocol population decisions. Keep the list versioned with protocol amendments.</p>
     <h2>Counting</h2>
     <p>Subjects are counted once per preferred name and once per ATC class. Tables should state the WHODrug version and ATC level used.</p>
+    <h2>Key variables</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Variable</th><th>Purpose</th></tr></thead><tbody><tr><td>ASTDT, AENDT</td><td>Analysis start and end dates with imputation</td></tr><tr><td>ASTDTF, AENDTF</td><td>Imputation flags</td></tr><tr><td>PREFL</td><td>Prior medication flag</td></tr><tr><td>ONTRTFL</td><td>On-treatment (concomitant) flag</td></tr><tr><td>ATC level text variables</td><td>Class summaries</td></tr></tbody></table></div>
+    <h2>Worked classification (illustrative)</h2>
+    <p>If first dose is on day 1, a medication taken from day minus 30 to day minus 5 is prior only. One started on day minus 10 and continuing to day 20 is both prior and concomitant. One started on day 15 is concomitant only. Partial dates are imputed conservatively to avoid missing concomitant use.</p>
+    <h2>Linking to deviations</h2>
+    <p>Prohibited medication flags in ADCM can feed protocol deviation reviews and per-protocol population definitions. Definitions should match the protocol list exactly.</p>
+    <h2>Outputs</h2>
+    <p>ADCM supports summaries by ATC class and preferred name, prohibited medication listings and rescue medication analyses. See <a href="concomitant-medication-analysis.html">concomitant medication analysis</a>.</p>
   </div>
 </section>
 

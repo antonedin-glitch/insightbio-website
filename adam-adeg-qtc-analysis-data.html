@@ -85,6 +85,15 @@
     <p>If only two of three ECGs at a timepoint are usable, the SAP decides whether to average the two or treat the timepoint as missing.</p>
     <h2>Categorical table counts</h2>
     <p>Subjects are counted once in the highest category reached during treatment. Counting rules should be explicit so tables can be reproduced from ADEG.</p>
+    <h2>Common parameters</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>PARAMCD (examples)</th><th>Meaning</th></tr></thead><tbody><tr><td>QTCF</td><td>QT corrected by Fridericia</td></tr><tr><td>QTCB</td><td>QT corrected by Bazett, often supportive</td></tr><tr><td>HR</td><td>Heart rate</td></tr><tr><td>PR, QRS, RR</td><td>Other intervals</td></tr></tbody></table></div>
+    <p>Averaged replicate values are usually stored as derived records with a DTYPE such as AVERAGE, alongside individual replicates.</p>
+    <h2>Time-matched baselines</h2>
+    <p>Some analyses use a single pre-dose baseline, while others use time-matched baselines from a baseline day to account for daily variation. The SAP should state which, and ADEG should hold the baseline used in each analysis.</p>
+    <h2>Central ECG lab data</h2>
+    <p>Central ECG laboratories deliver interval measurements, morphology findings and reader identifiers under a data transfer specification. Matching ECG times with PK sample times is essential for concentration-QTc analysis.</p>
+    <h2>Categorical flags</h2>
+    <p>Flags for absolute QTc values and changes from baseline above standard thresholds support outlier tables. Defining them in ADEG rather than in table programs keeps counts consistent across outputs. See <a href="concentration-qtc-modeling.html">concentration-QTc modeling</a>.</p>
   </div>
 </section>
 
