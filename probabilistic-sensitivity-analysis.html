@@ -85,6 +85,16 @@
   <h2>Example PSA summary (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Threshold per QALY</th><th>Probability cost-effective</th></tr></thead><tbody><tr><td>$50,000</td><td>18%</td></tr><tr><td>$100,000</td><td>47%</td></tr><tr><td>$150,000</td><td>71%</td></tr></tbody></table></div>
     <p>Based on 5,000 Monte Carlo iterations of an invented model.</p>
+    <h2>Step-by-step PSA workflow</h2>
+    <ol class="steps"><li>List every uncertain model input with its mean and a measure of uncertainty.</li><li>Assign a distribution that respects the input's range, for example beta for probabilities and utilities, gamma or lognormal for costs.</li><li>Draw one value for every input at the same time and run the model.</li><li>Repeat for thousands of iterations and store incremental costs and effects.</li><li>Summarize with the cost-effectiveness plane, acceptability curve and expected values.</li></ol>
+    <h2>Correlation between parameters</h2>
+    <p>Some inputs move together, such as regression coefficients from the same model or transition probabilities out of one health state. Sampling them independently can give impossible combinations. Multivariate normal draws on the coefficient scale, or Dirichlet distributions for sets of probabilities that must sum to one, keep draws consistent.</p>
+    <h2>Checking stability</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Check</th><th>Purpose</th></tr></thead><tbody><tr><td>Running mean of incremental net benefit</td><td>Shows when more iterations stop changing the answer</td></tr><tr><td>Comparison with deterministic result</td><td>Large gaps flag non-linear model behavior</td></tr><tr><td>Seed recorded</td><td>Allows exact reproduction</td></tr></tbody></table></div>
+    <h2>Deterministic and probabilistic analyses together</h2>
+    <p>One-way and scenario analyses show which inputs drive results and are easy to explain, often in a tornado diagram. PSA shows overall decision uncertainty. Most HTA submissions include both.</p>
+    <h2>Reporting</h2>
+    <p>Reports should tabulate every distribution with its parameters and source, state the number of iterations and present results at the willingness-to-pay thresholds relevant to each payer. Trial-derived inputs should be traceable to the clinical study analysis. See <a href="trial-based-economic-evaluation.html">trial-based economic evaluation</a>.</p>
   </div>
 </section>
 
