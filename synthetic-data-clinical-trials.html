@@ -84,6 +84,16 @@
     <p>These points are general. Confirm uses with your team and regulators.</p>
   <h2>Example quality checks (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Check</th><th>Purpose</th></tr></thead><tbody><tr><td>Marginal distributions</td><td>Match real data shape</td></tr><tr><td>Correlations</td><td>Preserve key relationships</td></tr><tr><td>Edge cases</td><td>Include missing and out-of-range values</td></tr><tr><td>Disclosure test</td><td>No synthetic record copies a real one</td></tr></tbody></table></div>
+    <h2>How synthetic data are generated</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Method</th><th>Idea</th><th>Trade-off</th></tr></thead><tbody><tr><td>Rule-based dummy data</td><td>Random values within specified ranges and formats</td><td>Easy, but no realistic relationships</td></tr><tr><td>Statistical modeling</td><td>Sample from fitted distributions and correlations</td><td>Keeps main relationships, misses rare patterns</td></tr><tr><td>Bayesian networks</td><td>Model dependencies between variables</td><td>Interpretable, needs careful structure</td></tr><tr><td>Deep generative models</td><td>Learn complex joint distributions</td><td>Realistic, harder to validate and explain</td></tr></tbody></table></div>
+    <h2>Utility versus privacy</h2>
+    <p>More realistic synthetic data are more useful but can leak information about real participants, for example when rare combinations are reproduced exactly. Privacy checks look for records too close to real ones and test whether an attacker could tell if a person was in the source data. Utility checks compare distributions, correlations and key analysis results with the original.</p>
+    <h2>Synthetic data versus external controls</h2>
+    <p>Synthetic data generated for testing or method development are different from external or so-called synthetic control arms built from real patient data. External controls raise questions of comparability and bias that regulators assess case by case. Using the same term for both causes confusion, so documents should say which is meant.</p>
+    <h2>Practical uses in data management</h2>
+    <p>Realistic dummy data let teams test edit checks, data transfers, SDTM mapping and TLF programs before real data exist. Scrambled treatment codes in dry runs protect the blind while allowing full program testing.</p>
+    <h2>Governance</h2>
+    <p>A short procedure should cover who may generate synthetic data, from which sources, the privacy checks required and how datasets are labeled so they are never mistaken for real data. See <a href="data-privacy-clinical-trials.html">data privacy in clinical trials</a>.</p>
   </div>
 </section>
 
