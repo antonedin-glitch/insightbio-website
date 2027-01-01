@@ -82,6 +82,17 @@
     <p>These points are general. Confirm approaches with FDA.</p>
   <h2>Sample size formula</h2>
     <p>With a prognostic covariate whose correlation with the outcome is r, the residual variance is about (1 − r²) times the original, so the required sample size falls by roughly the same factor under a linear model.</p>
+    <h2>FDA guidance on covariate adjustment</h2>
+    <p>FDA's 2023 guidance on adjusting for covariates in randomized trials supports pre-specified adjustment for prognostic baseline variables, noting that it usually improves precision without introducing bias. It also addresses nonlinear models, where the adjusted estimate may target a different effect than the unadjusted one. EMA has a similar guideline on baseline covariates.</p>
+    <h2>How much precision is gained</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Correlation between covariate and outcome</th><th>Approximate reduction in variance</th></tr></thead><tbody><tr><td>0.3</td><td>About 9%</td></tr><tr><td>0.5</td><td>About 25%</td></tr><tr><td>0.7</td><td>About 51%</td></tr></tbody></table></div>
+    <p>With a continuous outcome, variance falls roughly by the squared correlation. A baseline value of the outcome itself is often the strongest covariate.</p>
+    <h2>Marginal effects in nonlinear models</h2>
+    <p>For binary or time-to-event outcomes, adding covariates to logistic or Cox models changes the effect being estimated, because odds ratios and hazard ratios are non-collapsible. Standardization, also called g-computation, averages predictions over the trial population to give a covariate-adjusted marginal effect, such as a risk difference.</p>
+    <h2>Choosing covariates</h2>
+    <p>Covariates should be measured before randomization, chosen for prognostic strength, few in number and pre-specified. Stratification factors are usually included. Choosing covariates after seeing data undermines credibility.</p>
+    <h2>Reporting</h2>
+    <p>Report the adjusted and, as supportive, unadjusted estimates, the covariates and the model. See <a href="demographics-baseline-characteristics-tables.html">demographics and baseline tables</a>.</p>
   </div>
 </section>
 
