@@ -87,9 +87,9 @@
     <h2>Other design domains</h2>
     <p>Newer SDTM versions add domains for disease assessments and milestones, such as TD for planned disease assessment schedules and TM for trial-level disease milestones. These help reviewers understand scheduled tumor assessments or disease events.</p>
     <h2>Worked example (illustrative)</h2>
-    <p>A two-arm parallel trial with screening, 12 weeks of treatment and 4 weeks of follow-up has three elements in TE: screen, treatment A or B, and follow-up. TA lists two arms, each with three elements in order. TV lists planned visits with target days, such as day 1, week 4, week 8, week 12 and the follow-up visit.</p>
+    <p>A two-arm parallel trial with screening, 12 weeks of treatment and 4 weeks of follow-up has four elements in TE: screening, treatment A, treatment B and follow-up. TA lists two arms, each passing through three elements in order: screening, its own treatment element, then follow-up. TV lists planned visits with target days, such as day 1, week 4, week 8, week 12 and the follow-up visit.</p>
     <h2>Common mistakes</h2>
-    <ul class="check-list"><li>Arms in TA that do not match ARM values in DM.</li><li>Visits in TV missing for unscheduled or early termination visits that appear in SV.</li><li>Eligibility criteria in TI not updated after amendments.</li><li>TS parameters with free text where controlled terminology is expected.</li></ul>
+    <ul class="check-list"><li>Arms in TA that do not match ARM values in DM.</li><li>Planned visits from the protocol schedule missing from TV (unscheduled visits in SV are expected to be absent from TV).</li><li>Eligibility criteria in TI not updated after amendments.</li><li>TS parameters with free text where controlled terminology is expected.</li></ul>
     <p>See <a href="sdtm-ds-disposition-domain.html">SDTM disposition domain</a>.</p>
   </div>
 </section>
