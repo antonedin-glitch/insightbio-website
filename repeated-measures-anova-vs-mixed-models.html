@@ -94,6 +94,11 @@
     <p>Mixed models are available in SAS PROC MIXED, R and other tools.</p>
     <h2>Binary outcomes</h2>
     <p>For binary repeated outcomes, GEE or generalized mixed models are used.</p>
+    <h2>Choosing a method for a trial</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Question</th><th>Repeated measures ANOVA</th><th>Mixed model (MMRM or random effects)</th></tr></thead><tbody><tr><td>Participants with a missed visit</td><td>Dropped entirely</td><td>Kept, all observed visits used</td></tr><tr><td>Unequal visit timing</td><td>Hard to handle</td><td>Handled with time as continuous or windowed</td></tr><tr><td>Covariance between visits</td><td>Assumes sphericity or uses corrections</td><td>Modeled directly, for example unstructured</td></tr><tr><td>Missing data assumption</td><td>Complete cases only</td><td>Valid under missing at random</td></tr><tr><td>Regulatory use</td><td>Rare in confirmatory trials</td><td>Common primary analysis for continuous endpoints</td></tr></tbody></table></div>
+    <p>For most modern trials with longitudinal continuous outcomes, a mixed model is the expected choice. Repeated measures ANOVA can still be useful for small, complete, balanced datasets such as crossover PD studies.</p>
+    <h2>Prespecifying the mixed model</h2>
+    <p>The SAP should state the fixed effects, the covariance structure with a fallback if it fails to converge, the degrees of freedom method and how the treatment effect at the key visit is estimated. Writing this in advance avoids choosing the model that gives the best result. See <a href="mmrm-mixed-models-repeated-measures.html">MMRM</a>.</p>
   </div>
 </section>
 

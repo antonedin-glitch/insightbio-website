@@ -97,6 +97,13 @@
     <p>Regression can predict outcomes for new participants, with prediction intervals wider than confidence intervals.</p>
     <h2>Reporting</h2>
     <p>Report estimates with confidence intervals, not only p-values.</p>
+    <h2>Regression checklist</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Step</th><th>What to check</th></tr></thead><tbody><tr><td>Outcome distribution</td><td>Strong skew may call for transformation or a different model</td></tr><tr><td>Linearity</td><td>Plot residuals against each continuous covariate</td></tr><tr><td>Constant variance</td><td>Residuals against fitted values should show no funnel shape</td></tr><tr><td>Independence</td><td>Repeated measures or clusters need mixed models or robust errors</td></tr><tr><td>Influential points</td><td>Cook's distance and leverage</td></tr><tr><td>Collinearity</td><td>Variance inflation factors for correlated covariates</td></tr></tbody></table></div>
+    <p>Working through these checks before reporting coefficients prevents misleading conclusions. Many problems are fixed by adding a spline term, transforming the outcome or using robust standard errors.</p>
+    <h2>Categorical covariates</h2>
+    <p>Categorical variables enter as indicator terms against a reference level. The choice of reference changes the coefficients shown but not the model fit. A clinically natural reference, such as placebo or the most common category, makes results easier to read.</p>
+    <h2>From regression to ANCOVA</h2>
+    <p>In randomized trials, ANCOVA is simply linear regression with treatment and baseline covariates. The treatment coefficient is the adjusted mean difference. This link helps clinicians understand why adjusted and unadjusted results differ slightly. See <a href="ancova-baseline-adjustment.html">ANCOVA baseline adjustment</a>.</p>
   </div>
 </section>
 
