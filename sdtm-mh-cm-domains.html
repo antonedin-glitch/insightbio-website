@@ -87,6 +87,14 @@
     <p>Medications and conditions marked ongoing have no end date. Analyses treat them as continuing through the last visit; mapping should keep the ongoing indicator.</p>
     <h2>Example coding (illustrative)</h2>
     <div class="table-wrap"><table class="compare"><thead><tr><th>Verbatim</th><th>Coded term</th><th>Note</th></tr></thead><tbody><tr><td>"tylenol"</td><td>Paracetamol</td><td>Trade name resolved</td></tr><tr><td>"high BP"</td><td>Hypertension</td><td>MedDRA LLT then PT</td></tr><tr><td>"vitamins"</td><td>Query site</td><td>Too vague to code</td></tr></tbody></table></div>
+    <h2>Key variables</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Domain</th><th>Variables (examples)</th></tr></thead><tbody><tr><td>MH</td><td>Verbatim term, MedDRA coded terms, start date, ongoing flag, category</td></tr><tr><td>CM</td><td>Verbatim name, WHODrug coded ingredient, ATC class, dose, route, frequency, dates</td></tr></tbody></table></div>
+    <h2>Dictionary versions</h2>
+    <p>MedDRA for medical history and WHODrug for medications must be recorded with versions in define.xml. Using the same versions as adverse event coding avoids mismatches in integrated analyses.</p>
+    <h2>ADaM datasets</h2>
+    <p>ADMH and ADCM add analysis flags, such as prior or concomitant status and imputed dates. Derivations should follow the SAP and be documented in metadata.</p>
+    <h2>Cross-domain checks</h2>
+    <p>Medical history conditions should align with eligibility criteria and adverse events: a condition present at baseline should not reappear as a new adverse event unless it worsened. Medication indications should link to medical history or adverse events. See <a href="concomitant-medication-analysis.html">concomitant medication analysis</a>.</p>
   </div>
 </section>
 

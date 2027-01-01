@@ -88,6 +88,15 @@
     <p>Analysis populations such as micro-ITT require a baseline pathogen. Clear MB data make these populations reproducible.</p>
     <h2>Viral and fungal data</h2>
     <p>Viral loads may be mapped as lab or microbiology findings depending on the implementation; resistance genotyping has its own considerations. Document the choice.</p>
+    <h2>Domain variables</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Domain</th><th>Typical content</th></tr></thead><tbody><tr><td>MB</td><td>Organisms identified, specimen type, culture results, organism counts</td></tr><tr><td>MS</td><td>Susceptibility results such as minimum inhibitory concentrations and interpretations</td></tr></tbody></table></div>
+    <p>Records in MS link to the organism record in MB, so each susceptibility result traces to a specific isolate.</p>
+    <h2>Breakpoint versions</h2>
+    <p>Susceptibility interpretations depend on breakpoints from organizations such as CLSI, EUCAST or FDA's interpretive criteria. Breakpoints change over time, so the version used should be recorded. Reinterpreting MIC values with current breakpoints may be needed for submissions.</p>
+    <h2>Data quality checks</h2>
+    <ul class="check-list"><li>Organism names coded consistently.</li><li>Each susceptibility result linked to an organism.</li><li>MIC values and units consistent across labs.</li><li>Specimen dates aligned with visits.</li></ul>
+    <h2>Links to efficacy analyses</h2>
+    <p>Microbiological response endpoints use MB and MS data to determine baseline pathogens and eradication. Clear derivation rules are needed for mixed infections and new organisms. See <a href="antibacterial-non-inferiority-trials.html">antibacterial non-inferiority trials</a>.</p>
   </div>
 </section>
 
