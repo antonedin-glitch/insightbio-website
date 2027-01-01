@@ -90,6 +90,14 @@
     <p>Outcomes within a group over time are correlated. Clustered standard errors at the group level are standard; with few groups, special methods are needed.</p>
     <h2>Combining with matching</h2>
     <p>Matching exposed and unexposed groups on pre-period characteristics before DiD can make the parallel trends assumption more credible.</p>
+    <h2>Regression formulation</h2>
+    <p>Difference-in-differences is often estimated with a regression including group, period and their interaction. The interaction coefficient is the estimated effect. Covariates and fixed effects for units and time can be added.</p>
+    <h2>Checklist before analysis</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Question</th><th>Why it matters</th></tr></thead><tbody><tr><td>Were pre-period trends parallel?</td><td>Core assumption</td></tr><tr><td>Did anything else change at the same time?</td><td>Confounding events</td></tr><tr><td>Did group composition change?</td><td>Selection bias</td></tr><tr><td>Is treatment timing staggered?</td><td>Standard estimators can be biased</td></tr></tbody></table></div>
+    <h2>Comparison with synthetic control</h2>
+    <p>Synthetic control methods build a weighted combination of untreated units that tracks the treated unit before the intervention. They suit settings with one or few treated units, such as a single country adopting a policy.</p>
+    <h2>Uses in health data</h2>
+    <p>Examples include effects of formulary changes on prescribing, or of new guidelines on testing rates, using claims or registry data. See <a href="interrupted-time-series-analysis.html">interrupted time series analysis</a>.</p>
   </div>
 </section>
 

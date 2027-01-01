@@ -87,6 +87,13 @@
     <p>For responder endpoints, tipping point analyses vary the assumed response rate among participants with missing data in each arm. A grid shows which combinations change conclusions.</p>
     <h2>Regulatory use</h2>
     <p>FDA reviewers often ask for tipping point analyses when missing data are substantial. Pre-specifying them in the SAP shows planning and speeds review.</p>
+    <h2>Step-by-step workflow</h2>
+    <ol class="steps"><li>Choose the primary analysis and its missing data assumption.</li><li>Define a grid of shifts for imputed values in each arm.</li><li>Impute, analyze and combine results for each grid point.</li><li>Find where the conclusion changes.</li><li>Judge whether that point is clinically plausible.</li></ol>
+    <h2>Reporting table (illustrative)</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Shift in active arm</th><th>Shift in control arm</th><th>p-value</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0.004</td></tr><tr><td>2 points worse</td><td>0</td><td>0.012</td></tr><tr><td>4 points worse</td><td>0</td><td>0.041</td></tr><tr><td>6 points worse</td><td>0</td><td>0.090</td></tr></tbody></table></div>
+    <p>Here the conclusion changes between 4 and 6 points; if such worsening is implausible, results are robust.</p>
+    <h2>Link to estimands</h2>
+    <p>Tipping point analyses test the missing data assumption for the same estimand as the primary analysis. See <a href="sensitivity-analyses-clinical-trials.html">sensitivity analyses</a>.</p>
   </div>
 </section>
 
