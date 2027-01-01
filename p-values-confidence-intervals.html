@@ -88,6 +88,13 @@
     <p>Bayesian credible intervals give direct probability statements about the effect, given a prior. See <a href="bayesian-methods-clinical-trials.html">Bayesian methods</a>.</p>
     <h2>Reporting tips</h2>
     <p>Report the estimate, interval and exact p-value rather than "p under 0.05". State which analysis population and estimand each result refers to.</p>
+    <h2>Common misreadings</h2>
+    <p>The American Statistical Association's 2016 statement on p-values set out principles that remain a useful reference.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Misreading</th><th>What is actually true</th></tr></thead><tbody><tr><td>p = 0.04 means a 4% chance the null is true</td><td>The p-value assumes the null is true; it does not give its probability</td></tr><tr><td>p above 0.05 means no effect</td><td>It means the data are compatible with no effect, and often with meaningful effects too</td></tr><tr><td>A smaller p means a bigger effect</td><td>p depends on both effect size and sample size</td></tr><tr><td>A 95% CI contains the true value with 95% probability</td><td>The method captures the true value in 95% of repeated studies</td></tr><tr><td>Non-overlapping CIs are needed for a significant difference</td><td>Intervals can overlap while the difference is still significant</td></tr></tbody></table></div>
+    <h2>Reading an interval for decisions</h2>
+    <p>A confidence interval for a treatment difference can be read against two reference points: zero and the smallest effect that matters clinically. If the whole interval lies above the clinical threshold, the benefit is convincing. If it spans zero and the threshold, the study is inconclusive, not negative.</p>
+    <h2>Alignment with the primary test</h2>
+    <p>The interval reported should match the test. A one-sided test at 2.5% pairs with a two-sided 95% interval, which is the usual convention in confirmatory trials. See <a href="type-i-type-ii-errors.html">type I and type II errors</a>.</p>
   </div>
 </section>
 

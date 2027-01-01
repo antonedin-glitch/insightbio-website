@@ -89,6 +89,14 @@
     <p>Oncology endpoint guidances describe censoring rules for PFS, such as handling missed assessments and new therapy. Follow the guidance relevant to the indication and pre-specify deviations.</p>
     <h2>Reporting</h2>
     <p>Report censoring reasons by arm and the timing of censoring alongside the Kaplan-Meier curves.</p>
+    <h2>Censoring reasons table (illustrative)</h2>
+    <p>A table of censoring reasons by arm is one of the simplest ways to spot a problem.</p>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Reason for censoring</th><th>Arm A</th><th>Arm B</th></tr></thead><tbody><tr><td>Alive and event-free at data cut-off</td><td>70</td><td>52</td></tr><tr><td>Withdrew consent</td><td>4</td><td>12</td></tr><tr><td>Lost to follow-up</td><td>2</td><td>6</td></tr><tr><td>Started new anticancer therapy</td><td>5</td><td>14</td></tr></tbody></table></div>
+    <p>If one arm loses many more participants for reasons linked to prognosis, the Kaplan-Meier estimate may be biased. In this example, arm B has more early censoring for reasons that may relate to how patients are doing.</p>
+    <h2>Inverse probability of censoring weighting</h2>
+    <p>IPCW gives more weight to participants who remain in follow-up and resemble those who were censored, based on measured covariates. It corrects bias when censoring depends on those covariates, but not when it depends on unmeasured factors. Tipping point analyses then test how strong unmeasured dependence would need to be to change conclusions.</p>
+    <h2>Follow-up completeness</h2>
+    <p>Measures such as the reverse Kaplan-Meier median follow-up and the proportion of expected follow-up actually observed help show whether censoring is a concern. See <a href="median-follow-up-reverse-kaplan-meier.html">median follow-up</a> and <a href="tipping-point-analysis.html">tipping point analysis</a>.</p>
   </div>
 </section>
 

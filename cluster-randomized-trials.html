@@ -88,6 +88,13 @@
     <p>With 20 participants per cluster and an ICC of 0.05, the design effect is 1 + 19 × 0.05 = 1.95. A trial needing 400 participants with individual randomization needs about 780 with cluster randomization, or 39 clusters of 20.</p>
     <h2>Recruitment bias</h2>
     <p>When participants are recruited after clusters are randomized, recruiters may enroll different people in each arm. Blinded recruitment or identifying participants before randomization reduces this risk.</p>
+    <h2>Analysis methods compared</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Method</th><th>How it handles clustering</th><th>Notes</th></tr></thead><tbody><tr><td>Cluster-level summaries</td><td>Analyzes one summary value per cluster</td><td>Simple and robust; loses individual covariates</td></tr><tr><td>Mixed-effects models</td><td>Random effect for cluster</td><td>Individual-level adjustment; needs enough clusters</td></tr><tr><td>GEE with robust errors</td><td>Working correlation plus sandwich variance</td><td>Population-average effects; small-sample corrections needed with few clusters</td></tr><tr><td>Individual analysis ignoring clusters</td><td>Does not</td><td>Standard errors too small; not acceptable</td></tr></tbody></table></div>
+    <p>With fewer than about 40 clusters, small-sample corrections to the variance, such as Kenward-Roger or bias-corrected sandwich estimators, help keep type I error close to nominal.</p>
+    <h2>Where ICC estimates come from</h2>
+    <p>Sample size depends heavily on the intracluster correlation, yet it is often uncertain. Sources include pilot studies, earlier trials in similar settings and published ICC databases. Because small changes in ICC can change the required number of clusters a lot, showing sample size under a range of plausible values is good practice.</p>
+    <h2>Cluster size variation</h2>
+    <p>Unequal cluster sizes reduce efficiency. A common adjustment inflates the design effect using the coefficient of variation of cluster sizes. Planning for realistic variation avoids an underpowered trial. See <a href="stepped-wedge-trial-design.html">stepped wedge designs</a> and <a href="sample-size-calculation-clinical-trials.html">sample size calculation</a>.</p>
   </div>
 </section>
 
