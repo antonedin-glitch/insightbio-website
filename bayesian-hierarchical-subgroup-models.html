@@ -77,6 +77,17 @@
     <p>These points are general. Confirm approaches with FDA.</p>
   <h2>Operating characteristics</h2>
     <p>Simulations show how often a truly null subgroup looks positive after shrinkage and how much true effects are attenuated. Regulators often ask to see these before accepting borrowing.</p>
+    <h2>How shrinkage works (illustrative)</h2>
+    <p>Suppose three subgroups show treatment effects of 6, 4 and 1 points, with the smallest subgroup showing 1. A hierarchical model treats these as draws from a common distribution and pulls each estimate toward the overall mean, pulling small, noisy subgroups more. The smallest subgroup's estimate might move to about 3 points, reflecting that its low value is probably partly chance.</p>
+    <h2>Choosing the prior for between-subgroup variation</h2>
+    <p>The prior on how much subgroups differ drives the amount of borrowing. A prior favoring small differences borrows strongly; a wide prior borrows little. Half-normal or half-Cauchy priors on the standard deviation are common. Sensitivity analyses with different priors show how conclusions depend on this choice.</p>
+    <h2>Basket trials and EXNEX</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Model</th><th>Borrowing behavior</th></tr></thead><tbody><tr><td>Independent analysis</td><td>No borrowing between baskets</td></tr><tr><td>Full exchangeability</td><td>All baskets share one distribution</td></tr><tr><td>Exchangeability-nonexchangeability (EXNEX)</td><td>Each basket may belong to the shared distribution or stand alone</td></tr></tbody></table></div>
+    <p>EXNEX limits borrowing when one basket is clearly different, which protects against misleading results in tumor-agnostic trials.</p>
+    <h2>Regulatory view</h2>
+    <p>FDA has accepted Bayesian borrowing in some settings, especially rare diseases, pediatrics and devices, when operating characteristics are well documented. Early discussion with the review division about priors and decision rules is advisable.</p>
+    <h2>Reporting</h2>
+    <p>Report the model, priors, posterior estimates for each subgroup with credible intervals, the amount of shrinkage and sensitivity to priors. See <a href="treatment-effect-heterogeneity.html">treatment effect heterogeneity</a>.</p>
   </div>
 </section>
 

@@ -83,6 +83,16 @@
     <p>These points are general. Confirm approaches with FDA.</p>
   <h2>Negative control outcomes</h2>
     <p>Outcomes that treatment should not affect can reveal residual confounding. An apparent effect on a negative control suggests bias in the main analysis too.</p>
+    <h2>Worked E-value (illustrative)</h2>
+    <p>For an observed risk ratio of 2.0, the E-value is 2.0 plus the square root of 2.0 times 1.0, about 3.41. An unmeasured confounder would need a risk ratio of at least 3.41 with both treatment and outcome, beyond measured covariates, to explain away the result. For a risk ratio of 1.5, the E-value is about 2.37.</p>
+    <h2>Correcting for outcome misclassification</h2>
+    <p>If a claims-based outcome definition has known sensitivity and specificity, observed counts can be corrected to estimate true counts. Even modest specificity problems can bias rare outcome estimates strongly, because false positives from the large event-free group swamp true cases.</p>
+    <h2>Bias parameters and sources</h2>
+    <div class="table-wrap"><table class="compare"><thead><tr><th>Bias</th><th>Parameters needed</th><th>Possible sources</th></tr></thead><tbody><tr><td>Unmeasured confounding</td><td>Prevalence of confounder by group, its effect on outcome</td><td>Literature, validation subsamples</td></tr><tr><td>Misclassification</td><td>Sensitivity and specificity</td><td>Chart validation studies</td></tr><tr><td>Selection bias</td><td>Selection probabilities by exposure and outcome</td><td>Enrollment data, registries</td></tr></tbody></table></div>
+    <h2>Simple versus probabilistic analysis</h2>
+    <p>Simple bias analysis uses single values for bias parameters. Probabilistic analysis samples parameters from distributions and produces a range of corrected estimates that reflects uncertainty about the bias itself.</p>
+    <h2>Regulatory use</h2>
+    <p>Regulators and HTA bodies increasingly expect real-world evidence to include bias analyses. Pre-specifying them in the protocol avoids the impression that they were chosen after seeing results. See <a href="marginal-structural-models.html">marginal structural models</a>.</p>
   </div>
 </section>
 
